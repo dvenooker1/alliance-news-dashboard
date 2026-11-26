@@ -1,0 +1,3694 @@
+{
+  "generated_at_utc": "2026-11-26T18:49:43Z",
+  "generated_at_et": "2026-11-26 01:49 PM EST",
+  "date": "2026-11-26",
+  "classifier": "keyword",
+  "model": null,
+  "counts": {
+    "high": 10,
+    "medium": 15,
+    "low": 252,
+    "total": 277
+  },
+  "news": {
+    "high": [
+      {
+        "title": "STAT+: Pharmalittle: We’re reading about Sanofi buying Insmed, Roche touting its breast cancer pill, and more",
+        "link": "https://www.statnews.com/pharmalot/2026/11/24/sanofi-buying-insmed-roche-breast-cancer-pill/?utm_campaign=rss",
+        "source": "STAT News",
+        "published": "2026-11-24T14:27:36+00:00",
+        "companies": [
+          "Roche",
+          "Genentech"
+        ],
+        "is_oncology": true,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "FDA approves first early breast cancer hormone pill in 20 years",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVzBoREx5cVE3SlZ0YVFpa0t6ZjFtQllQUFJEZjBPQzYyejZxWWppNnlQZ25RYTlNUGNQUTh5dGFqcUw3eE5EN19MUjMxMV84YURwTVRGU28yU25NYlBJM3B5QVM3NU9aTERkZTU5QTFWelhWTGluMXV3SmhoRHNZbE5ZaGhDN0x3SC16VmtfRlh3UTg5TC1BVTAzc2ZFSW1LQ1BnOUZMXy05Vm5lemRYOXgyLVQ4Slp4T1A0?oc=5",
+        "source": "CNN",
+        "published": "2026-11-25T22:44:10+00:00",
+        "companies": [
+          "Genentech"
+        ],
+        "is_oncology": true,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "STAT+: FDA approves Cogent’s drug for rare stomach cancer",
+        "link": "https://www.statnews.com/2026/11/25/biotech-news-fda-approves-cogents-drug-for-rare-stomach-cancer/?utm_campaign=rss",
+        "source": "STAT News",
+        "published": "2026-11-25T20:44:15+00:00",
+        "companies": [
+          "Pfizer"
+        ],
+        "is_oncology": true,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head",
+        "link": "https://www.biopharmadive.com/news/arcus-quemliclustat-belite-amgen-opdivo-biosimilar/875512/",
+        "source": "BioPharma Dive",
+        "published": "2026-11-25T16:24:00+00:00",
+        "companies": [
+          "Amgen",
+          "Bristol Myers Squibb"
+        ],
+        "is_oncology": true,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "HUTCHMED doses first patient in Phase III trial of dual IDH1/2 inhibitor in grade 2 glioma",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUlFiU0ZEckw5TWJfYlY4dkhoZVlqaC1DLW5paVVydDREaVJyWDQwZ1U5VnVNY1BmdXdhQ1dNVVF3cDB3eFl4NkVyaU4tamhQZDJCeFVGQ1hFUE44VmFGc20yTVlnVEFUclBOcUExZ1dMRVBDQ2JMRERPWF8wdWxkd3FvU0M5cFJVbVB2R3RUeTA?oc=5",
+        "source": "AllSci",
+        "published": "2026-11-25T14:43:01+00:00",
+        "companies": [
+          "Servier"
+        ],
+        "is_oncology": true,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Cogent prepares for first commercial launch with GI tumor treatment",
+        "link": "https://endpoints.news/cogent-prepares-for-first-commercial-launch-with-gi-tumor-treatment/",
+        "source": "Endpoints News",
+        "published": "2026-11-24T21:54:24+00:00",
+        "companies": [
+          "Pfizer"
+        ],
+        "is_oncology": true,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Bayer Bets Big on Cancer With $3.25 Billion Drug Deal and €500 Million China Investment",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfN2F4bHREUFlZZ24yc0dIZzBGMU8zSUhaRlJMb0RkVUlrUDJTd1ZGcm84ek9hbEVqSTVEa1VjN2dpNWo1RXh5dUxVa19CTVBxelZ6UE93?oc=5",
+        "source": "Oncodaily",
+        "published": "2026-11-26T14:06:29+00:00",
+        "companies": [
+          "Bayer"
+        ],
+        "is_oncology": true,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "STAT+: We’re reading about BioNTech founders’ oncology startup, a long-acting GSK drug, and more",
+        "link": "https://www.statnews.com/pharmalot/2026/11/25/biontech-founders-oncology-startup-gsk-egpa-drug-exdensur/?utm_campaign=rss",
+        "source": "STAT News",
+        "published": "2026-11-25T13:55:58+00:00",
+        "companies": [
+          "GSK"
+        ],
+        "is_oncology": true,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "#SABCS26: Novartis, J&J unveil breast cancer data from biotech buyouts",
+        "link": "https://endpoints.news/sabcs26-novartis-jj-unveil-breast-cancer-data-from-biotech-buyouts/",
+        "source": "Endpoints News",
+        "published": "2026-11-24T15:41:58+00:00",
+        "companies": [
+          "Novartis"
+        ],
+        "is_oncology": true,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Bayer becomes latest Big Pharma to head to Hansoh in $3.3B deal for phase 1 ADC",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ185SEE0SXFSb3BwaGlPOVYtclhlWDBTSkFYS1MwY1ZfT0o1bXc1RDdYaXJENE5LcEVibEo1a0pNOUUtVnp1SlItZWc0dHBkV0t6aHh2ekpGUXpXUlloLWpyaTVzSmNDZGZyeG44TEhNaEdhVzVCcWI4WHg4RTV4ZGgtTms3UmppSFM0b1BuOTdQb3lGZlZmS3FCX2NTbGN2UTkzRA?oc=5",
+        "source": "Fierce Biotech",
+        "published": "2026-11-25T15:49:46+00:00",
+        "companies": [
+          "Bayer"
+        ],
+        "is_oncology": true,
+        "is_press_release": false,
+        "summary": null
+      }
+    ],
+    "medium": [
+      {
+        "title": "HER2 NSCLC Market Set for Transformation at 5% CAGR by 2036 Due to the Emergence of TKIs, ADCs, and Novel Targeted Treatments | DelveInsight",
+        "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNV3hUTUpFQVV0cGVHQ2pwU09aMy1WVzgxNzM5QTFsbEpyMF9YbjYwdG8zR2ZBMjFZVkYzd0hZNHNGWWp0QjhZaVU5NWJESmlEeG00cWFHQ2Nkdm1zUjUzUmpmeENhM0ZWR05wMmdkVWlyeXBRUXdXQUtET1hSTXhOUlVjNVROUjRPaE5uTzVxSDdObU54WC1wNldVNzVmcDNpWHJFVjdVdkNOa1piVDRnalJJVDczS1ctQXRXUDBsaDg0THdUbGhpV3FhUlh2QmNQNWhTQk5OdzJvUGxGOXlPREx4VDZRb3VJUmVHNjlZeHVWTFRrS0ZSNDBLTG9EU1dXS1F5UHZGSV9PN3lKNFdLRk5fRGZreTAtM0VCdFQwTQ?oc=5",
+        "source": "PR Newswire UK",
+        "published": "2026-11-25T15:01:00+00:00",
+        "companies": [
+          "Pierre Fabre"
+        ],
+        "is_oncology": true,
+        "is_press_release": true,
+        "summary": null
+      },
+      {
+        "title": "Servier & Cure51: Glioblastoma Research Partnership",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jc3QwOUdzbmhZbTlOUTUtcTBiN0x3TEY3enQxVkh2M0pORlFJQ2VhUFZIUl9oVkRHUkYtSTRiZ2U5dXUyVFhmRk05Skp2ZGZCUTNTM2FXR1NCZE9PRFNER1JIZUc3U0Fpd1BOeQ?oc=5",
+        "source": "Servier",
+        "published": "2026-11-24T12:30:00+00:00",
+        "companies": [
+          "Servier"
+        ],
+        "is_oncology": true,
+        "is_press_release": true,
+        "summary": null
+      },
+      {
+        "title": "Which ETFs Give You Bayer After Its Proposed Cancer Deal?",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM1VmSFdhS3l6cndRVWRBMW4tNmVscXRYQ3UycEV0eWxVSGpmbUJ6OFVDcEJLOUVhRzMxTVVsUFVlSTdvVzVwNFowZ1ZMNGdObUd3Mno5NkZIVEp3MFJLRmk2OUc4Z0d6bFBPNXlDZl95TG94Tl95bVBmNUpFR0tuWFNNNGhGS3RPR3NwM1lDN0d6THh2YTZyT0hGTng?oc=5",
+        "source": "Yahoo Finance",
+        "published": "2026-11-26T17:11:23+00:00",
+        "companies": [
+          "Bayer"
+        ],
+        "is_oncology": true,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Jesse Garcia on Transforming the Future of RAS-Driven Cancers – Revolution Medicines",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mLUdMa1VpdTJaV0tqZGoyZjY4azB6V04yVVBOdDVHUUpsc2tudTZzTldwekg4b1lyQlVITjVfMG9wY2h1MkVEbFhSXzhoR2FmazN0YjE1anR6NjRUcE4zdVlndzNHX2d5?oc=5",
+        "source": "Oncodaily",
+        "published": "2026-11-26T14:34:44+00:00",
+        "companies": [
+          "Revolution Medicines"
+        ],
+        "is_oncology": true,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Can Oncology Emerge as Eli Lilly's Next Major Growth Driver?",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPc3ZRRmNJbWV4QVdIV3lFaE9FSWlKc2wxX1hJYWJBSnZnZ29RUzFYS0tGUENwenREenVWOWhKcW1BSzJDT1BVU0dFQ3o1SThMZUFtaXhENkJvcFBvSHFXMmtXRkRraThoYm5wYThOckJtS05nZFRXOUQ4S0l0Y1FxMUhGQVQtZWZQcFRGSXNpQmFQTUphT0JwY2t1V2h3eU0tZ2d5S0libTBmZVhTdmxaTDl6NldDMEozVlRRMG53VnJQcWRZOGl6UnBUbEhzblRUYTFRZmxoNGJtZw?oc=5",
+        "source": "The Globe and Mail",
+        "published": "2026-11-26T14:32:03+00:00",
+        "companies": [
+          "Eli Lilly"
+        ],
+        "is_oncology": true,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "US court approves Bayer’s US$7.25bn Roundup cancer deal",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQak16QzR6V0Rwb0FBU0RWeFA4Q3FZRHV5cFBrclh1OEtNaDE0STR1SnYzX3h6LWZvLUZWcnFDdmdQOGt5Qi1JZDJ4R3prNy1HN0x4aHJyNWItQnZqZ3FGX0diVnc3N0ZKMmIxS1RyTWhRV1hsMVNNMDRZR2txUXRiWC03cnpGdWh2WTJaZk9wVVk?oc=5",
+        "source": "Oils & Fats International",
+        "published": "2026-11-26T13:01:35+00:00",
+        "companies": [
+          "Bayer"
+        ],
+        "is_oncology": true,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Bayer taps Hansoh for cancer ADC in $3.25bn deal",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93YnFBdEczNG01V0U0YXdIa0l4c2NlV1BGbVF5YVI3ZjFIN2tiWGVDU1JFYWxpcEF5TWdvb25Eb2tLYktsekJQOXQ5Z1BxdmFYRXNaRkEzRUZUc2RrcGFHbDV2eFd3am1Nbk1SQVVqbm1HOTc2LUNuWA?oc=5",
+        "source": "pharmaphorum",
+        "published": "2026-11-26T11:44:16+00:00",
+        "companies": [
+          "Bayer"
+        ],
+        "is_oncology": true,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Bayer signs $3.25bn oncology deal with Hansoh Pharma",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ3VxVkRxUEdJc3MtWWx5bEx1RUFaeUNQVFNyTEdOMXdDX3VZeV9GWENkWnQ4MDZqMWZRbWhFUTIzLW1wVGI2RWcwczJmTWFrdldwOUR5eVdmTmU5ZGFPRTF2elU2anlxcnowRDctUHZvVEZiZm5fak5ERTJuSmZxUlpfbk9IWEdKMEVFYi1YUVZEZw?oc=5",
+        "source": "Yahoo Finance",
+        "published": "2026-11-26T10:37:53+00:00",
+        "companies": [
+          "Bayer"
+        ],
+        "is_oncology": true,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Bayer licenses Chinese cancer drug in deal worth up to USD 3.25bn",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1zd3RpU2p5OGlBVFNIdzc4WWVnSFpXVW5lZVFzNnpRUEVXSzZyZzZqbGxuWW1ibGNBaENFTVVFLW83ekR5MFpnb1JTNFBjNUtJWUptY1JTU2NGaHc4R2NkbXRoR09kXzNhRGtRcmFGdw?oc=5",
+        "source": "MedWatch",
+        "published": "2026-11-26T10:25:33+00:00",
+        "companies": [
+          "Bayer"
+        ],
+        "is_oncology": true,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Understanding the Biology Behind RAS-Driven NSCLC – Revolution Medicines",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9udUNsWS1HcW0yVm5NVDlzRWgzLTBtVzJ6eXdzUUlTZEFCb09zU1llbUdwSkVsTzZyZTdEbS1GY1lBZGhpWnhZUmoza0wwa0daVDJ3T0RySnBBZDNNRTdLYlNmUmhpeXo3TDNDMzVYNzI2ZF9zSjh0bQ?oc=5",
+        "source": "Oncodaily",
+        "published": "2026-11-25T23:04:15+00:00",
+        "companies": [
+          "Revolution Medicines"
+        ],
+        "is_oncology": true,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Pfizer Multiple Myeloma Medical Education Grants 2026–2027",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ETFBfS2xpdV9MQnFXTWhSYjhrd1lHWV9GdUYxSml4ZlhUcml3U2JHZXh6UUxsN3ZrNUJZZVlWSmtxbDl3bW5KcDlrbUdScmlxTUJB?oc=5",
+        "source": "Oncodaily",
+        "published": "2026-11-25T22:13:40+00:00",
+        "companies": [
+          "Pfizer"
+        ],
+        "is_oncology": true,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "How Investors May Respond To Revolution Medicines Stock As Pancreatic Cancer Data Impresses",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSlE5aldvWUt3NWhJWVRvWE5YcjhSbHRwd0VCRkZxb3VWWGRVaDlmdFM3VTdvVDEzVGRwZ29BbDZPQjhuMjBmX3ZDNGlOckRyRi1KS3Jra2hiSjhvUEZJXzhEY19vZGN3T0c0TVQ2aDliWVdqUmlBVjJnamdaX1hicm1BR3NHZ3d4d0NEb29vaFpyMjRTZ1Y1S2JlQmozd0J3RWtXekpR?oc=5",
+        "source": "Yahoo Finance",
+        "published": "2026-11-25T21:12:32+00:00",
+        "companies": [
+          "Revolution Medicines"
+        ],
+        "is_oncology": true,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Bayer goes to Hansoh for ADC deal worth $150M up front",
+        "link": "https://endpoints.news/bayer-goes-to-hansoh-for-adc-deal-worth-150m-up-front/",
+        "source": "Endpoints News",
+        "published": "2026-11-25T15:55:19+00:00",
+        "companies": [
+          "Bayer"
+        ],
+        "is_oncology": true,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Health Ministry registers Servier’s vorasidenib for IDH-mutant gliomas",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM0N6Qk9mUGZHSTBHa3A0d3dHNzdGQU9yc2NZRTUyYVpEYkF4NGtPaUpxeTVBUkpSRS1selNWR3BlZGNJMkhzSmpDU2s4UkhOLTVGNm1TbEJOeWZjaWJsZmZ0RS1xZFFfNVdjZWpVNHh5aVljYUx5b1o0aUhMZEJFa1poMy1lX1NaUlFsUzBqR0dqUkU5Uzd6dExCYTNWRWxsZDRn0gGjAUFVX3lxTFAzQ3pCT2ZQZkdJMEdrcDR3d0c3N0ZBT3JzY1lFNTJhWkRiQXg0a09pSnF5NUFSSlJFLWx6U1ZHcGVkY0kySHNKakNTazhSSE4tNUY2bVNsQk55ZmNpYmxmZnRFLXFkUV81V2NlalU0eHlpWWNhTHlvWjRpSExkQkVrWmgzLWVfU1pSUWxTMGpHR2pSRTlTN3p0TEJhM1ZFbGxkNGc?oc=5",
+        "source": "Новости GxP",
+        "published": "2026-11-25T12:14:20+00:00",
+        "companies": [
+          "Servier"
+        ],
+        "is_oncology": true,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Can Pfizer's Expanding Oncology Portfolio Fuel Long-Term Growth?",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZFVxX3ZHTTlHSjdhOGlfUmNPZUl4VWJZTWNuUHpUQUNCaHVucTM1UFZIWEJzRU04TEFNLUhqWUlRVEthUks5YTNzZ2RQamZabjBWZExIdGxYVHVDX0MySEwxWGhxQk1IUlFVMVhsRXlmOEtPN0QtdUc2bllwdm83cnY4N2VZWnEzS05zMXZwdWc4akRMdExhMmh6dVcwQWM4alduRA?oc=5",
+        "source": "Yahoo Finance",
+        "published": "2026-11-24T15:46:00+00:00",
+        "companies": [
+          "Pfizer"
+        ],
+        "is_oncology": true,
+        "is_press_release": false,
+        "summary": null
+      }
+    ],
+    "low": [
+      {
+        "title": "Zolgensma tumor probe puts gene therapy safety back in the spotlight",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUnU4eEhPY0VHSTc0dGVOV3RQVDVTcnFpWmlWRGlBRFRrMmxzOWZ4WGVHbFFnRk5mVUJCQk5ybElfdVpWcDZKVUwtbTd0aFVfTC1hSGpzcW92TVNJbmxwcGZ4bnZsMHhlQkx3TzhPejZWTVdnM0FVeXVhRDVYNTdBX3pzeVR3dElhaHdXWV91OURsWm5N?oc=5",
+        "source": "Pharma Voice",
+        "published": "2026-11-23T23:54:39+00:00",
+        "companies": [
+          "Novartis"
+        ],
+        "is_oncology": true,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Lilly Deals Chief Says Obesity Giant Is Going All In on Cancer",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS3BHTUZUTlV4Z3U1ZVd2dUo5S09nbzBDVTZMbHgyUGZVeDl2cDNYNGJkLWlmZlJBSUVNeFpkWlZFeEw1SDB6ZWg1TU9pVGUzc3BhRnZyZDU4anpZRmNRQ2ZuaUVjUmtERHhUcVhSekZoNFgtR3ZjTWUzNnEzNnViZnBrX2V6UkVmSTVyaGNkVXMxS3VaWEhod3M1T1JQdV9Vckk4c0NsU3F1NUVCQkx6bVZUUQ?oc=5",
+        "source": "Bloomberg.com",
+        "published": "2026-11-23T19:51:03+00:00",
+        "companies": [
+          "Eli Lilly"
+        ],
+        "is_oncology": true,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Avenzo begins public life, seeks to rival Bristol Myers' EGFRxHER3 bispecific",
+        "link": "https://endpoints.news/avenzo-begins-public-life-seeks-to-rival-bristol-myers-egfrxher3-bispecific/",
+        "source": "Endpoints News",
+        "published": "2026-11-23T15:43:01+00:00",
+        "companies": [
+          "Bristol Myers Squibb"
+        ],
+        "is_oncology": true,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Silicon Valley Promised AI Would Cure Cancer. Novartis Just Said Not So Fast.",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOalN3MUphekxQZHpqVnZuMUVMT053MTI4NnB4ZVRrOHprWUY1d0hJWVdCM2lhdHFqbmtJRmt3aDVySExBU2paTVo5YWhwY1N4UUVXY080b2dPSGp6aW1SeFItc1dqNEJnSXYtTWtnaHJ3TTk2eHVibUlxdkRGRmR1NjlfUnY3QnI1OG0yQm5NQ0JkY3dKdDBfSW9n?oc=5",
+        "source": "Money Morning",
+        "published": "2026-11-23T15:09:31+00:00",
+        "companies": [
+          "Novartis"
+        ],
+        "is_oncology": true,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Novartis chief doubts AI will cure cancer, as Isomorphic raises $5B",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXllVjBfSjFyZHBvOF9vQ0xucmcxVFhQY0ZUbHNDOFZJWGtWd1ZDRTJmMHQ0RnBKWEtHLVo3TDlrckRRV2M4VjlnU3g3LWJ2YzdOWEtUbGM1Nm1qTXVBMFpoT1UxUndQcGczOTR6VEMzM1Z5RFRSYklFcTllOEdrRl9zSlJZOGpoc1IxSUJTRHdzOUhSMzg3WjJ0N2xZRmVj?oc=5",
+        "source": "Dealroom",
+        "published": "2026-11-23T10:53:55+00:00",
+        "companies": [
+          "Novartis"
+        ],
+        "is_oncology": true,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Novartis rejects AI industry hopes to cure cancer in five to 10 years",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ2hFaFNQWmEtS0djdVRPcms0UTZsMi05T19lOEhMN3haeWdVa2p1VFM4bUhHWHFGMEpUcEc1Q0pnRW9lZkhiRzJoMGp4YzdlWXJpcHNyUVl2NmJTM184dC1iaXdxT2lod0diajEyNUFwMXRyZDZzaWV4UmY0OEx0TEhkbXA?oc=5",
+        "source": "Financial Times",
+        "published": "2026-11-23T05:00:22+00:00",
+        "companies": [
+          "Novartis"
+        ],
+        "is_oncology": true,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Revolution Medicines (NASDAQ:RVMD) Drug Halts Tumor Growth in 90% of Patients",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON0tyazhFa1U2cXk5TzRLZDVPTFdZR2lCeG5pZDNxVnRORThfMlI2Zld5LU1XNVdqYU05UWZxZ0x2VVNIVlVPRWVCemxoS01OTklGMHU4bTNqcVI1UnRxcVZoLTBhVk83Nlo3Vlc4YlNTX3dZdUxWdklIWWY5Tk56OVd3d2Itdjg3TjlIOHVhd0d1VldQdmxfVUNDZDEzMUxtY3ZBMHo4QktibE1LT2doRQ?oc=5",
+        "source": "kalkine.com",
+        "published": "2026-11-22T17:39:00+00:00",
+        "companies": [
+          "Revolution Medicines"
+        ],
+        "is_oncology": true,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Hibsago (bepirovirsen) approved in China as a first-in-class functional cure for chronic hepatitis B (CHB)",
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMWlpVXdkOGd1ZU9JZks3LUFLM3ZHOU1pVWRmZVN2Qmp3TGhKUnRpc2xieU9hSzhFYUdGdkROOWlCMmJZUnM5RVlXc3U5UlBXbHZzMUpvRTVMcjRzMGJEaVZ3Mm4walBBQ0RYUnhaZWNuMk92VGRRYlpFWUJwTlIzbkQ5bHBlRjdCN1ZnUExhRWxLVmYzYVVaQXVscmNwZFM3V1lxRXF3YWtEZlpyenQ4Zk9zUF9ZM216ZktNMVJaV2VnVEEyOHQ5T3RXTHU2bzc4RU5oMFpiZFBVRjhwUUZSdkFfRWY?oc=5",
+        "source": "GSK",
+        "published": "2026-11-26T11:49:30+00:00",
+        "companies": [
+          "GSK"
+        ],
+        "is_oncology": false,
+        "is_press_release": true,
+        "summary": null
+      },
+      {
+        "title": "Bristol Myers' Sotyktu Delivers Mixed Phase III Lupus Study Results",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQmZxT2xHNDFQWTM0aHJUMjF5X1RyS1FmTXB1YUFDQWU5am5SUzBWTThDWVNFb1JOekZsaXQ0dVl1a0lIc01nRXQ3dVE0QzkyNXpYVGNmTEN1N05sdEhFblhGLWt5ZlJ2bDdMN1NTOEV4WEU3aXZOV0tnQS1McFNDRzdLVmtwckZIdFFfYnBaWEhaRFRFeHpMR1Z3Q3BrQQ?oc=5",
+        "source": "Yahoo Finance",
+        "published": "2026-11-26T17:06:00+00:00",
+        "companies": [
+          "Bristol Myers Squibb"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "GSK’s Exdensur meets primary endpoint in Phase III EGPA trial",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQkU3MUdEM01HWFlGRnZDMDZXU0toSDRBazB4RjZhVHVuMmMyREdkWHRoR01wbExMdUpxTVhOeTNmdVZSdVR4ZGV1NkJlQi01allxRF9QWkVOdUFsVEEySXltbWFwdXd1VmphTVFBN212OWMyWnVkT01iS19BcHdvcTlGa0VZeEpTQjlNaXprQThSM00?oc=5",
+        "source": "Clinical Trials Arena",
+        "published": "2026-11-26T17:03:58+00:00",
+        "companies": [
+          "GSK"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Is AbbVie (ABBV) Undervalued After Rinvoq Won FDA Approval For Vitiligo?",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbDR2WGcxeXN0LWxoZ2hzRV9nZnBENkQ0VUZlMGdOaGk4dmIzQXQxU25yMlk4MW1hcTVVMGlTWUNhZlVzdGVQa19NVjhXUjFaNFlVMl9vNkZDTC1rQjZVc2VGU2E1d3B3dUJxdEU4NlJlWmtqQ0dWMGxZWldIUlAxR3FzWkpRY2tyN0xvZDRJcmp2ZHMtVWhQWXJEREFOZXhu?oc=5",
+        "source": "Yahoo Finance",
+        "published": "2026-11-26T12:11:20+00:00",
+        "companies": [
+          "AbbVie"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "GSK reports positive phase 3 EGPA trial results",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2VvNUhnYWIzSlRlbU9yYU40M25mZGdhQXBCdFJuYUluQjBUVC1VQm10WDg4MGtBTVVQd2QzSFZrNEctcldldGlMcmxITF9PTzJCNTlneWU4cnJHYkpETHp3R1pQRF9COWJULUFNNlVzS2VnZG5aejNIQkpDbkFVRUxOYw?oc=5",
+        "source": "PharmaTimes",
+        "published": "2026-11-26T11:37:12+00:00",
+        "companies": [
+          "GSK"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "GSK touts positive Phase III results for Exdensur in EGPA",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcmllVHNkdkxia19FRXJoQlBCcTBJWUFDT3ZyYUFkZHJpNU02R0ZqbGhhbFJhU3VGZTZnY1hHS2RLNmxwc1A4ajF2RGtKTmFkb1dyYkI5WG5OUTVzMlh5amJiYmV4dU9Ec21hZlhQQzdncXFDbzU1aDZHSTdHZkIzZGNsZEFRdTVNM1BtdDA0a0VIeEFRZDN2UjR6R3EwZUc1aExlaQ?oc=5",
+        "source": "The Pharma Letter",
+        "published": "2026-11-26T10:35:37+00:00",
+        "companies": [
+          "GSK"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "GSK’s Exdensur matches Nucala in Phase III trial for rare vasculitis",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zU095VTdVdWpFRmx6d01samd3QXkzR1BLSDVmaGd5WXJfaUttcElHMktoNUlzN1JRVTdkaWowX3hyV2piNzl0WHRrZnJyV3QzZmZB?oc=5",
+        "source": "FirstWord Pharma",
+        "published": "2026-11-25T15:24:45+00:00",
+        "companies": [
+          "GSK"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "GSK’s autoimmune success; AbbVie drug gets expanded label for vitiligo",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd1g0WHZJLUNWNzlSODZUcldTQzJCN1cyVU5fSUdVY1M2OG12azZXMWhDa0NfMGV4ZE5hd2pRUGZxc2g4WmNtNnlkX1dTMnFwRndJRW1kcGV0bDM2eTRFVU92WDZXbndIZEthT29CdXk3WUpla0NHenRRM0p3ZFZadGlidzFaaEY5VHBxTEJkbmtSUDZtbkJR?oc=5",
+        "source": "Endpoints News",
+        "published": "2026-11-25T15:22:00+00:00",
+        "companies": [
+          "AbbVie",
+          "GSK"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Bristol Myers reports one Phase 3 success, one failure in Sotyktu lupus trials",
+        "link": "https://endpoints.news/bristol-myers-reports-one-phase-3-success-one-failure-in-sotyktu-lupus-trials/",
+        "source": "Endpoints News",
+        "published": "2026-11-25T14:27:50+00:00",
+        "companies": [
+          "Bristol Myers Squibb"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Bristol Myers Squibb Announces Results from Phase 3 POETYK SLE-1 and POETYK SLE-2 Trials Evaluating Sotyktu (deucravacitinib) in Systemic Lupus Erythematosus",
+        "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPSWJiWXA2MS1LbURTVGFQQldRLXpFNjF3My1ac2Y0UnNETjNHWXNFVzhBM1F4bi1jX3RKQ2dCdnU4anhyaHpMQWJETWMyU1RDSER6eTRYRnl2OWlHcU9jdVVPcGY3RGtzMmNSUmhHRTY2ZlZTRkZtbVZkR0FjVGNCWktVcUlPX3pJNV96ZC1Jc3phcm8xOHU0S3h4VGFHZ1c0b3c1WUp3RlF5b2szMUU3ZVBwYk8tZ3l3OGU4SGxiSXVSaTd3SWdMLTBQZFhFdzBJaEpWUXVYRWhYNE5TWnFTbUZIUkFCeEZ1VC1sY3lnVEkwcXFsRnZsQ2xGdlhYZnRWVENkSVJqMXlUbVBidE5iWWQ3UUdENjMzN0ZMWFRPYjA?oc=5",
+        "source": "BioSpace",
+        "published": "2026-11-25T14:05:46+00:00",
+        "companies": [
+          "Bristol Myers Squibb"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Bristol-Myers Squibb Reports Mixed Phase 3 Trial Results for Sotyktu in Systemic Lupus Erythematosus",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSlpjU3ZJRzE0ZkQ1Si1KN0FNR3psT3MtM016eGpoZGhIUEc4Wk45YldYOVgxRzE1MVl2bkZGcEtlVUxGWkNUSGx5N196M05LN1J4Mi10dENZMjFEdmdfNXZYMzRsdVZqNU1Qby1xdWV1U1IyU0RTVHNzZll0aVRpcDdYa1VQd2E5SUVJZ1BGVXBhOUdVR2lEbVplaw?oc=5",
+        "source": "Yahoo Finance",
+        "published": "2026-11-25T13:21:05+00:00",
+        "companies": [
+          "Bristol Myers Squibb"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "FDA Approval for GATTEX KIT issued to TAKEDA PHARMS USA",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZXJLYVpRT0VlQXQzcGdTaFpvYWo5SG03ZFcwdjNFUVZCU0dPLWFCM1NiM1NsR05lSk9qell3ZTlld09FVkkwU3FvZUg4SXRob3QxMjd5TGhRQUl0WTBFUWpzaFZUdGRNdDZpSnZzTmxDOGNEdjBfWjk4NkpuN2paZU9vUTdsVHNKV2VoYmdYNm5EeW1MakhWN2Nn?oc=5",
+        "source": "Quantisnow",
+        "published": "2026-11-24T21:51:41+00:00",
+        "companies": [
+          "Takeda"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Will Phase 3 Sjögren's Data Change Amgen (AMGN) Narrative",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRUxTY1JQeFpSaFU4SWRJX01qYjBlbnk0dHYtai1hMGUzSDJ5ZDA3d0N1S2pCa0MxanVqdkNXTFV4OEFpNjVtVVgteDJYbUsyRExKOUliNm9fbDRCbW9ld0s5eWI3QkxaRDNZelE5VkJ5V2diRE5FOHdmNEI1TnNsU2owc3FpWmE2cmc?oc=5",
+        "source": "Yahoo Finance",
+        "published": "2026-11-24T16:09:19+00:00",
+        "companies": [
+          "Amgen"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Novartis (SWX:NOVN) Posted Positive Phase III ORION 4 Results In ASCVD",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOakJkVUo1VUROa0V3d2llNU9RUFNLZzlpSFk2eG1tTkdheHdfQTgyeF9qMEg1RkJqZEFwTi1SaFlHTnQtR0lNVjJha0RmcHM3UHBIT2RCbXE0TWpQU3BTZnNfRWNBVWhkU3JiOVE4em1LYmZWTHJMb2M4ZVVVTDRmdGpteE44NkVkNjR6SmpOaUl4LWdSMDZGSzNB?oc=5",
+        "source": "Yahoo Finance",
+        "published": "2026-11-24T02:17:00+00:00",
+        "companies": [
+          "Novartis"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Arcus stops Phase 3 study of CD73 inhibitor; Novartis’ Leqvio eases heart event risk",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMjJuWmltUzluVUd3MnJnemQyU2ttX1VaZnFVbG1PTW5VYV90dWtWb3ZvSWVFSzM1c1EyaFh2N255Sjk5ai1ldlVpNVNQV29ZWE9vZW12b0VNQ2NwVGRRNk9hWXJmT2lVa1lFa2wtWWJobVBxRE9YU2xkR1gzdEJIaXVhUFJHckVfUDZRZ1ctNWMtWUxaZE83OGZ6eXBVQTFqNU9ZOTk0UmItZw?oc=5",
+        "source": "Endpoints News",
+        "published": "2026-11-23T15:51:00+00:00",
+        "companies": [
+          "Novartis"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Weekly Recap: EU approval and FDA review and durable Phase 3 results",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaG81bFVaUk9PUkRKdlZEa0FEN3RVMmtmdjJrX0lrVF9rUmFFcU0xTGkzVHpONDdvaWp4eHlwZ2FxbVRoTTJyVXhSaWNwS09XMDN0ZUJUbFlCSnR6NGUyWENpRjRzRGowY3ZmelYzNU5sZEZLTWhQUThURFBhTGphNFk3enhRNTFyN0tJY2xrVTNESHlxN0U5T3N1dkZGVlVlRFpnSWFDWWFvQ2EtN0czVjh3MzR3ajdXeWZrRGI3QndfdW1OZmRvSA?oc=5",
+        "source": "TradingView",
+        "published": "2026-11-23T11:00:00+00:00",
+        "companies": [
+          "Incyte"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Weekly Recap: Buybacks approved after Takeda payment and target raised",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZjFiOG4yTE9zaTcwSVZHNENLOFg2eDJTZjVwQ1dEdTBiOEN3US02UWk1aC1TVFJGX3RMck1SczlBNE5YTGdhRWtfTV9aRGRRZk1iV0dLOHNqdFFWSmhvT2kxWjhuWFB3SjlFbUliNWVWUE5KcEZMWkZSRnpLZ3AyUVJNbXpxM0dUa2lZZDgtQ0dqbU5FQmpCODVJSGJXWTlOLXU0NXRaVUhfMk9aSUw3eERlc3dLclNCY3dnYmtsNGZCWF9xblFVV2hfOA?oc=5",
+        "source": "TradingView",
+        "published": "2026-11-23T11:00:00+00:00",
+        "companies": [
+          "Takeda"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "LoQus23 Therapeutics acquired by Eli Lilly to advance therapy for Huntington’s disease",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOFoxRFlROG5VejJRVDRxOXlEdDBLd254RE9XZWxCX3JnWi1rWWlKa2c5YllaTEJ0RUpJaDBFTFVCSjlTdm9VUmxld0tqZU9uTFdvYnNWbllYYVF3TnRoblE0Z1ZOUnhUZnFKTndpeUNoMDhRc0F1NzZCNERQOXlmblFPLV9sWVRQRHZmOHRBckhodzlYbi1MRXNCZ2tCM3VNam9SbGpCNXMwY3pmUnl0NlItRmxIT3NI?oc=5",
+        "source": "PMLiVE",
+        "published": "2026-11-25T13:46:02+00:00",
+        "companies": [
+          "Eli Lilly"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Citrosol to acquire four post-harvest treatment brands from Janssen PMP",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOelNJTFFrckZsU09qTnNzUFN6c0I1SlN1cW5Ra25BdmxFWDFRZ1Y3b1pzLXVDeklpYm1xdUk5Q3gtYnh5UUlJbl9CX2Vnd25yVGMzVXpBWUZkNV83ek9KVXZ1aDV4WlR0MGJ4V3dKVFBDbHAyM1pfOFhiTklBMUZrYzBabmsyNWVGREEwZXNCbmFMRnBncURiSnE4U2dfb2JkdFQ1TEJaeFdvbWs5RWdzVGdncHBiWkt1a1h5ZzBLdw?oc=5",
+        "source": "FreshPlaza",
+        "published": "2026-11-25T13:25:19+00:00",
+        "companies": [
+          "Janssen"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Royalty Pharma Eyes Bigger Drug Funding Role After $4.7 Billion Deal Spree",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNczN6TGJZbGdqNGhwcnYxcEFZQjQzb3REc1haWDF6RFdhUmlnc3ctZFRaZGhmRjI5SGpFeGpNcmdvcEdDQmx4bVpNY0JLdUpVOWE0bXZBWGJZckhFS0gzekJZTl81YWpIRWJtMDJTdlBhd3Z3Y2x1YlRSV1ppRUFZVllKLTR4Ql9lY3REWE45MklaRFc2dmlpLVZveVh4Zy1IbnBOdGN3YktHZmxZWWJKRGlia2IwWndEVV9ybzFpdWpOS3dOcTNNOEZjSW9JSTg?oc=5",
+        "source": "TradingView",
+        "published": "2026-11-24T21:12:32+00:00",
+        "companies": [
+          "Servier"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Moderna Jumps as Sanofi's $41 Billion Insmed Deal Sparks Biotech Rotation",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03NmxtMlNkcEs1MHhIX1k0LXQ3YW9vb0VXNXI4a0FUTUxJRHhtdlN1Uld0OWNIYi1ubjlyUFJ5ZkZsMWlGdi1nakVwZE1NeVBPbE9BOTNyVU9McUVMWWluYjRSRF84aldUU2xJQUl6b2ZGclkyR1E?oc=5",
+        "source": "BigGo Finance",
+        "published": "2026-11-24T20:05:00+00:00",
+        "companies": [
+          "Revolution Medicines"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Kymera's historic $1.75B offering; DiaMedica's fetal growth restriction data",
+        "link": "https://endpoints.news/kymeras-historica-1-75b-offering-diamedicas-fetal-growth-restriction-data/",
+        "source": "Endpoints News",
+        "published": "2026-11-24T16:11:32+00:00",
+        "companies": [
+          "Revolution Medicines"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Citrosol acquires Janssen PMP post-harvest fungicide portfolio",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcWVEd01MbE5nUlZCZWZBTHNDdVdWY19KMC1SaE0yVnphbng0cmF1M0IyZkw1MlB2X3VreWdqSFFZSUNkYjJ5bjFLSC1wYng3Q3RxdkFIZ1VNaXFqSC1QYVZ2TlBhODFDWXQ0aDREemNIWFRoTjVYcDdsbDdLZE1xSDJLczdpU2lPVW1nQVFGczhhYThGdDFlQm9aQm9fWVRpNjA3N0VVZlZLRnlQVHhtZkVR?oc=5",
+        "source": "Fruitnet",
+        "published": "2026-11-24T12:27:00+00:00",
+        "companies": [
+          "Janssen"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "148,015 Merck & Co., Inc. $MRK Shares Acquired by State Board of Administration of Florida Retirement System",
+        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWUpzN0NZallQdVJ4d1prdDBZX3FNSDRKTjdabWs2dFNhQ25Ec1FYYlk4T1hfRUh3M25ibS01TGwtSDVEd1liV1NfbGtvM0l5Q3NOMWdzaGhqaFNpTmVyWlU2NlRxVmg4THBNVWFtSVdYcVNGYXNOa3pLaDRvYjJuRVcyaExvMzZFN3RrTDhMdUtGcjRKLUs3YWFqSXZlZVpjRm1OaG9fYXFEQnF0aXIxZE1UaUNzTzVTOG9aZERBTmMzYllyUGhHdmE0VXBuUHJmTnllYVhnMEZaZENVOWUtcTlWYzM5c3RxMkIwcnFsRU9NWldR?oc=5",
+        "source": "MarketBeat",
+        "published": "2026-11-24T11:19:51+00:00",
+        "companies": [
+          "Merck & Co."
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Sanofi to buy Insmed for $41B in industry's largest acquisition in years",
+        "link": "https://endpoints.news/sanofi-to-buy-insmed-for-41b-in-industrys-largest-acquisition-in-years/",
+        "source": "Endpoints News",
+        "published": "2026-11-24T08:20:00+00:00",
+        "companies": [
+          "Pfizer"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Bristol-Myers Squibb: As 'Mega-Merger' Rumors Fade, Valuation Hinges On The Pipeline (BMY)",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOczktbzdBVjdKZDJwZEkxNEtkUFd4UTVIMlVoUU4zVmoxSTRDNDBjSG1YUEdUeEVGM1ZvNkp2WG5JSnE0Ty1VVmhfbkhBNEx1QTFSblJwZ2VmS1R4WjJZZTdIMjAwNDRoTW5UWkswSnBJU2FrM0ZhaEotZWZfN3JfbzVMcnVSSmVNUVQ5VnUwZEtSYzE2YXNxUGJkaVlkTjh5TVhYU0ZrWGY4a2VFWDFmVGEzekZqR1JiWU9uUzRB?oc=5",
+        "source": "Seeking Alpha",
+        "published": "2026-11-23T22:02:58+00:00",
+        "companies": [
+          "Bristol Myers Squibb"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Lilly buys Huntington’s drug developer LoQus23 in potentially $725M deal",
+        "link": "https://www.biopharmadive.com/news/lilly-loqus-huntingtons-drug-acquisition-deal/875448/",
+        "source": "BioPharma Dive",
+        "published": "2026-11-23T16:17:09+00:00",
+        "companies": [
+          "Eli Lilly"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Lilly to acquire Huntington's disease drug developer LoQus23 for up to $725 million",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWGxpQ044NlRhaU9sUTNsdnJfTzVwUkxIVmJNZEZKUy1pUjREaFgyaG0tRE1EdTh6UFdLY1hrZTJRZ0dNcGNBWDF6TV9ZN2xJSC1WZnI0UmVLNlFUbXJMN0g0MXAxOGhJZ3pkX0tpbU43c3N2aHZkakNpbWVidGxPOTcyTHlGX2tCdUk3b3h3bWFLR1VEeGpqY3dTaExET3NoWWxFUEMwZ2o5TnJ0MDNUVVNub21oZlBNNTZURTZvQjlyUQ?oc=5",
+        "source": "Reuters",
+        "published": "2026-11-23T16:02:25+00:00",
+        "companies": [
+          "Eli Lilly"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "GSK’s Nuvalent Bet: Nelkarmi Makes It Two Early Approvals",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hMDQ4Y3ZQQWhfdnZvQXRfUTRoOUZZR2M0c3J6NTlGMllXcjJnam04QWFTUURaZGNnbFAwSzlreDJ1RTIwMThaenRaZkM4bV82bENRMQ?oc=5",
+        "source": "Oncodaily",
+        "published": "2026-11-26T13:18:22+00:00",
+        "companies": [
+          "GSK"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "GSK secures Chinese approval for two drugs",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdTROYVBEOG5YVzhoV0lFamFyWWlZZUZwVkg1SUlhb01aT0ppd29ZR0JHelVrbExTV0JXYUpPMVJ0U0JWOUlPU0hGbFNnTkprSU9pVEJabGVlR3pZN0ZKbS0wR2xhS0NjUXN0T05UYUlkLXdPcjNvQzZiQmlfSWZXWVp4RjcyeUJEdThSSzdxMDc?oc=5",
+        "source": "Breakingthenews.net",
+        "published": "2026-11-26T11:30:00+00:00",
+        "companies": [
+          "GSK"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "EVerZom leads €13.3M EU project to test extracellular vesicles where Takeda failed",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSE00OUxIVWwwUml2N3NMQzdmUlhhQ1FnM1l0OGh6MjZ5NUo3TGMwRjFLcE1TMUVaT0VLTlFQSDZPVm40NUFlLUYzZmJuSWQzRDRZRmd6N1hIMkNjYnp3S0xTcUZkRllYQVpMbDhUeFQ0X25JTjEyOUlFMXBtMFlhU0VNUWYzbDZCTDJHZFdmS1JvRkRwVF9mME9PbFQwSHRKTXhpZUVxMmQ4LUVVY3Y0SEU5U2lwOTlFdHd1RU10VmwxekhUQjBDRWJ3?oc=5",
+        "source": "European Biotechnology Magazine",
+        "published": "2026-11-26T05:02:43+00:00",
+        "companies": [
+          "Takeda"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "GSK eyes approval filings after asthma med Exdensur scores in rare vascular disease",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbzhsZVFMT0hqOGc5NTExTUFNdmRCOUF3ZTNQRUVOM3hFUlAxQzJ1WDNWYUliUVlrcV9vTTJOTG1RUnQtblJ0SXdhRFZvUjUxaDdtbFZfQUs3alo4TDFRZ1BjMUc1ZGRjVDg4bl82dDI0blRYQVlVeUYtM05TMHUxMVRKR251YUQ2SkxfTGoteFE2S3RvbWdOTENQWC1IVEVpaEplNTg5VWR6dmRpdk1zQ0dCaGpRQ2c?oc=5",
+        "source": "Fierce Pharma",
+        "published": "2026-11-25T11:59:04+00:00",
+        "companies": [
+          "GSK"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "FDA Open to Helping Amgen Seek Future Avacopan Approval",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOE9sVUN3dml3ZzFLRl9QSF9JSW85UXVtUmFkY0RiMzdsUXdBdlQzSUdSZmIyUm8yczBvNUxSNUtkWkE4c0hrMVIxYldKZjZqRHJkcHNfeDVReTNjZ2NaeWVING1KWVMzVE1LUU9neG8tYTVyVG9DSG1RRnExdkplQjVpZHNsZDRiRnR2aDhHQTgydjA3aGNlemxLX2xkWHdGVWxYYw?oc=5",
+        "source": "Medscape",
+        "published": "2026-11-24T09:10:42+00:00",
+        "companies": [
+          "Amgen"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Roche Canada's Time for More shows what's made possible when innovative medicines reach the people who need them",
+        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNSWtiTTRMRDJNU1BiYjF6bUo0cTQ1UG5DVGJBMlJZcTFXSi1aNXlJOUxsd0Qzb1ZVUHdXZFlCaks4LV9lbC1saTI4YzlIVWpLakV1Vm5hRkJkODZ2cDJ4NlB4cTlRT1ZqYXZnXzhJSTF0LTVwaklwcmJOa0tnQnNXTFJ6WEJieV9IU2VSdEhLZ3ZWWm9vMXBwb3R3ZWF5cWpULXpWQkwwNndXakdUWDJseVRnN25LcnNYMmlMLUlOdmZNR000YmdkMzZfc19FWWdxX1ZFVjN4djlfSVJPLVZzRk9JSnhneTlFRDZVR0FNNEpSY1ExSHV2QQ?oc=5",
+        "source": "PR Newswire Canada",
+        "published": "2026-11-26T14:00:00+00:00",
+        "companies": [
+          "Roche"
+        ],
+        "is_oncology": false,
+        "is_press_release": true,
+        "summary": null
+      },
+      {
+        "title": "Phase II Trial in Myositis",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdzRLZlpqY1o2Q2NlWTBkSnYxMVZWZVc0am9lZnY4SHVNMzZBTHFDZUlsaVF3NV80bTRSS1dwU3lEZzQxT0dFUVY4LVIzWkxQWGFCRjhlc1I4dnJkZkZ1c2FtZ2R3dlFWWkxqQWpQWDN3ZmI4RGlmNlpPMm5HUjZGTU5nSWFpN1ZuWW8weHk0N2ZTS0NCeUtBQl8wYTYzVkMy?oc=5",
+        "source": "Boehringer Ingelheim",
+        "published": "2026-11-26T12:21:35+00:00",
+        "companies": [
+          "Boehringer Ingelheim"
+        ],
+        "is_oncology": false,
+        "is_press_release": true,
+        "summary": null
+      },
+      {
+        "title": "Bayer to invest up to 500 million euros in Beijing production site",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNHRoVERVQzhoVHUxS0RDbjNrRklmUXQ5aUVhWTFMMnpNOGpadEd6QmlxblFSMGFTOHowTnczdmNUejFlYWMxcVI4ZHJIWEZVbGgyTFU0QmdObXFRd2N0dUNQYWxJWjhvMTJyeEYyU1JneDNVQmh2N0xqU3J0VmI2OE51eGJkVW5FN1d4dkg5amI4RFdhNElITjJIWmpiTzIxS3FJ?oc=5",
+        "source": "Bayer",
+        "published": "2026-11-26T11:26:26+00:00",
+        "companies": [
+          "Bayer"
+        ],
+        "is_oncology": false,
+        "is_press_release": true,
+        "summary": null
+      },
+      {
+        "title": "What Drives Our Scientists: Megan Scharf",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPR3NiSUFObHVGYV9HQTFrSWNvcDJaQ19ZakFVNjVjYng2VEdVcW9kdUFNbWFXMC1zdVBta1VZWndreHNwOW10ZFU5V210VXZVWUJVYkdMeTRsYVJJRHNQVmpRcFlXdTdobjZQd3V1cmx6WjZ0dGpxVmVuRTJYT1JxRWlR?oc=5",
+        "source": "Pfizer",
+        "published": "2026-11-25T15:14:53+00:00",
+        "companies": [
+          "Pfizer"
+        ],
+        "is_oncology": false,
+        "is_press_release": true,
+        "summary": null
+      },
+      {
+        "title": "AMGEN SECURES PATHWAY FOR U.S. LAUNCH OF BIOSIMILAR TO OPDIVO® FOLLOWING SETTLEMENT AGREEMENT",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZ1gwTndwZVlTdzFNNDBfVm5lLTlEVU93RkhnOXZTWUVkN3MySDFtb3k0SkZUZFl0UzE2MnJOeEdPUzVDYmtOTUkwNHFZNnl0bGdYSjNwSTdnb0Vtb1BMaHZsRWI5Q2o0SHJ1UTNyaGpYd0lmMVQ4OTdGM0ZKNFRHaGx4THZoSFZHMzdCV09HTHpYZFlvckg0TjdOdXRlR1NrX01hT19FNVVtc3J6c0ZLTjhiOGozM1BmajMxWUhJNXIwWjY4VVd4d1dNRmJXTkFpeGNWcnJHNy1Xcy1pSXpv?oc=5",
+        "source": "Amgen",
+        "published": "2026-11-24T21:18:45+00:00",
+        "companies": [
+          "Amgen"
+        ],
+        "is_oncology": false,
+        "is_press_release": true,
+        "summary": null
+      },
+      {
+        "title": "This is us. Our company culture revealed.",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUDg0eUNEOXkyVHRUa2hJeml2UVNSTnJJcTRibGJpWUhCeDNmSXhLbUJzQXB2Z2VJM2FyaWFPSnFaOHY2MEtDSmFwMDhPSDJZUjJzbkY3aThIWXhYRVBHbjItWWYyN1JlLWRUTWhtVmw1cXFFcXlFWFFVNzFfcTNuZklqRm42VmZIcS1Kd1VicjZGNHdjMWVnU1l1OGR5a1NlOVdJVnVGc200eEFkMlpGc2thYnNZSHNNa1RoWDlaMXNlOEN3a1huSVNYTjdydTVHQUFRNWhB?oc=5",
+        "source": "Boehringer Ingelheim",
+        "published": "2026-11-24T14:19:46+00:00",
+        "companies": [
+          "Boehringer Ingelheim"
+        ],
+        "is_oncology": false,
+        "is_press_release": true,
+        "summary": null
+      },
+      {
+        "title": "Merck to Participate in the 9th Annual Evercore Healthcare Conference",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTTRWZGxRbUNBdTVhaTI3MmRzR1JmNUN4VmxGUXFtaEZJR0NwTFZqQVR6bzF2Nks2a012eTg2Ql8yLUd1TEoxTHJZQzRiNDIza3BzMTNtSFgyckhxbU1GaGpkdTZ5alhpLWl6dFR6RmRfWm5VT1hLZjkxekNrelFnaFVWNmhhdndjUExob2hXeUs4RDFkRHhvbF9EaTV5TGt5YU41REFLSkM4WTk1RnBpbThseTVTYUxHYmdsVkIyWG1iMk5r?oc=5",
+        "source": "Business Wire",
+        "published": "2026-11-24T11:45:00+00:00",
+        "companies": [
+          "Merck & Co."
+        ],
+        "is_oncology": false,
+        "is_press_release": true,
+        "summary": null
+      },
+      {
+        "title": "Understanding the connections between obesity and metabolic health",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNR29fa2lzRGg3OVRvUFV5VDdBS1lyajlsZThqaTdzUE9SRnpLQnBVUzlBbWxZTVY0YUVoTHVENGlBUUFDdmhxLUREbmNra0FjdERmS0V3d0lkV041MkJzNnpfUlJTVWFPUk84M3hWbVh5V09RYWtuZjhpSHRUOHNreVhHcy1Ea2trX3Z2bzl4RUZHWVRlaDk3RXNsbTNoOUxnYmZIc2szOXdMdHhzcGJ2MW94Y3V6ZzBublVLTA?oc=5",
+        "source": "Boehringer Ingelheim",
+        "published": "2026-11-23T19:06:52+00:00",
+        "companies": [
+          "Boehringer Ingelheim"
+        ],
+        "is_oncology": false,
+        "is_press_release": true,
+        "summary": null
+      },
+      {
+        "title": "Haemophilia A to Z",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qcF9rNVo0dFR1d0JvQkh0VzBNVVpZbXJmY21Kc3UzSlllTWdrdEpSUHYyWF9TWkN4X09uQ1hxTndCd0hRSTY2RTl0ejlNSnFZdHJoLW1NNmxqaUFOenRsWQ?oc=5",
+        "source": "Roche",
+        "published": "2026-11-23T08:00:00+00:00",
+        "companies": [
+          "Roche"
+        ],
+        "is_oncology": false,
+        "is_press_release": true,
+        "summary": null
+      },
+      {
+        "title": "Eli Lilly's $1.2 Trillion Market Cap Now Seven Times Novo Nordisk's as GLP-1 Race Widens",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XVnRzY0FiN1pjVGR4RzdmUC1GNHB5UXpGdUlYTVVMcWVGV3ZUdGNtV3pZS0pVTEF5ZUJTUE9feTl2bTJPeVhvNUlhdmhuS0o2Mno1ajFhNG40MzJWQVRkeFBjY0E4TERjM1l6MWRvc1Y3LWFZLVE?oc=5",
+        "source": "BigGo Finance",
+        "published": "2026-11-26T17:35:00+00:00",
+        "companies": [
+          "Eli Lilly"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Eli Lilly Stock Is Up 64% Since April. Is It Time to Take Profits?",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWVJtQVJiWHJSM250d2tsYWlDa1pIQy1TVmRwM3VUMlBYdmhRbURrQ3NpSW5xYWhZWWc4OXlFVGl6dWlzbnI0bUJ2TURzVVlFcWtBUld0aXl5NC00RWx2S3g3UGh6bGlWRWZ4UkxUTzNxb2V3TUtnaFZ0SElWVTVqUFY0MXR3MDhSRUZ3YXRwdFZZR1E?oc=5",
+        "source": "Yahoo Finance",
+        "published": "2026-11-26T16:43:04+00:00",
+        "companies": [
+          "Eli Lilly"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Spotlight On: BMS, Amgen reach biosimilar settlement for Opdivo",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PWjBoMmk2X1dCWWxfNUJDaExFM3ZLVUhzdi1vN0ZBWHRxVTUzWG55NHczUTZyRVlmUXktUmd4VjVTcVBuN0Juam9rNHY0VS13SmdF?oc=5",
+        "source": "FirstWord Pharma",
+        "published": "2026-11-26T16:03:04+00:00",
+        "companies": [
+          "Amgen"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "A $1,500,000 Portfolio in McCormick, PepsiCo and Bristol Myers Squibb Pays $61,489 a Year in Dividends. Here’s What Happens if One Cuts",
+        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNWVVKMDd1TXNhXzFidVJmaHpnSWhwZUhOMExOTUZ6VTFGbjI2ZzRWQ3VfWFd3UUhJak1HdTZBNWZLMm9FamxiT0FOZi16Z09CVjBRZm52dWhPMk5yeEpOdzl6S3AtekdLMHFGWUIyX2I2eTlKZnhNaV9UdWFZX0xqY1FmNkhOSWFVRUdYajNYZzJ4UHZjQmhyRHB6TEZTVmdQZ3hKbnVic3Q3YXpBa1lNVFpHcnktMGNCaHZPVUtiTVJzNFVUQnJBckp5VVRCb3FUNklHemp3TmJGbnJQeHlpLXpGdENEMWk1MDV6Zm8xYTFXeUVWa0lPaklR?oc=5",
+        "source": "TIKR.com",
+        "published": "2026-11-26T15:45:00+00:00",
+        "companies": [
+          "Bristol Myers Squibb"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Amgen: Buy, sell, or hold post Q3 earnings?",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSmctQ1o3SS1BTE40UWdvVnFINkF6cVFuLTlxYk9jTEc4dTdSdFhpSlNQQVVwSjZQRHhrWWVXbFBYTnlXQUJkZ3FVdXJIV3NKcXEyNFBxbTJHWXlwVXBfX0NNQWxBYjlIMmU2SmpLeHNQeEptM1ItaXpBM0JtWGNxZTIwMEZyWVVlSG8tTXp4NUdHQWw2Z1NmX3ZabHRsOVA2REJr?oc=5",
+        "source": "StockStory",
+        "published": "2026-11-26T10:23:15+00:00",
+        "companies": [
+          "Amgen"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "ABBV Stock Quote Price and Forecast",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ERUxaQkRDRnZCOU5jeFIzMmF0Z2F4ODkwVDZkUkNGaUNuMWJSZWd1UUV2S3FXWk1mMXRZMldfbGJGRW9ZcXRpYUp3R2JpMVUt?oc=5",
+        "source": "CNN",
+        "published": "2026-11-26T09:58:28+00:00",
+        "companies": [
+          "AbbVie"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "New FDA warning could bring more vision-loss lawsuits against Novo Nordisk",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wRW9TZTI5WmVsOHdxT055bjdPZlVZWlNtZ01aRzYxbFUxbUhXcTEwSnhxN1dRcVU1V1BnRnNYVGo3OTRTNjgyWDRoUEJFNlRKQ0dCUUJpbWdtU245c0x4VERvYzBuOEN0c2l1NmJHSQ?oc=5",
+        "source": "MedWatch",
+        "published": "2026-11-26T08:27:47+00:00",
+        "companies": [
+          "Eli Lilly"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Pfizer (PFE) Q3 2026 Earnings Call Transcript",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mZi1MNjFaS3BUX1VxcmZuclh6RUZwcTNscF9IcEYzaHRsbDVLUUlMVjVQdUhiZ1BucEVvRk1ocHNqRzUzVUVFUGRwSHlCQUZFblJrUXdjWTNvS243SFNnU1FB?oc=5",
+        "source": "Fortune",
+        "published": "2026-11-26T01:33:28+00:00",
+        "companies": [
+          "Pfizer"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Exelixis, Inc. (EXEL) Stock Forecasts",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZzlGc3pNZTFhUHBVc29WQ2NKSHlpREUwQzlscGxfWUY0WGhUZGQzaVJ1bXFlYmtHNEtvcDJENmVSYmMydW1sRnlSQVo2a0JyVE9EMjNJWHBIeEhmZmdsQjFFU0JtZ2lielNxc2lfa3JfVlQwYW9sNEtBV2hUdlVsR2FRX3lsdW5OTTlfaktsUQ?oc=5",
+        "source": "Yahoo Finance",
+        "published": "2026-11-26T01:26:40+00:00",
+        "companies": [
+          "Exelixis"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Pfizer steps into in vivo CAR T space with $2.6B licensing deal",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbEJYTUNYd1ZXNjFQaXVrcEg4NlI0aU43V1NMaXVTekJOUzVwejhqbDBHUnN3VXd0V19xc3o3dWx4UDVMTnNTTG9HUUk4cldvYnJLQmQzdTVISjJKSXlhVVRKZ01qN2UyWWlNSW1UbWtBM0tIeS1QM0FqakZxT2szUE1laEdXTEZMTEdZSi1GdC1PMXBLamkzN2R2VkdsbkVCZmR1U2w3UkhxdjBKSHVENC1tYm5xNFNz?oc=5",
+        "source": "Drug Discovery News",
+        "published": "2026-11-25T21:37:05+00:00",
+        "companies": [
+          "Pfizer"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "UCL symposium strengthens academia-industry collaboration in advanced genomic therapies",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPemRWVE1DT2VHQjJPQmFxdFhpVndweUdNeE9JaWRaYi1JYlpjdVBXSzU4V05IVjFOTURmSFhLWldHUzQyQUFqc0pZMWxfb1ktdWNFeUN0MzYtWTN4alBQLXNFMG1KZjVqVnN1d1ZDQTY0WXgzazhEeWl1SGFJRjlhRkhUUnJEdDY3ZDJHSW1wX1F2ZE1Yem9MVmRsZWVjU0dwZXV2MC1MY2tsX2NaOTJiZDdxYmltVm82dV9XNWlsLXcwMWs?oc=5",
+        "source": "UCL | University College London",
+        "published": "2026-11-25T19:52:03+00:00",
+        "companies": [
+          "Servier"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Ono Pharma and BMS reach settlement with Amgen over Opdivo",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVIxV2RadnlpVzN4eHVCaXBWc3VKQlUwSEZGdGx0VXFmN055Y3VELXpDLVF2UGNDMURQNTlCT1hsN2lxSktVV3BjelpMRlgwVjV6V25OTmVITGNJc0NhWkJCRG5GYlRLRGlQZndCMndTYWtXRkpFUldVNEp3c09kQ0pPTzlWTFo5OHQwSHJKX1ZoeHpRRXZuaUs3bHV2MnhiaGF1czVqUzVKcFk?oc=5",
+        "source": "The Pharma Letter",
+        "published": "2026-11-25T16:28:25+00:00",
+        "companies": [
+          "Amgen"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Gilead Sciences (GILD) Raised Guidance, Is The Stock Already Fully Valued?",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRk9UMDZlQTdHNnNXYlJkNldiWkpzclpLZE53VTBPQ2o1U0ZManZoWGY3WXdWc3ZfRFNKMWpxckt2c2FEcUs0ZXRCdkY3UlJ6YUVyZTYwbU9ycGlpb0pMR191NzJwOWl3ZkZlazFqQkJlZTc0Vy1BdFVZRElIWGtGa19jOXJRNmpzQUhuWHFoSUUydEdEWWlabXNPVG5jQnZIc0U0?oc=5",
+        "source": "Yahoo Finance",
+        "published": "2026-11-25T16:12:37+00:00",
+        "companies": [
+          "Gilead Sciences"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Boehringer Ingelheim Runs 10 Phase 1 Trials in Korea as Early-Stage Hub Grows",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdDgwVEpGZVh5dE9GSHRwa2tlT1pudVUxRllwWU9pYkVXbUV4OWZCTlFoN01lWVNUVEo1eDFkbG16TGdwdldvcVBRYVVpZm96RWsxTjRDN0l4dktLOHpFMU1KSlc4N29GUFVoV3E4d3pOcUhpTzdLdlNkM1pOSHhqaGJ1T3pER2d5NnVweGVNQVM5d1gwa2pyUl8ySTZIUXM?oc=5",
+        "source": "Seoul Economic Daily",
+        "published": "2026-11-25T06:41:53+00:00",
+        "companies": [
+          "Boehringer Ingelheim"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Boehringer Ingelheim seeks to expand partnerships with Korean biotech firms, to host partnering day in February",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4yRFg1cW1QUlNXOHNOeE9JMV9qUWFCZmNuTW41T3hNcG9pOHhFTnV4MFNibFBZNFhkVUdCMS16MnZZU0htZF9vRmVmZzJWa1ZkMVRmTExEYXh5UzN2YUllTW1POFpLYU1zSHR1cVVZM1pzQXI4UEZjVURVYw?oc=5",
+        "source": "머니투데이",
+        "published": "2026-11-25T06:04:14+00:00",
+        "companies": [
+          "Boehringer Ingelheim"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "'50th Anniversary in Korea' Boehringer Ingelheim... \"Expands Collaboration with Korean Biotechs\"",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qaW5LNzMwUHl0SEJVY2E4ckNXVFZhcDhqQkgtcnUwaUlyYXF1SXhvT3BpZHA4SEtMM2hfX0dVYzB4RGh4bEZ0dU5XYnhSdzIxdlEtVE5kTnJoeGxTT0w1UFlLQlc?oc=5",
+        "source": "아시아경제",
+        "published": "2026-11-25T05:39:45+00:00",
+        "companies": [
+          "Boehringer Ingelheim"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Boehringer Ingelheim seeks new drug partnerships in Korea",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcm5kTnNKNlZISU5FTEVoOGFSRlFudXN0aUZZU0wyTnpkX1NERENsN2Fvd3RIU1NlTXBEZVdZU3QyN3otWUZMcF9BM0ZYSTYzN3IyRU0yWTJReTd0SW1tcEFyNGVmZlA5YXBidGM0V29MVlU0ZU9rUGVjaTZGbVYwN9IBlAFBVV95cUxPeldWalY5MEJJMlJKM2czc0NxODhxV2hZdVdLQWdDNXN4LXhUTTRyc3I4bGRyZGtIdU9Eay1CODY2TjltcXZTN3ZRUzV0VENuUTlacmszTS1JOXhIT0xHQzR3cVV3d2w2YUt2N2xDa1JaU1hncTg4RmtHeUNFUVN2UnlrSzY4V3FJaHI4UV84YzFaY1c0?oc=5",
+        "source": "Chosunbiz",
+        "published": "2026-11-25T05:37:00+00:00",
+        "companies": [
+          "Boehringer Ingelheim"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Bristol Myers Squibb Announces Planned CFO Transition",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX1dkV0FjOWtaSUlNT09SMGh6VngwMHhhUFE1dTlUWXBTSjRTTVBuMzIxYjNNcmVlZ1ZKbTdDeTJ5LTUwSng0SlZTQmxRR2NQRGxzcUctRVlkR1RjWXk0bFpZWFlwak9qVW1TeS1vY3hSa2k5M3ZpdTJOcVRLRE5RekNYem9tZlRKeUZvT2lra2NCejB1Q3NzU1E3Q0hmREda?oc=5",
+        "source": "Contract Pharma",
+        "published": "2026-11-24T20:58:29+00:00",
+        "companies": [
+          "Bristol Myers Squibb"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Novartis CEO challenges AI cure forecasts, predicting four years saved on drug development",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdWNHMnlzMkZOWnFKZzY2TWF1VTIzWHpoWDRrTVI3YV9lMmFqc0ppeWVMZXZPTUwzdUQ5ZmNIcENxZ0hfTTJqZXR1QmlXaGcyaUItTHRfSDczNXNHNFhJNm5aQ3hWSnNuNWlzY1d2RHlOdDN3R295eWp5WmFDWE5oeWVTUS1FYUZMQlF1X1RZMGwzUXo3UE9Ec3l5TWtvcHlOQ3NVZmIzVkJBU2d1alp5V1dHOUNWVzl4SWNuNHVXMVU?oc=5",
+        "source": "Superpower Daily",
+        "published": "2026-11-24T19:22:33+00:00",
+        "companies": [
+          "Novartis"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Dillon to succeed Elkins as EVP and CFO at Bristol Myers Squibb in March 2027",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWjNOdmp2RHozZmd1cnRxaTBtX1k1MDIzZWxFeUVxZmxyQmJXX2FscGRNSHhzMEwzUldxenRMemp4WXN2MXJaQjlZOGJjbHdzUV9Xdy1HQlZ4UDVBcXR4NnV3bzdVMjZydkJTQmJnSVpTeVFUd1M2a2gxSDUxaXItcklkd29KVnBRMjV6a0JyYVdURW5XRUZONERjMlNfMzNkUlgzQW1kdDVCOFNQVDZyOU5qNnNqZ0x3Nnp0YjhKWWg?oc=5",
+        "source": "ROI-NJ",
+        "published": "2026-11-24T18:49:15+00:00",
+        "companies": [
+          "Bristol Myers Squibb"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Bristol-Myers Squibb: Beating Inflation With Rich Dividends - Promising Portfolio Renewal",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVkoxcUNoR1hwY2xWRnNCQVdrRElHUEN4TGtDZjRveVQwSlVIVmFfWTBQRy1LRW5fQjdWU0cwS3BIMEdtVEEwNktNb3hYU0E2WlZSSldsV2V0T2FBaEFfTnRFdmdTc3VJQ1czOWZCSGZOSXczNkp2cE1BZ2dtb1RydHRObm5xcS0ySlNBVGZCRjJHc1A3SzRCRjlSVGdoOEVjSnUxYmVHcGZldkZOYXNYT1BoNHJRd3BHS0JSNlZ1Y3FESUVMRkE?oc=5",
+        "source": "Seeking Alpha",
+        "published": "2026-11-24T16:30:36+00:00",
+        "companies": [
+          "Bristol Myers Squibb"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Eli Lilly wins dismissal of Tampa General's 340B drug discount lawsuit",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNODAyalJnay1NVHloaVI0MURyR181aFJHZXVCZWlhRG9ZRE1tamU3dEtSUld2UTF6NUVFZzZWTFVNbXBfMWRvMTd0VlFpWkFwWHNfTUR3QWdRY0dLaXJfOGtJazA1SUxNYnJ0b0tKZTZDRktHNVdKMHZOSEIwQ3JxNGYtb3E2TzgyRGNtWVdoUFlIY0VkTVlSWUxxY2VYUlcxa0dFN2ZmSUk?oc=5",
+        "source": "BenefitsPRO",
+        "published": "2026-11-24T11:50:49+00:00",
+        "companies": [
+          "Eli Lilly"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Bristol Myers looks within for new CFO as David Elkins plots pivot to Coca-Cola",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUENpNkQ5dGR6NkFHcEFWc21RT0JUbkhuQUVFa1h3d2hyaFZCWUQ5Rm5zQWtGVnR5QmpGUVpjN1l3YzRXZzFYTEZRcnlmWldzSXBXZHhNUlNfa01wdENqYjZqSk5xUktrMEN3Mkgzd3BGZGh6dkY1ZS1xQkhuaTRZc2lybjVoVk1Ja0IwbUZobTZJNm5zb2xqemZuemN0aDhfdnJxNktqbkI?oc=5",
+        "source": "Fierce Pharma",
+        "published": "2026-11-24T04:25:35+00:00",
+        "companies": [
+          "Bristol Myers Squibb"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Tampa General loses 340B lawsuit against Eli Lilly",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQanZrZ09JRlJEMkp0WlFGVlpjWjF5Ml9GQndwbXpoS2ljNFZvWElMaTZuU09Mb01mTVVEQTZ0ZjU4Q0RiT2xyRzJLeThCcGtVQThWLXdqZmFQbkk2T2RMN21LQ3dlTEtjV01GMjc1S01Ic0MxSjhLTWs0S3BQN3dfQ3ZFbmZrTVlQZ3IzOERNRE5WVWJudV83bFRINTRoR1VScEhzRnBsamxRc0w1?oc=5",
+        "source": "Healthcare Dive",
+        "published": "2026-11-23T17:43:09+00:00",
+        "companies": [
+          "Eli Lilly"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Merck & Co. stock: Erste Group raises FY2026 EPS forecast",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbHVEekFGWWF1WUF5ZnF3QmxKQy04YnJEd0JmY0lzdzkwbWI0dTFhX3B3YWdiWFVPMHA3MWRSUFpjRFpZd281bmVnaHBucjJlczE0Y2V2dWtkbk14dGxKcEVpWDBXeW1VTjlyZkg3TjNWd1VrQ2JsQ283MlI2QTRFbnhYRXFhUlpIbWw5WkRUTi1qUVBOdjdlLVNGMnMxSXUxNkpLR0htZnAwRUpJUTBMMXlPci1QaDQ?oc=5",
+        "source": "ad-hoc-news.de",
+        "published": "2026-11-23T15:45:53+00:00",
+        "companies": [
+          "Merck & Co."
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Novartis girds $5B Leqvio sales forecast with early look at cardiovascular disease ph. 3 data",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdVpZUXRjTFFNRTk2Qk4xcXpNN2FmM3ZXUUh0Um00dVkzemxORVg1SXgtTllqTEo1Q0NQYjdJWFdqamtLRER4S2hQaS1aa3ZjMmNqd0JOaENrRUtjTTFJWlRfYmRXaDZmWUJwVkh0UkhuZE9wLVJXc1k5c3FKX0s0WnBTYnRBaGlRZ2tIcV90VWllWnBWa3RteGRYbHl3ZVVmaXk4TGx1ZTZJVHlRQ2t3U0h5YVE?oc=5",
+        "source": "Fierce Pharma",
+        "published": "2026-11-23T15:15:20+00:00",
+        "companies": [
+          "Novartis"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Novartis CEO says AI can cut four years from drug development",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXaFFCT0pYdm5sZ3VQY0VWdE5vTWVDV3VnTGxXSEl1Tkx4THVleDdOOGp0RG5hbTdiYUZHVTk5a3NySmZoNTRucmZEdWRJR3Vuemc?oc=5",
+        "source": "MedWatch",
+        "published": "2026-11-23T13:41:11+00:00",
+        "companies": [
+          "Novartis"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Gilead Sciences Has Raised Its Dividend for 11 Straight Years. Here’s Why the Streak Looks Safe.",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPd0RXNVhSV2hmMlQyWEc3OW5MSXp2ZnJuZmpQUGdfcldTcEFXOUNOU2VNcGozaVR1Z2lrS1cwVkI4QUplOEJOVkozNTc2RlExZkZpX1AwMnRVUFVPTG9Kc3FUaWNab2FvV3BxWkFidWR2Y0lFMEhOdEJGUkM5cDE5OXZ6dU5tQnBUTkxEY2NqMGZQZVdpSnBDX055ekVVNGM5X2l0eFZOQzE5cmV0S0ZEVnFJM0hEaUdXaS10UEtPQVExM25PTGJPX002V0s2eDNNRmc?oc=5",
+        "source": "The Motley Fool",
+        "published": "2026-11-22T14:53:02+00:00",
+        "companies": [
+          "Gilead Sciences"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Moderna vs. Pfizer: Which Vaccine Stock Offers More Upside?",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNmNDVDNpZlNMSjdkVGxuYUtydnN2Q1BsbHNLSDI1VHhQUXFUa1ZIdGY1YmREM2FSSGYyZS1DSnRlcW9sX3RSS19peDl4MXVObmVBMk9peU4tTjJYbXFXMHI5VnRFMlJWaDBhdndLVTlVVG03a3hOelNLNjhPNWRqNndGdTlheE1YQ0s4ZzB4RURyNGFLREpZYU9GTGtuaFZmVTBiWmw5RHJmblVFb3o5SllMSmR4VVVvV0NBV1lmVEE1Y1pZY3oxbDdTUWt4Wkg5MDYxNmZibw?oc=5",
+        "source": "The Globe and Mail",
+        "published": "2026-11-26T17:58:21+00:00",
+        "companies": [
+          "Pfizer"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "New Himalayan Route Took Four Days to Climb",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80TGhVVkMtRjN0RDFsMmNqaGcwU2QtM1JoZEFkN0JvMmJyR3lLOUtNNnZlMzluZVF5YjdianVlMHlZZVdid1pObWxjMjBENEFBbElSTjRvUjhsU19LZ2g2S1NOc1MzUFctWHUtMUpBTVhjdy1UVk1NZA?oc=5",
+        "source": "Gripped Climbing Magazine",
+        "published": "2026-11-26T17:47:19+00:00",
+        "companies": [
+          "Takeda"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Temu backs down, pledges greater transparency on prices and reviews",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaExQSXp5T2w2MXZsVkZXWjMwX1c1Q2lfOTE5Tk1hRjF1bEkyeWdkNVZaZEcxQ281czBvSF9ZWnI3dHlWaEMyVWhaTldITUU0WW5zeFQ4R0labWZGczVSVDNpR1UyeDJFSzRyMU1uS3JhV21XR1hESGdENEVuNWxlU2dHeFRGb0FzWG1kN29xRnRWMFVKR2NHb25nSXZxLVFhV01WTHdFN3dUVFZubG1VVlYwb3g?oc=5",
+        "source": "FashionNetwork France",
+        "published": "2026-11-26T17:12:11+00:00",
+        "companies": [
+          "Pierre Fabre"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "AbbVie Short Interest Rises, Remains Below August Peak",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZWNuOWJoR2Z3d1p4MGpBNTdFR0MyN1NYTEp2U0QxM09Va0dLTlpVRDhsVEF3b2pDbVFGaUVSX1JvMWwxQUNYbUdFRGpCUzA1cmhqUzNUdWpoRGk0aEREQ0RFNzR6YWFHQkRVNjhVNy1KalRLS3pfSUYwZXRDUWNpSl9pSWhRb1QxOHVaT3VZVTFLVmt5aFZpeGh1bm9VSEYxMzdLZi16dGJwQ0JWbHlVa3c5V2xXS0hWcmVz?oc=5",
+        "source": "Benzinga",
+        "published": "2026-11-26T17:00:16+00:00",
+        "companies": [
+          "AbbVie",
+          "Amgen"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Confirmed Lineups: GNK Dinamo Zagreb vs. Bayer Leverkusen",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaTVDajlWX2dVcXJxSUNjRVVKVUthbW1DWlpENXMyaDl6U1pFZ1RLVnYteE5SVFRmREtfcFZDcTFLTm5HRjhBMGpzWGhleEZ1Wi1sSWp6YV9KcWVWTXFGUDkzV2ZFMDhqRExmOExjeldfUWctY01DNEFMQUhZclhfbXc5aWtuaVp4QmZyLWw1N2l3Q1FxbVE?oc=5",
+        "source": "Yahoo Sports",
+        "published": "2026-11-26T16:44:00+00:00",
+        "companies": [
+          "Bayer"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Judge Clears Bayer Roundup Compensation Plan",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbEh1TXp2SHhvY2tJWlU0TDBBMVBXSEJIQkJCZjV5aFBpRVIzaVd2VDRRSWtCeU1iNGgtN0t1Q202Qm85UFlLMF9ONGxwa09WNnJIalNjRElqblZEN0duQk5sYXJ1WmNZOVlDM2J0VmRhWFZDUnBRWm1ONVp2RkhhQjJnLTJVT2hJZGNFeU9rRHBPUDJGaVNr?oc=5",
+        "source": "Farms.com",
+        "published": "2026-11-26T16:30:21+00:00",
+        "companies": [
+          "Bayer"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Invest in the Biotech Behind Skyrizi, Repatha and HIV Medicines for Passive Income: $90,000 Across These 3 Drugmakers Pays More Than $1,900 a Year",
+        "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQM2hEU1ppYno2OW1POHVORjJPREo1X25oQkV2M0tFZWFiTUxBdTZUbUhpTFc5M3JDSVExZ0c1M1RQVlNJMUdWQnpFX0FHZ19FaTdmbEZfOWNLQ01wMUljYkUxaW4ybm9ZQUl2OG5WeGRXRzRkT1Rjd1JwejVZdXIwT1I4NHo1aURXOGRpZ09jVGtOV296Y0tpWHp2V3BTS3U5c1VIc2s2X2ZFOC1wVkdsbkhTbmRvZXVaNHRkQlJkZ205WDhOdjdGbmRoTUcyRS1Fd1N0aXIzYWhMZ3U4T1RZcU1LaEFnMjN1cHdnSzdLVzItRTVpMm1CdTYxQloxZHNTNlA4MXIwZWJnVzI2Uk1HcENR?oc=5",
+        "source": "24/7 Wall St.",
+        "published": "2026-11-26T16:22:00+00:00",
+        "companies": [
+          "AbbVie",
+          "Gilead Sciences"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Eli Lilly Is Now Worth 7 Novo Nordisks. Here’s How the Gap Got So Wide.",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdk9BY2c4cmo4U0o1cmJITDVmeGJ4T2NiUGZHcnZHb21rSXFHMDkwd3ZaaGpNUGhuQ2JGS0JpdzRSc1lPdGxzUlNWLVlvb1k4T2NYT05QR2tEQ3YwcTlndGlybmM5cXlZN3lFV1BHeXl3dGtqWkxIZDY4azJ0SXpVOUM1UzNyNXpvcHR3c19jWno0ZzJKdjlPUnoyOGdWZ1Zmd0VOLTFNR214NXZ4TDhkaGUtd2IzcjRrNXc?oc=5",
+        "source": "The Motley Fool",
+        "published": "2026-11-26T16:20:02+00:00",
+        "companies": [
+          "Eli Lilly"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "GSK's Twice-Yearly Exdensur Outshines Monthly Nucala in EGPA Study",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONTFoTzFZYzBTVU5EVHFpQWR5RWU2WkR3R2FTM3NrTU8tU2h6dW1WQ3lwQUJnR2c3c3ZzZ3Q1RlBnSnM0Y2RVOFZWelRGZVcxUEs0dFdqTDZxWU1tc1NaaHZrcDN5VE9xWEFPVF9kTXZIb3l4OFllT0FhRUxia1o2bC1RT0VwUTBVa3VlWi1DdGVsNlgwbDJ4WGpubUYwQQ?oc=5",
+        "source": "Yahoo Finance",
+        "published": "2026-11-26T15:38:00+00:00",
+        "companies": [
+          "GSK"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Bayer commits €500M to expand drug manufacturing in Beijing",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13azZjcHdkYmJQaXBuWnIyTVF2dTNBRE1SbG9tMHJaaTdZdm9jY1BYaGpiZlIyRk90TUtLM0ZlZmQxRXhfRldOUUtjNjdleVFtYWsw?oc=5",
+        "source": "FirstWord Pharma",
+        "published": "2026-11-26T15:37:58+00:00",
+        "companies": [
+          "Bayer"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "REG - GSK PLC - Director/PDMR Shareholding",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbUdOX1UtYUt4a1R6N0F6RF8tMG83cjdzQjVZUUFneWJBMXB4TURKRGRJVXloMG5Qal9jSjV2NVFKaVE1bHVPcWdoNGQ1SGc1dk96bEVWR0hnaWpOMi12c1JpQ1R6LVVNTnExUGk1ZjVnZ1dsc29BWnB2dlh4YndjSlBPcGxKY3ZFaTllZFhFYkZIRmtOVFVRVV9YaC14VnI2RWhTbk04NWpraFNRRUM4TVMxY1k?oc=5",
+        "source": "TradingView",
+        "published": "2026-11-26T15:30:01+00:00",
+        "companies": [
+          "GSK"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Amgen Shares Up 77% Since Model Pick as New Drugs Outpace Patent Fears",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81Q3phTTBFTnROZmZhQjEzdnNOcEQwbXNBc2RYSWhqR2ZqTlhRY1NHRmVDYkZJdFQwMl9QaXB0bjNxblhQVGJHbzMxUzdmdENPRWhGUml3Um5JRUd4VWsyRks5NnRzeTlqek14eFljaFBsWkNGT0E?oc=5",
+        "source": "BigGo Finance",
+        "published": "2026-11-26T15:25:00+00:00",
+        "companies": [
+          "Amgen"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Ghana recorded nearly 593 diabetes cases per 100,000 people in 2025, GHS data shows",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11QzVsRzRwTjBPbXk3OG1LZmlKUXhlVC1wZlYyVklJV2l0ZlprYXBrRUlEWWdNUkdRZ0ZkQkEwdEpzQlJNMUhWVUxGN1R1UC1nSHdrcHJFLUFON0hQaU1KeHMtWUk2RmZHMDV0Tk0zNXI?oc=5",
+        "source": "3News",
+        "published": "2026-11-26T15:00:09+00:00",
+        "companies": [
+          "Boehringer Ingelheim"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "EI-GSK - Boeing 737-8AS - Ryanair",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pUWFuYXBEUVRyUnZsenhUaXZ2Y3VpMmVfUWU5LTk5TjJjdjJPVUU2eTRtc2NhY29pR05mdW9uaWVqT0ZQQUR4NjJwQjhsZ0lHc0JSYzNKaEdtR19odnBV?oc=5",
+        "source": "Flightradar24",
+        "published": "2026-11-26T14:53:19+00:00",
+        "companies": [
+          "GSK"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Health Insurers Are Bleeding—While AbbVie Quietly Climbed 20%",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS01CbmdhRENYT0dZWV8wVVhlUC02MFFIc3JkU1BFeFVhT1FQbUJWdnRkd0Q2X05TRVBFT1J0aml0d3VhRzJ2RjBveHZKZ0QzUldITDZsMWhHUHF2NEdKLUxyNmNweVNHTDlucDRfeFp5YkF2NzdWNjVERVM2SHR6TE1FX2hoRzJfb0RWV1A4WjlrelJ1eVZFalVOeG9pYlN2UTA2MThJSG9CT3VWOUNoR3VVS1dYdVk?oc=5",
+        "source": "Investing.com",
+        "published": "2026-11-26T14:17:31+00:00",
+        "companies": [
+          "AbbVie"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Dow Investors Chased Tech Swings—While Amgen Quietly Surged 77% By Investing.com RSS CTA",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWU51cENNLXY0cEZjVzlCZ3JBX0tXdXk2NU1uVG5PT292elFLbVZwUHhkNUhyUS00MlQ4LVlPUnlrQW4wWExtMHhGcjNOLVQ5MUo0ZVFIZ0dyRmR2OGNaNGR3Mm1LNzN0UG90YTVVcVZhTlFxZVdDMy1LVWxvV0R5MWJTUHhHUjBISklRajJsWU9iQV9iQVdEMVNsWENmSlhvY0ZRUkhKXzlMX1NKb3VXSVpQTlNXUVRFc0E?oc=5",
+        "source": "Investing.com",
+        "published": "2026-11-26T14:17:31+00:00",
+        "companies": [
+          "Amgen"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Bayer to invest in new production capacity in Beijing",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQTV0Vlg3elB1QnA2X3NGZFNlbFU0RDAtcm1QQWFZUUIxV3ltMjdTVTlMTmE1SmQ3SlF4VEJjOTVJU2pfRTh4VHJaOG4xMl9IWFJYa2tIdGtyRm9NMGJxamV3RWxZMmdYUl9hdU95TFdRSFJoRWJ5ZnJuWXZQQjMzeG1peFIySnRVUUNOazQzaDU3N1ZpSmFlaTZQX1dGV0E0YjNiaW5PM1FoZw?oc=5",
+        "source": "marketscreener.com",
+        "published": "2026-11-26T13:58:21+00:00",
+        "companies": [
+          "Bayer"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Bayer plans €500 million expansion of Beijing drug site",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV2JHbm1jVlZEVy1zOUhRQ0szSnhNekctZVNNbU1GR1Q4dVRRUnFQNm96UjdXZENtTlJWT2VSWjZfbTI5cTdkeVp4NFJUbFZZTktLRU1JQzN6NnRRQm9fdzJqTDRqTlNzOGoyMVVuOExSZ2VORHlhSFNfdWpKeDItOHJuUjJ2eGw3T0YtTnFVcFJKMGJSaVV5WWp3?oc=5",
+        "source": "Yahoo Finance",
+        "published": "2026-11-26T13:48:35+00:00",
+        "companies": [
+          "Bayer"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Pfizer Inc. (PFECO.CL) stock price, news, quote and history",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oTGdYZGQtTHRnMDB4R3k5cWJ4TndEN0x3NFNoN2pGVE80QlU1cU5nNzZaMEhYZ05aOEVwSVdjS3RQemJLQ2hmWnpUamNMNjVNUUVPRzM1R0dnYVBob0trWm1VV0thUQ?oc=5",
+        "source": "Yahoo Finance UK",
+        "published": "2026-11-26T13:34:10+00:00",
+        "companies": [
+          "Pfizer"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Alvotech to appeal US injunction against its Simponi biosimilar AVT05",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQXdfd19FYldXbG8tUlk3bzYydzltZGNHWTJlM3hGZExlRUNsSTNGazh2YzRTZGwyQjY4Y1JPQ0RZT09TckhwQ0E1VjB4QmJyUm5zcHdzRGlWSFFibGliMnZYdXY1U3Q5NTVJNXpLVnhldWswUFlmUlIyWUZaSDdUWjFCX25MMFN5SFVOR1lLamd0Mk54?oc=5",
+        "source": "MLQ.ai",
+        "published": "2026-11-26T13:09:13+00:00",
+        "companies": [
+          "Janssen"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Netflix has axed 'Amsterdam Empire' starring Famke Janssen after one season due to scheduling issues. Read more below.",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTlVoTTE5M05VdFJTbXRaa3BjaWEwMG1RWktabWxEaDU3eEM0d1B0bDBsdGg1NkxzMXQ5SzBha1M5V19CSjZYN1dGWUFwc01FcmNXYnRsNlZsOGhwTXNzREhkaGNNdHlGeVpfMXJrOVFBSWxweml3VV9OemdzZFMxQjV5VjZ1cjFvbkQtU05rcXIwaGx0a2w1NWk5Vmc2aWEwcGh5SWh0Mmx6aGpsSE9RWUt3ZFZrVXlmYTBqNU9fWUZzLXRwZ0I3cTRMUTJtQkt4WWpSZ2pn?oc=5",
+        "source": "Facebook",
+        "published": "2026-11-26T13:00:18+00:00",
+        "companies": [
+          "Janssen"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "GSK's Rare Disease Breakthrough Puts the NHS's Appetite for Innovation on Trial",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWjJPVkRwMjRlclhYZnZ3a0pwMUVPZ3UwZG45NzRkaVdhRlktV3NlVm1ETU1oUF9vcGx4QTJCMU1vNU5SVWxhOEJhTmM2aF81cmQ2eUtwRWZZcFN1cnpQXzFiXzBlRG1zX0xKOXowWHBPeEdIeW9senRpWnBFOC1vclh6MTJxbUZITkhUd2NELW1iRkxTbEtwNHpSb0tKUnhUZDluUXRocVVhSF9OU3lqVEVn?oc=5",
+        "source": "Distilled Post",
+        "published": "2026-11-26T12:49:14+00:00",
+        "companies": [
+          "GSK"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Biovica: Validation from Genentech ahead of SABCS",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV1U2OXcxN2xoMW9FMW56My1fRVp5QmtPQzctcXh1LXA1ekRUYkh2MEpjRFMxbEszR3BJOUtCRmtNWlFPLVdTLVF6bGh0c0xSM3NUc1luQ2RuVWZNNThmUUlPeWMwUGNtVlZSUFd4aHo4VUEwNHRnMUFxUEptWDM1eVhnU2xMeFFtMFNMVE1wemVuWUF6ajJ1UWhGMVNFSEJrSk5fcnNocHlicGNuaU5VRW9lMjk?oc=5",
+        "source": "TradingView",
+        "published": "2026-11-26T12:49:00+00:00",
+        "companies": [
+          "Genentech"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Gilead Sciences, Inc. $GILD Stock Holdings Raised by Jump Financial LLC",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdHZyd0EwRzRhN2dsX3d6X2NwRjBUNTBvUU5md0dxaDl0cTRBWVFxN1ZBQVhzdDBFX2ZHMTVGd053NlowZ3BCdmZPS1pCYjRZbzNKaFZoeEJYeDloWHpZYjktRjBLZGZmdDR0MVBHc1hQeFRsTHZtU01MUDk3SGlBeVlzVUo3WF9YbEFOcEVKck96aGhodnU1QlFTaW1YNTQ2YW5ONDBVc0lLUnN1THdVNXctNXo0ZDF6SU9fTDljMTJDc3c5SDVnVg?oc=5",
+        "source": "MarketBeat",
+        "published": "2026-11-26T12:03:07+00:00",
+        "companies": [
+          "Gilead Sciences"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "190,633 Shares in Merck & Co., Inc. $MRK Purchased by Jump Financial LLC",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZjBUaFVscGdHYnVBYURuZEszLTJFaTZvR2NsZGZXZHpJNzBLczFaM3JIMl8ydEdpMHI3Y0hlUDB1V195c1N5a0t6UmstaDVRM3hscE94SkJfQ1kwdkRTU1pJbE44OVVIRnVabDAyblp1SXVMTUdDemRuSjdMbGV5Qm81M09tV2xoQUpCTXEzMXQxTHlYLTJFdWx6OEJSYlhGc2RWUEpadmxxbUtacUl2bTR1VUtjQldYOVdtcUpoUFpjYlBk?oc=5",
+        "source": "MarketBeat",
+        "published": "2026-11-26T12:01:08+00:00",
+        "companies": [
+          "Merck & Co."
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Video: AbbVie, Lilly and Definium on Psychedelic R&D",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUFVxVF81VGhlWHhWZkRTcW5kdFBndlNQMVFVVEo0eXFIbkc4UWhncWtBOTlnZHE3cHlQazBObG1ablMyRldMTzI3dFNaV3I5UzczaU1fT1RHVXBTTFRsZVdyZGNRX2F2YkNjZWtHRGxUbVRCNFlkRy1peTJOd2x2QWQ1ZjBnVy0zd21rMg?oc=5",
+        "source": "Psychedelic Alpha",
+        "published": "2026-11-26T11:53:40+00:00",
+        "companies": [
+          "AbbVie",
+          "Eli Lilly"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Roche Blood-Based Biomarkers Show Potential to Streamline Alzheimer Disease Diagnosis",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPam9EUUYzWkh0dVpkeU85OUxKTDV5YlZiSjh5elBVQjcyanBXZWtuelZ2LWVVbFV0QW80anM0N1NLbTh3dm9fWTZFdEZVc0ZtUS14OXMyNlJhWWFFQ2Fua3otOUpHR1EyV2tielcwbVdqS0JHOGgzalpWc3BGUXhNV0hOSUhjN0pKSUU3cGtPb3JNbEwxWjVoQk9HMWs4dw?oc=5",
+        "source": "NeurologyLive",
+        "published": "2026-11-26T11:48:45+00:00",
+        "companies": [
+          "Roche"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Video: Eli Lilly’s Carole Ho on Psychedelics",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWUtWV2dLZlUwdzRic0w3Z2p3MmtoOV8xc3F0NjlMOE9UenBrSXdKUnZ2ZGFRLWFUTXYtWGRCampZcy1MbU1LQTRhdERfU3I1RWNlejJtQWFwMDJ0MkhxOUxsWlg3eVdkdndTdnlKN2NpclVLS0JZbGtybk1oX010M1FPMA?oc=5",
+        "source": "Psychedelic Alpha",
+        "published": "2026-11-26T11:33:32+00:00",
+        "companies": [
+          "Eli Lilly"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Exelixis, Inc. (EXEL) Stock Price, News, Quote & History",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zc1pHQWJhRjdfX1pYaHFRY2pKZkx3SWV0dTA1VU5TdmpCMWpFUm1YT0JTS0MteGF6X1VhaldrS3VoTGc0dmh0TlYtZ1NidkE0V2c?oc=5",
+        "source": "Yahoo! Finance Canada",
+        "published": "2026-11-26T11:18:06+00:00",
+        "companies": [
+          "Exelixis"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Swiss Embassy, Novartis Thailand host 4th Annual Cardio Catalyst",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbTN1cU1mRzlESHFoWkJGbll3RlRZT3lmUXZ3YThXaFJlTTJRSGJIaEJSeXBCNDlkQTQwbjg2OWZVUDM0NTdJYkNmaVJKOWhYeF9BWUlRa2FqSDZ4NVdrcEZ3YTEyYTVPMk15S3k0eENXTzRqNXNLeldnNXF6UGNNeERpTWVSMW14TnBrVk9DTTZWdDg3Smc3YUV1c1FLeWw1REdRSUdVbl9DSHdHeWRod2lzbHlpM1E?oc=5",
+        "source": "Bangkok Post",
+        "published": "2026-11-26T10:47:00+00:00",
+        "companies": [
+          "Novartis"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Gilead Sciences, Inc. $GILD Stock: Dodge & Cox Cuts Position",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMC1lWF9aeUdUSVBXTmRVSU1aSHRBbmV4SmlJV3VGWURvR0RwOWhvR3B5M1EtX0NxVW1XZE5zT2Y0Q2tfak50RF9VWXN0bldGX2FQU2laUzYwcXhyOXZpcDljMDB5M0JXZVpLU3NhMmdNNVQzUlRqR0NsR2pjY01SUFFmdkJZb196by1sN1o2RllsOExybHExcUpZTjNyaFBjVEVQaVVBQ0RwN1BjSmZaRkJzTnZRQQ?oc=5",
+        "source": "MarketBeat",
+        "published": "2026-11-26T10:02:23+00:00",
+        "companies": [
+          "Gilead Sciences"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Netflix Axes ‘Amsterdam Empire’ Starring Famke Janssen After One Season",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ3R5VXNDOXBfRnhNSGw2UHVPSUItZzhiU0NZWWNzUFB0S3hjZnFIUFJuaHp4dTdyeGRUbWNZSzdMdzBicXBBZ2p2UEppMHctUUZqM01iU1ZnczF4ajExN0UwWVVOdnZ3eHQtck9od2gydnJVdUoxRzBhdWxxU01YRVZkLWRrS014U19qRXl3RTJpbXd3N3dhUHh0RlJXTVFqU21mcTJFWDN1Ukdi?oc=5",
+        "source": "The Chenab Times",
+        "published": "2026-11-26T09:57:06+00:00",
+        "companies": [
+          "Janssen"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Takeda Pharmaceutical Company Limited (TAK) stock price, news, quote and history",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJSFc4SFk0dm5teEYwN2F6MUtkeXhuM0lOMVBaSEludERQRVlfTkFfYmNCRUVtc0N3RWdjSFFFTmtVMVdabzlVSkNwMFRtSW91?oc=5",
+        "source": "Yahoo Finance UK",
+        "published": "2026-11-26T08:27:12+00:00",
+        "companies": [
+          "Takeda"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "December 10: Shop and Stroll at Roche Harbor",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAyN0s3QUREX253UXBsNUkyU0FZU0JURk9ueThiS1o1VnE1Wkp5QmJBRlc1YlBRTGhabEdWS0JLUXhzd1FSb3JxSk02RGw2cWNTd1JaTHhhZXhIXzhiVl9mTXhlVVk4clVWTGNHaGpuWUFiV01jT2lQcWZxNTU?oc=5",
+        "source": "San Juan Islander",
+        "published": "2026-11-26T07:23:39+00:00",
+        "companies": [
+          "Roche"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Revolution Medicines (RVMD) Stock Looks Richly Priced As RASONQUE Data Lifts Hopes",
+        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOb0tfamtkSHE0QTF0QnZqdEY4S2xLdzZiOUZsaXgwa2JjelhwaWtYQmNIR29uRnh3Y1ZPNWdpVnUyZXFCQk1nNmpqT29PMWlDVnJzcXNXSnN0WXhsdmJjRkRKVEhFNlpTcW14aEg3OUc0ckdHTUFHLXV0UUVhNFMtaEJIRHFNX3VMZUV3YkVSdU13V2w2RTNuWk9jMDlYNTQzOUU1NFMzZElESzV2aFpkSG9DN1d1N19TY3htSndCWTlIY29na21BQnQ4Vnp2bU14WTMxQWwwQjhwLVlCaWZ2QWFHT3BEb2VadVHSAe8BQVVfeXFMT0EtQmNYMWxBT09qa3pyWEZnYWRpR3NGSndBUGRzd0NOeEw4UUZ0b0tJS3lEU2E0ODRpN21xWWdpS1Z3WmFXTmoyQWU0bDRQSTZpZ3lkajNtYnhkWUhmaF91LXI1bzZfUmJsTzZwcjktT0hYS3RnYXBYYkdUT0RoMDdRb0xFaTZ3NWJVLTNDSmVVMFQyUG5yVFBKLXdtUHFNT1VFNXRkQWI5clNHaXpFVTN3MlRCU0tOV2NsUE8ydDhRb0dndmFsWkh2MFJ0bTl4clc1YzZSTlVCcHBaaU5NYlU3TzFyUUlRQzhIZzV5R0E?oc=5",
+        "source": "Simply Wall St",
+        "published": "2026-11-26T06:12:59+00:00",
+        "companies": [
+          "Revolution Medicines"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Gilead Sciences tokenized stock (xStock) price today, GILDx to USD live price, marketcap and chart",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNV0RGNzU2ZUdaLU4tR0UtbVBzdVUxT1BXU05xM1dncXA0SDZQeFJZUnlZMVRxWTN5U01SbE5KbzBhRFl4RjBsWkFVSEhQSzlqYlloSzNhZzRYNVZNTkZYeDVIUFI0NGhPSy1HV2s3MkM5anRiY18zUDJHd2dUaXVKWTF3?oc=5",
+        "source": "CoinMarketCap",
+        "published": "2026-11-26T05:32:17+00:00",
+        "companies": [
+          "Gilead Sciences"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Novartis AG (NVS) Discusses Immunology Portfolio Growth, Immune Reset and Autoimmune Disease Pipeline - Slideshow",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa3pLLUFOdUVtRUxyTnBRakx4ZW1od3NYOVdWeHhvcVpRNEpxeDE1RkZXd2pqZlYtdzhIbzdxYThMa3ExVFVoU1ljTC16enN6VkhLaUstWGZleU5FV0NFNVFaZkVCbi1EaEI5YzhaY3FCMTVKTnhGbnV1V2l5VmgxZlJhNlpkQVJSVUlKQVFrZnhFUVd3TU9oYnltQzlSbG5IUXdHQ2xHUTlDdWtFQjA0dGxOUDM0WjFPOFBEbkRUUTB1bWVEMjZKMi1R?oc=5",
+        "source": "Seeking Alpha",
+        "published": "2026-11-26T04:41:36+00:00",
+        "companies": [
+          "Novartis"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Pfizer expects $15B from COVID vaccine sales in 2021",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUDRudjZQRzVWMmVaclQyLWlXVUpNMDFFa2pjQUJiN0ttOTNzWjc0VE9WQ3c3SEpzOTNBY2gzOTl6a2xaZ2prSzlBU1NPTEZXWldFbTI5NjRVcHNZYVNBRURKVU5uX2hHeVczSFU0d3M3OGlZNWg2cFBzU1YwSXdWTnpvdHdMYUZtZ1lBazRHQkhNNnM?oc=5",
+        "source": "Yeni Safak English",
+        "published": "2026-11-26T03:30:03+00:00",
+        "companies": [
+          "Pfizer"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Amgen Opdivo Biosimilar Deal Sets October 2028 US Launch; Medicare Delay Requests Due Next Month",
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUnN2bl9VWnIxc0hRVzFSSmZfVjlNQ3BvWUViaEp2ZFFxbzdIYVZEM2hTSkpTZFA3VlRGdTh5aVp3ejgwVEJERFlUZUMyRk9vZ09xZ3c5cW0tV01faktqWFJXSUM4eDVGcGpXb3lJVmlFUXhPZUFNeEJwYkFXOFV5aEVBVm5qT2xsWlhSTXo5bU0xdHdva09rSXNoeVNOWDZ5QkhNeDJSNXFET0NzSnBLdE9odUdSRGVxRTUtM0JfajhEdHFfV0o0dkI2X2ZZdm1GNWUtZnNHX2JaMDNVRHVFZzRiMGY?oc=5",
+        "source": "Tech Times",
+        "published": "2026-11-26T02:15:40+00:00",
+        "companies": [
+          "Amgen"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "How much does Pluvicto cost? The drug Andy Taylor took lists at about $51,000 a dose",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWGpHVnVmdWJ2TG1haE41TlQzR3JkODhyTEttbjBMVFZ3UnZpaHE1cnNBZldKWXJCV0xNamZqTXlMc2lXUXVRb1lIVGdLSEd6b3pKZlM1dHhwWkVPNEtCNWhmUlZhbUh6VWUydW5YMl80eG1ldmNwZGVFUG1QazhjSktpb0ZWVXRwNDFBS1lWVnVPVEROOVhUdXpPRDhkLXNtcWRpUjNra1JHZ3hlMFE?oc=5",
+        "source": "Nacionale",
+        "published": "2026-11-26T01:41:00+00:00",
+        "companies": [
+          "Novartis"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Armand Guillaumin",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTjhrRkZ6M1ZyOEU5RXZ0TTdYbEtSc1JqTFF3VVd0bHBfNkgwQUhvOWRjQnNGbTNhdGY3MldCMjdEQVpneEpqRUw0TlBvNkNvTjRXS1I4ZG1TUGpTaGlxUnJhVFhwR3pZMEFXV2JERmlQU1gwTWY5Z0dxZlgwNFNJN2ptNzVxQzNFSUI5Nlk0SlF5RmR4amxLdEIzQ0lGOFE?oc=5",
+        "source": "Artnet",
+        "published": "2026-11-26T01:24:55+00:00",
+        "companies": [
+          "Roche"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Janssen's Donates to Women's Resource Center",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ0thUFQ2YkUyMGZDUHVSVEhmUHNERHZybGpqak9xaFBuQ2NreVpEWWlhOHprYjBoNEotV1ZOdnotcGptT0ZERTBsT0FUZy1kdkNyNWdzdHg3R0hUd09Wb29mME96MmlHN3g1ekVqMVpCNlRTbjkyaVFodkl1ZFdQOUk1MWNuMGJjYWU4?oc=5",
+        "source": "knopnews2",
+        "published": "2026-11-26T01:00:32+00:00",
+        "companies": [
+          "Janssen"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "North Platte dealership donates nearly $6,500 to Women’s Resource Center",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPN1N6UTkzM1FPSXJXNTZpR2ZuQ2xCVkp2dTh6YkhKbDR4XzlVaXBKWTNRSXhkdlFCcC1SX3J1MWd2RmhXN2gyd0Jtb2h1ejFnNlhfNk9sdldvWlF6aVFYTUdWYjJ4c0dEcFA5WFYxR2pZYkctdkdkb0dJSjgxQ3B0eUxvSkR6NzdwSWt3aUJ2Tk11dERPQ05sU0FnMDdWX0sxOGZzVV9pTdIBuwFBVV95cUxNc3daRzU5VDhVTXhtT3phVTIwODUxRVpNX2NtZFF3M196aXhDcTNVSFA4MURJc2xSejN3bXp5SWN2MlI3STNyaC1HUXZKejg1X1EtOXBkS2dZbzRJb2VRaUs4Ykw4aXROTmNlX2l6NVQxQ0RhWUJCZFByRlZQMU9ZckZhMXJ0ZmYyamQzTHdlSkgwQVlLekhZRXd5am0wajlLdVMtRG5nQ3Zlb2FIaXNfUTdsU01TcldBclNJ?oc=5",
+        "source": "KNOP",
+        "published": "2026-11-26T00:54:00+00:00",
+        "companies": [
+          "Janssen"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Michael Carter Ginter Obituary (2026) - Eagle River, AK - Janssen's Eagle River Funeral Home - Eagle River",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX0oxekcwQUNtdlNUUmxXeFRpUVU1Tl9JOFhEamYzRHlFeWZvRnNiRk44WHBpbFRJRjhOZVFTMEpmUGx1a2RKS1hjVHYzZWt2WVFEaXdEcjcwdFBYWE9mblFDMGFVTjluU0pSLVRMZ19kRkJKN3FldmxhejdVZTRJVEF3SQ?oc=5",
+        "source": "Legacy obituary",
+        "published": "2026-11-26T00:46:51+00:00",
+        "companies": [
+          "Janssen"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Harold Janssen Obituary (1938 - 2026) - Broomfield, CO - Daily Journal",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZVFnc0hNTHFOdmt5dURuUWFjNmM5ajY3ZDZvVFQ5bFlOMFNKWEF1Y3dJckNyd2RmcDVIVGxhcDFIekxhclEyc1Q3VGQ4bk9kT2thZUFUQlh1UHh5b3hzd0U2TjFoVFNraGdIVEpNM1hfY3M0ampGdG1DWjhGNmpsNEJ5R09teFd2Y0ZIeUZOb1k3eXQyd0E?oc=5",
+        "source": "Legacy obituary",
+        "published": "2026-11-26T00:26:51+00:00",
+        "companies": [
+          "Janssen"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Price to sales forward of Eli Lilly & Co Shs Unsponsored Brazilian Depositary Receipt Repr 1/2",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVXVHYmRKR0p5QVY5RHRjaVFOLVhHNmhaQ1VtZnY0UGN3ZFRkdmplcjJRZFlkVjVrS2RTMW1aU1otT1ZETC11SUF3aVhCVmYwbGFidjBhRHY1b3dpWUNrRHNTaTdlVFplVjV3Y1NjS183aGJ0Uy1WbUNOc3JEcFRjemgwTFR5NmhvX09WS3BrN010NGU2ZU1FV2NOek1YSXlRVE8xWVZR?oc=5",
+        "source": "TradingView",
+        "published": "2026-11-26T00:17:30+00:00",
+        "companies": [
+          "Eli Lilly"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Revolution Medicines (RVMD) Stock Gets Fair Value Bump After Rasonque Launch Praise",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRll0b0NlUkxMQ24zUkM2V3RWLVN6a0h2cVZEQ2o2RHpHTTB3aWktV0JwRHMxU3hIVUE0cGFKVUY4ZVRxOFFGX01mQlFPZFpEbjdzTXNYS1lpTE9FVVZJandkcGV5bnRzVERWR1FtR0tMUUoyVGRaWVJGM0Z2ZHZETU9RcXp1ajhIRm5Zc0xvTk9wSUI4OXlaczlTVWtoUUk4NUZ3?oc=5",
+        "source": "Yahoo Finance",
+        "published": "2026-11-25T22:08:05+00:00",
+        "companies": [
+          "Revolution Medicines"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "AbbVie Inc. stock underperforms Wednesday when compared to competitors",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNV2VsbTVGQWtOTVJib3QtWXVMMGdkcFJmbHYwTlRHSmRJLThkWnJ1bjU4MTdsYmxNMkZIalQtX19DRFc3VkxtbWhtMjFjQUd4MURSemQ3dkFmX2czNzNoYTZoY3V3WDBuMHpPM3NfUlFJOGQxd0dkNDJNUF9NQ3hXcTdxMXF0YmVsaE02NG5pLVdreHcwcFZwUlNpQnlUemZOWGR4R09oT1o4UUhiOFg4REYwZUhHVzlRaVNiVTRkdVJONTBIZGdSZldjc2M4c1poSjlHbUJKNjNSdHRYX29MeQ?oc=5",
+        "source": "MarketWatch",
+        "published": "2026-11-25T21:31:00+00:00",
+        "companies": [
+          "AbbVie"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Protagonist Therapeutics to Participate in Two Investment Bank Conferences in December 2026",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVWN3aV9QTUdmbWdSS2w1QUotT0tycEhvekNxMEdZZEl3VmhYMXFuSVFpVkpFQUg4V0E2bjNoVUFUVjU3V1FYeUlCNlBJRUJGaGIwX2cyTmQxVVVrSVRtVEkzdWU4d1BwMVFBRUpZR0xxVGdjNG1CdjhiRENYODFFS2FZN0RLcWZ0TnhleUREeDg2NWJ6Tjl1MjVfSWgyWXd6UTFnVHczamhIS3RZQ3U0OWJsM1RvOUNld290eVdlTEtpdHV5MklaRGxsMG1SajZ6TUxKbFRZdm0takxCbHVpd3FWd0lldw?oc=5",
+        "source": "TradingView",
+        "published": "2026-11-25T21:14:07+00:00",
+        "companies": [
+          "Takeda"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Korean skin care startup ARTICLIP targets global growth with ingredient focus",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZm1PT1NWZVUyVzQ3d2drWExHLWZ0QXJUQTItNUUyQm1wMTdfb3F0MWozZktpOXdvRW9MazBqZXJlaXlvWGtwUlFLVWZ6OFdvaHQ3YVA3YzJjUklEVG9VVmhYcWNtWDNaSVNKdG0yWV9GOEtTMEtQWHpDNVBNQXdEcnd30gGWAUFVX3lxTE1kVlB2NjdIQlpnZ2EweE1uUmt4NjZwbGpXQ2VMLVdWdGFLXzZGN0l2dlpPUTlxX2xDRjEwLVphTWFoNm4wTzNLRkxsQUxZNjR5SF9yNHNUTDBtbEVwa3psQVpKV3otZjlYYVBOWVZPME0xM2N6V2VNeDRadUtYT25LZFZHNThMaENxNTBLUWt0WWF1WWRpUQ?oc=5",
+        "source": "Chosunbiz",
+        "published": "2026-11-25T21:00:00+00:00",
+        "companies": [
+          "Pierre Fabre"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Bob Bradway Reflects on His Career Journey and Amgen’s History During a Discussion With USC Students",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51NVVkdDc3dGt4cV85dXJTV3NZSXJPcDZaTGNhejNmMzR1VmtWZWtvRDBYTEJ3Ynh2UUZzMlhtSklfWVNnZ2MwMkZOcDU0Q2wyYzViMU9JcHZCWjBEYWc?oc=5",
+        "source": "Oncodaily",
+        "published": "2026-11-25T20:51:28+00:00",
+        "companies": [
+          "Amgen"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Removal of Premarin highlights difficulty in accessing menopause treatment in Canada",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVEJxa3ZUSjMwLXhqdkFOMWpMUkhMSkwzMWRhb1VtTUt5M01HU0wwd1BoVkxLeFNzVzl2cllTd3U2ZG1NWDdDQy15SnFJWFJKMXFRLUtCam9ZcVM5TzE3ZWlmdzNXMzFuREg0VTRxblJSQTJjdEFwUHg1WGZRRDljYVNBSkhzZkgwVEd3cA?oc=5",
+        "source": "CBC",
+        "published": "2026-11-25T20:30:19+00:00",
+        "companies": [
+          "Pfizer"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Janssen leads West Fork at Lady E-Hawk Tourney",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWl9iNllYVDZ4Z1pZa3puLWUzajA3Z05raVVfLUM2SkFuS2JHVVF1bDlPUUhEbE81TEl6OWQ2UFVST1lHc3RfeDBGdU1jM1U1TnJONmNxZlVOTlVlb3NOR0JNQVJmTU8xMG9WaGVzNXU3RXljbm5ITHVFRzdwZnRtWmxyQVkwc3lGWUIyQnlmQUdKTkJ1dkp1M2ExcldDekRXdldWRThUcXFENUdSaWtv?oc=5",
+        "source": "Clear Lake Mirror Reporter",
+        "published": "2026-11-25T19:44:27+00:00",
+        "companies": [
+          "Janssen"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Why Big Pharma Is Renting Drug Discovery",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5oVmhwRHJFZjRBdkpXZEpPM19wU2JrbHBkamR4bFExX1FCTnZsWHpfTTJ5X0lVbENZcl85WVBFZngzMGpGejJ1QThTOElvbnlxMmFPQjlzcjViOXdwUFY5V0N3TUowSDh0cTZsWEZPWjIwWFBNdnpZNzBTRWx4dw?oc=5",
+        "source": "AIM Media House",
+        "published": "2026-11-25T19:30:00+00:00",
+        "companies": [
+          "Takeda"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Janssen again cited by FDA for making claims unsupported by clinical studies",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS0tuYmFwMExtTmxtbGNKckprb20yZGxHenRqR1BlNzIyWEthLXN0bk1QdFAxUXZCVW0ydFJxdDlDdW5zZ3JSV3VxbS14blNKaW9FTHA0LXN1MUo5d0JkOHc3eDMyUV85bUNrY21mMmc3X1FZN2JVNTNPUEVLWEJrZVhjbVh0aXFHZ1BRTG1xMnVQSW50UjhScGRtdklmSVczN25jMVN5QWR4TDBqcE1BVg?oc=5",
+        "source": "RAPS",
+        "published": "2026-11-25T19:22:00+00:00",
+        "companies": [
+          "Janssen"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Piolet d’Or Climber Bags New Route on Kangchung Shar",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUG8xeHNJQW13dmhfSGhveHVpOVptcHQ2bTl2XzUydlEtYjZ5QlkxWXNSNlg1UHAtWkdKMVo0ZlR3WVZmNlNXNXl6YmxIblV1SVVELWlBMWhWUTdfMEtlQnhJdjdjemQ0R1BVMXQtZ3V3QXhNNTJJak1YT0J1VWl4ZF9vTW9HZXVEbmk2M015b1RLUQ?oc=5",
+        "source": "Explorersweb »",
+        "published": "2026-11-25T18:17:46+00:00",
+        "companies": [
+          "Takeda"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Amgen (AMGN) Stock Trades At A Discount To Fair Value",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVWxSeUMtNTlKTzdSRzNkSGE3M0VJMU5SY1ZRWHlGNm5nZWFxRlQtaW9od1o4cFdsSE40YUQtc0FadEVBV2ZYX2pzLUI3dGlsamc0SGNTeENQRnRhYUVzYTJhSVRfUmxNODBzX1pDald5SW45X1NRYlhnb01Ba01tR092WDFHdjRmTXRxQUFPWEtqTHJJY0JVcHd1MFRJUQ?oc=5",
+        "source": "Yahoo Finance",
+        "published": "2026-11-25T18:09:52+00:00",
+        "companies": [
+          "Amgen"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Buy This Pharma Stock for Shelter From the AI Storm",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaXltUzVsbXFsM3JZVEdfYzlHMXVrR0RIbHI0cW9aRUFHZnhVSEVMc2E0TUJVa25SSGdVS29lNzlCbXRQSW4xc0tUSGxNQ3VLV2xrN0FSSDBQTXhjU3FDSnRjUDVwSU1aeUFiX0xObEoyUzJhQ1A4TkxhaGV4Q1p0QXJDRFRxNHc?oc=5",
+        "source": "Barron's",
+        "published": "2026-11-25T18:09:00+00:00",
+        "companies": [
+          "AbbVie"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "GSK says asthma drug comparable to its older drug for rare immune disorder",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZ094ZFBuRWRSQjBEajdkamxkV3RXaWI3d0pGVENhcDhKUHhMSm9FcVQ1UXhqT1hQUnd3ZUpBUGVTNzdHYmJMc05JLU5DSVQ0QnNfWWJ2VDFwZnFpdmhmeklGT2tidEdFVGRLUnlYMnc2VndhLWlSdmo1NTRLUDBXQWVRTmJCNldqWjcxVHN6RXo2QTlVVzBjemFoNU5ETmcyWGdvWmZ6MGJKSERfMkQ5MVlDSl9HU2I5amhhX0NqeHdJdEZiTUI0cDRPZjVjNjBWeFQ3X01IYV9jczNMQzZCOEVSVVhvUQ?oc=5",
+        "source": "Reuters",
+        "published": "2026-11-25T17:37:43+00:00",
+        "companies": [
+          "GSK"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Revolution Medicines (RVMD) On Fresh RASONQUE Data And A Narrative Of Undervaluation",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU3ZmLVZlREJUZE4zMEhPVEdkR0MzcHhjQVMycDBKTEZaS3lBRnJyRHg5VW1wRTRRRjcwZ1EyVVNsRVpTR1hCNUtBbGxHbVhGSEwxZ25la3NXX1p3NHFkdG5CWnB3aHczSWZNSUpxOHd5ZkYzOVJFYU1CdlUya1RBb1FySjR6UXQ0YmlwbGs3RGRrdDZHS2g5Wlg1V0dyZG1PcWpKZkExTTM?oc=5",
+        "source": "Yahoo Finance",
+        "published": "2026-11-25T17:11:30+00:00",
+        "companies": [
+          "Revolution Medicines"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "3 ETFs For Owning Gilead Without Making It The Whole Bet",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNXhFdUJfcVpPbnI4UTctRUFqcWs5dGFYQ1NfNkVtR3VBX2JMd2pMRzJwdFd1SEFRNTJWN3lFQmh2Z1l2LTljN2x2bG5SMjJqMmdaRVdLMWpVZlc3WWNxM1RtaHU2WHhiam1yY2t4MDlmSWlLbjNDdXdJZWZmNF9KVF9FblRTVE1DckMweGdOZ3dOTFJ5ZGpZUA?oc=5",
+        "source": "Yahoo Finance",
+        "published": "2026-11-25T17:09:54+00:00",
+        "companies": [
+          "Gilead Sciences"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Wrapped Exelixis Tokenized Stock (xStock): Funding, Investors, Team and Key Events",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UanRlaUpMVkdNY3pLdURXMElMS2hhSFZldlpfc2xHcnFGVWVJRVNXNzd2MEF1TWo4WlBjblI3eEZfbUczYUw3TjlTbW9wVnVIS0ZySlNFYzBqcGdtMFpPNFNydFBqT0Q3TWhZT29rb2dNb3FJcXc?oc=5",
+        "source": "CryptoRank",
+        "published": "2026-11-25T17:08:09+00:00",
+        "companies": [
+          "Exelixis"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Bristol Myers Squibb Reports Split Data in Lupus Studies",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVGhLQmhpZURLX2lJbno0LUZ1eXRTNzRmNEZyZmtTN1E5LW1vZ0stdElvdzZ6bEY0R2hkYzdUM0RyRUlLVmdVYXctSDNHaXdvNFZqTFVVMXhRMGtIbEMycndmeEtXNm1pQXMtNVZYdmZmd0w4ZWthRUFKdDBmV0g4Y2xpWEtlSUtEdl92aXdHeWphZ0dBMTNyTmpJRjQ4RTh5X2lYdWRUajk2Z0x6bl9yNnplQQ?oc=5",
+        "source": "Benzinga",
+        "published": "2026-11-25T16:51:54+00:00",
+        "companies": [
+          "Bristol Myers Squibb"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Immatics N.V. (IMTX) Stock Price, News, Quote & History",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16R3k5Tzl3dWowMlNuWGtVQUZfNnNQWG9tSFlRam4yemppWlZFX3RVNWlFeHZTeTRRVTRqaG0tdHdFMzk3QWhHS1c4Y1BGWEhCT1E?oc=5",
+        "source": "Yahoo! Finance Canada",
+        "published": "2026-11-25T16:23:29+00:00",
+        "companies": [
+          "IDEAYA Biosciences"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Agios Pharmaceuticals, Inc. (AGIO) Stock Price, News, Quote & History",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jQXlYcXVUNkt1aFpZVDE0ZlBxYWdTVVNjS2kzbldSSXBXTE4wbko4Q0dLdXlOM0kzN1BHNTROdXZWb0d6aEdvd09DMGUtLXJpQkE?oc=5",
+        "source": "Yahoo! Finance Canada",
+        "published": "2026-11-25T16:10:22+00:00",
+        "companies": [
+          "IDEAYA Biosciences"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Bayer pulls blockbuster drug from Germany over pricing dispute",
+        "link": "https://endpoints.news/bayer-pulls-blockbuster-drug-from-germany-over-pricing-dispute/",
+        "source": "Endpoints News",
+        "published": "2026-11-25T15:51:44+00:00",
+        "companies": [
+          "Bayer"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "What Explains The Rise In Revolution Medicines Stock?",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSUF5c3gxX0l6THB2S0VWNEtoU2t2RnE3Y014clhJc0cxX2wtLUNxMVlDUWk2a1BIOEVrUy1jTGVKSWJmSUpyVmRCYlJjaE56aGFUa1JqeHREa1kyZWhVQ1VmRmtla0dWT2JoMlJLUHNqYXZRYzhDaU5LOXM1Q0Y1eF95WnFtSGppR1V4XzNuTy0yRmZVRU1wM1pGWWtnTDQ4dDdr?oc=5",
+        "source": "Yahoo Finance",
+        "published": "2026-11-25T15:45:22+00:00",
+        "companies": [
+          "Revolution Medicines"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Bristol Myers reports mixed results for Sotyktu in lupus trials",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdGFGbmtHVDFkdl93QVB2QUpKcmRfcnRPTXlqMDRFUl9hYjhBYTl4dVp3M0dSZVB2OHd4VWNCdzlQN3hWX0pRd3dTTHZvYlhsMjIzbEhjSU1tWWk5dXdDR0Y2dE0zVTMtN2dmWHl1WlN5ZnZCVkZaUXlEaVdKM0tyLXRDeTMyMnR0eUsyVzU1cF9xTV9VdzA2RkNfNEhzQjE1aXdWTElEQjJGaWZkYjVISkZDUlpwYUViQmFFVDQ5MFNzV1BZZGRF?oc=5",
+        "source": "Reuters",
+        "published": "2026-11-25T15:26:32+00:00",
+        "companies": [
+          "Bristol Myers Squibb"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Rx Rundown: Sanofi, Arcera Life Sciences, Roche and more",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU3dfZzR4dTNfODNJMUNPaVVWd1M3Rjc3UEdfWkpERWRLMUhwdGtCYUc2OWpUWTFDbzY0dlNFOGtGdHJ6Z2hWUGZIdHMtSXN0V2QxWXBXd2hlYks4M1NBMmdVMkwxUmRtQlR2bHNYc2VvbzROTzZldU8xSmRDZFJzaFdpZVBJTWJmS2YzajIyRQ?oc=5",
+        "source": "Medical Marketing and Media",
+        "published": "2026-11-25T15:04:42+00:00",
+        "companies": [
+          "Roche"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "How Eli Lilly Stacks Up Against Johnson & Johnson, And Merck & Co, And The Rest Of The Pharmaceuticals Se",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWDA5NEVqc3JqcVA1V3V4RkR5eGdleVJ1bTFwZ0ZCY2tyVjlQSE16NlYxN0JDNjlfV1YxOFJWQ0JTWURmcWpzTk91Rml0M040bjJEYzZMdFgxT3pnXzFHb0ZkdTJsaGt1NG1HeHA4QVZTM0hkM1Vodi1pMlVYVzk2MWNxMHg5cHhkdGJtdFEtUnhnV0t4NXB5bFpRYURlU0ZIUXBFOEVscmk4eXZGbWNOYUFJaC1UZDlQbmhITE4yN2d1UE1iYnRhenlFdFh0OFFlRUF2aGdKa0pMSGhWeXViWnNB?oc=5",
+        "source": "Benzinga",
+        "published": "2026-11-25T14:32:28+00:00",
+        "companies": [
+          "Eli Lilly",
+          "Merck & Co."
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Bayer to pull kidney blockbuster Kerendia in Germany amid reimbursement dispute",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGE5LWlnYkZLajlCMkE5R1JUbXdjb1JnRHR3ajZHcmh2V1FsZVZoUzJocDhWZVlXdnRCeERhYjJveUUzOG5acndxZGlKd1lFRTFmTlQ2SGxQdGVkNy14dmRhVG9yMXZ2QW9nT1duU2pKemdmMTJxY2pOZzBPbmZWYmdLNGhWaGtDWXNLLTROZkJwOFlwVERERmtJbERabktqaTdlaG1nNDJLUWktZUVDZlF3emp6SS1W?oc=5",
+        "source": "Fierce Pharma",
+        "published": "2026-11-25T14:11:42+00:00",
+        "companies": [
+          "Bayer"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "T. Rowe Price Balanced Fund, Inc.'s Merck & Co Inc(MRK) Holding History",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYk94OGQtWXRLWVpwR2JhYlNVSUFNMUozZnFPaGI1S3ZzT1RPalgyb2UxVGlnVU5oQmNkNzBJWFAtTVhYT20wd0o3TURBRk41ajNYV0VuTzRiczRVeGRQSndhVlJfTlB5b25wZFVyQ0t1U3I1RlNDSG9mZTdGdzhkOVFPaVJyTXF5dGtJS2x6d1g3UQ?oc=5",
+        "source": "GuruFocus",
+        "published": "2026-11-25T14:10:45+00:00",
+        "companies": [
+          "Merck & Co."
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "The Escalator: Teva Pharmaceutical, Bristol Myers Squibb, Precision AQ and more",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbEYyTVBlcVBscDJZZnZ3aTExdlhyY3U2NWNvY0ZFN0ZFMTJGcFpBcWVJbWhaampxWmRVNXFLZnJEM29KV3BoSVJYZ0F2YmpxZktMc1dZMnQxOVV3em5TM2kxeHdwTHFoVGRkTDNHbXlVY2FkYndZNWROaUZiNmRZLW9tU1BHV3NIYlBCVktDcE8zbEFmYWt4QlJBLWoyZ3otZlgzaHJXakcyUTFLLXc?oc=5",
+        "source": "Medical Marketing and Media",
+        "published": "2026-11-25T14:07:29+00:00",
+        "companies": [
+          "Bristol Myers Squibb"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "GSK plc (GSK.L) Stock Price, News, Quote & History",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCSUVCbHVXYXF5MnV3WUVYV3RIeEUzZGZRXzFscGFZTW4wWWlJeFdBcXNLaFUzVi1OZm1SUXdMOWYwRFYyYzJXdHY5TFhManBGbWVF?oc=5",
+        "source": "Yahoo! Finance Canada",
+        "published": "2026-11-25T13:54:16+00:00",
+        "companies": [
+          "GSK"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Why is Amgen Stock Trading Higher Today/ - Amgen (NASDAQ:AMGN)",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOGRzeXVVeDl0SjFwcThXRW56VGVVQVBoTW5rSXE5S2k2QWFTaGE4ZE41WW5fNG1EVTFEREg2dHJjT05uUWtYX1RodnZSSUFaM2NZeTVVNlkxS3lRUENETFVJUVR0UUk5akRXZlA4UEpFejlVY3RfMTZIRXdHQ3lLQ2FQdXJjWEk5dC1RWmNEVmRkLXF6UVl6MXlsdjdvMDNWS2pJeUJhcTFBMzRxY1AzNGlJODRyRWsyclVfUllPZm4zV0xHSGFaNWd5YTVVRnRNTFpZNFJGbGxnM0NwR2hLMDVxSm81Zw?oc=5",
+        "source": "Benzinga",
+        "published": "2026-11-25T13:53:49+00:00",
+        "companies": [
+          "Amgen"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Incyte Corporation (INCY) Stock Price, News, Quote & History",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QRGxhbVlsTzhmMXlCVlp0LWlPUHcyV3FfN2tGbElxS0w3TzNtNFR3LUh3Q0hXQ1V4V3ZOV1gzYnlYSFZOTklaT2NoelFkeC1UQmc?oc=5",
+        "source": "Yahoo! Finance Canada",
+        "published": "2026-11-25T13:50:31+00:00",
+        "companies": [
+          "Incyte"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Valneva delays next Shigella trial as it awaits $143M in Lyme vaccine payments from Pfizer",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQd3lBQ3lkaDRDZS03akNoNUpZVmptYmlyek9OVVAweHZwam1rX3NvUDVqVy1qME5BMlZ3VXdpdTBaTUdWOXF0bUpWVFZPX0Z2eC1aMGpmTi03OWs3aldkYU82XzN4OEJiOTVSMmd3ZzZFaTl2MjVqdUV3Q284YldBdWJlaTRIM3N0TXB0ejJWaG1kdFBnN0lXbk5CcTJ6T1ZKMklsUUhuUnFFLUJvSlprTzJnaEs1eElxc2diVU9wY0hWdDRlZVNtOTAtUlIxRkxxNXNF?oc=5",
+        "source": "European Biotechnology Magazine",
+        "published": "2026-11-25T13:49:35+00:00",
+        "companies": [
+          "Pfizer"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "GILD Stock Hits a 52-Week High: Should We Buy, Sell or Hold?",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPekhCVTlNVi10Z1BfZFIyRkhYZTZJbl9xY01MZHp5OF94MWpZZ1Axa2FFQnVWc0NXX1E0Mmd5R3Npa1puMzRQZGRRRGlhaHFaZU05SXEzNjV3RzVabjZaSzQ5ejR3T25GVzZuMGpfdWttY05HUV9oN2x5VHFLNnJZcHpIUXhRZDR0SzBVa25RUzhEWGRJaEdwQWc2U19nRTROdGM0S3V2VGRHRzJGNkExMnkwcw?oc=5",
+        "source": "TradingView",
+        "published": "2026-11-25T13:29:00+00:00",
+        "companies": [
+          "Gilead Sciences"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Royalty Pharma to present at upcoming investor conferences",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQ3RtR0phM1F1S1JtdlFMRWZXNlFXQjRsU2F4WTk2QXQwNl9rVmlUelM0dWJfeXNwUmtEa0lfMjRDYWNPd3I4bVpYNDZsdjI5V2p5TWZtazdybW94S2JCTVFUSEtkbEEzZnNfOUF2QTU0MUFkSFlWWDZTLS1lMWJrN3VEWUFUeEEtdFlCLXlGSmJiU0llNnJwQXg1WmxrZ3oxcVMtbEl3ekw3Tlp5M2F2cldJQlBTc3FXYW1CcF9yV3pFWkFnYk13SzZ4MHlneFoxVXfSAdIBQVVfeXFMUEN0bUdKYTNRdUtSbXZRTEVmVzZRV0I0bFNheFk5NkF0MDZfa1ZpVHpTNHViX3lzcFJrRGtJXzI0Q2FjT3dyOG1aWDQ2bHYyOVdqeU1mbWs3cm1veEtiQk1RVEhLZGxBM2ZzXzlBdkE1NDFBZEhZVlg2Uy0tZTFiazd1RFlBVHhBLXRZQi15RkpiYlNJZTZycEF4NVpsa2d6MXFTLWxJd3pMN05aeTNhdnJXSUJQU3NxV2FtQnBfcld6RVpBZ2JNd0s2eDB5Z3haMVV3?oc=5",
+        "source": "The Manila Times",
+        "published": "2026-11-25T13:21:13+00:00",
+        "companies": [
+          "Servier"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Bristol Myers Squibb says one of two Sotyktu lupus trials met its main goal",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mTDB1a2JIeGkwN0Jhc2JzR0NreGx6MWZXSWl3Z0x5Zm90WFFMbklUVkxsQlZObEhGTmhBMkFTd3BOeHlWRzhWNlhEWmJzcndpaWtqTkhBY25lTXdhZF9KRm1IalFNUVZ2RHVHbGFrU3BWZEZnYTAwWllBLXN3dFk?oc=5",
+        "source": "Mugglehead Investment Magazine",
+        "published": "2026-11-25T13:16:40+00:00",
+        "companies": [
+          "Bristol Myers Squibb"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Does In Vivo CAR T Deal Change The Bull Case For Pfizer (PFE)?",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNktqcHdsOHJZV2VuNEk1S0hOazdqNTdMODJnT3hQeGtWak1LTWI1bXZuRzRjdzF4OTRHTno4WldHZGVmV3h6WUFlLXFBeXl5b0JfV0NOU1Y5NWJNTW1mQVZhVXRuZHpwNThNRFY0cnZSSmNkZlY1YVVNZjBpR2JqS0dVNExoV0Rr?oc=5",
+        "source": "Yahoo Finance",
+        "published": "2026-11-25T13:14:26+00:00",
+        "companies": [
+          "Pfizer"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Amgen, Bristol settle Opdivo patent row, setting up biosimilar launch in 2028",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc3R0a1M1LS1veGUyTGhwVVFrdU52ZXRJVWVBWGozdXl6dS1PUGpjaU92VkYyR0RZbnlud3hTZzNxekNRWkJRd3JSVEF6amlWLXREcndQNnpJNTI0QUVmVlVhRzVVRG83eUZ6UkN3dmhuLXFaTEE2ZE14Tjd1WFE5bURUVVItdnVoZ0E?oc=5",
+        "source": "Seeking Alpha",
+        "published": "2026-11-25T13:09:26+00:00",
+        "companies": [
+          "Amgen"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Amgen reaches deal to bring biosimilar Opdivo to US market",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbUV6ZGJoMUczWlRTYzZaYzBEVWRUTHhoUmJjUThKU2dGMjAzS01pcngtTFBwc2xST0JMcS1CWGZwSURWYW9LMm1NbzZ3TUdzTXZUZVhqdEVGUmF4bVVnaG0zelp2MFpsdUFpcnBTYkJQTElMdUtwWUxkRGVieGdGLVF5anViclNhbmc?oc=5",
+        "source": "pharmaphorum",
+        "published": "2026-11-25T13:08:25+00:00",
+        "companies": [
+          "Amgen"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Eli Lilly (NYSE:LLY): High Growth Momentum With a Breakout Setup",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaHQ5QTd0Y005elo1bVVxbFB2NF9xUnVxdUtsZVliWkduMGJzZFFCTUEtUlVsYVE5TXFYVHR2Z0pwU2Jhc2xWa0NWcWxSSVdMaDFrdHFrMktFb1RmcHNXQy00akYwNThmNEVFekExOTBHMVVscnBwZXlTbFVWYjVZSnF6aUh4VFBrdmxSTmhTR0txMGM5SVlCYVRXYXlBOFlFdkhZa3hIMWNOZnJrQlpIMw?oc=5",
+        "source": "ChartMill",
+        "published": "2026-11-25T13:00:56+00:00",
+        "companies": [
+          "Eli Lilly"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Incyte stock Buy rating reiterated by H.C. Wainwright after rival trial halt",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWHJKN25GZlYxVVRMYTBjdU5RbmNQUUstTUptcGFPZHUzUGVaT01xRkRmV3F5ZlRSd0hBVGFZUWlHNXdraFpaWC1JUlc2ZmplRzVKU2ZnNHVMclhNMXhmelZRN1VtSko5MzJuQUFWSnJiLXU5cGJvbXJtaWxac19wUjdZRzBjbzF3TXBWdmM0bmNRMHA2RzVxeHZDbzBRMF9Xa0VxOHhDX1NuYkY1OXdWaW9sVGFUZG9tTWRwVzhvRlIwb0NrQklLMnVPQnd4b2c?oc=5",
+        "source": "Investing.com",
+        "published": "2026-11-25T12:29:18+00:00",
+        "companies": [
+          "Incyte"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "H.C. Wainwright Reiterates Buy Rating on Incyte (INCY)",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR2s4YXZDQlJaeGF0alcwSDdmU0tBajFDNVdsTE9saFJlaFBmMmJXUUViQWh0NHZnQUVLM3gzR3d2d3liQ2ZJTHpBS3NJQm9Hd1VRRXJ6VkRTOXBOQm1ROXh2X055STdvYjI2Mm11RldLT0F0ZzNyNVdQNW0xcGFBQ2JNN2FsaGhPTjBpOVd0akFSY09LdWI4Y1daZWRmZlEzeVRkWUZWSWpJazJlcHByWXlsTG1JOTMxVVVj?oc=5",
+        "source": "StreetInsider",
+        "published": "2026-11-25T11:55:51+00:00",
+        "companies": [
+          "Incyte"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Takeda Plasma-Derived Therapies Unit Focuses on Supply Chain Stability and Manufacturing Efficiency",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxON2JBZWZyb0pnb2l6dWFic3hicjZ0WDFmZTF0alJTcDZGX3NDMVFranNLV1BSYm5wRVdoaDRnYUNjaC1KQ2pjNXZuVV9qTU9IZDNRaXNHeTluZ3hlUGl5VXRJYldPM2NZMVdtN3d0SldNNU1CdEdfYmdtektyZ1piS1dhRFpfSTFqZnVIVGtvM1B2YlVZM2JNMzZUUWtvTGxTRW9oeFhybEFYZnplMWUyZzRpWVVvSXZZSXhrbkdTV0xGNjM3QWc?oc=5",
+        "source": "GeneOnline",
+        "published": "2026-11-25T11:34:59+00:00",
+        "companies": [
+          "Takeda"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Cogent Biosciences, Inc. (COGT) stock price, news, quote and history",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BeXNhRXFRN2NYbk9GR0xVZ3BGT096VWZEbXp2aDM1bkhvQlZkM3lsMzBGYWpfZGpiYkxkSzdoa050RWNZYkZubnRTbWZfYTIteEE?oc=5",
+        "source": "Yahoo Finance Australia",
+        "published": "2026-11-25T11:17:25+00:00",
+        "companies": [
+          "IDEAYA Biosciences"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Download PDF: Business Review Magazine December 2026 Edition",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU3Nmb3VWQU5RbS05cS1LbzNsN2NVSmc5UXoycDF4NXN3MEVpSFE0WGVpSHFHeDVDOVVRc0RVYjlMTWtuTmF0OVgzaGl0aUtrSjdTYk5WUkZPbGtiX1FaZzRnMWxMU2c0dm1oOF9wekF2S3hzU0c0clBTbjZ4YklQN1ZuNGszVUNtZ0Rka3RSOWxfZktIWThuUUFBVnY5R0FzQXk3dA?oc=5",
+        "source": "Business Review",
+        "published": "2026-11-25T11:11:23+00:00",
+        "companies": [
+          "Servier"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Leading Takeda’s Plasma-Derived Therapies Business: Q&A with Ramy Riad",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbGNkZm5uU0J2aWhYaVhaWll5X0xwQ2YxZ193MTNUSzJuTG5hS0JXYmtIaUxYQ0xtN1hKcnc4TDhCZ2MzQ2lKaVNyVXAzTU1xZE9NdFN2bVZ3VGJLcXVYX0hrdFdRZm9VQk4yWW1fZEI2amd3ZnFJa0hXem5pMDJPZW9DR1h3a1BEMjY1TDZzcTI3RHZSUjh3?oc=5",
+        "source": "Pharmaceutical Executive",
+        "published": "2026-11-25T11:08:43+00:00",
+        "companies": [
+          "Takeda"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Edgewise Therapeutics, Inc. (EWTX) stock price, news, quote and history",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqQUdtdWtFNTVRQXFPSXkzV2VvNzJhSC1HckRQV0JsWFlONVFLZktOLVpTWnlLWVJOci0xTDFiQ2dUS1VZWGtqQTVOWFROQ2xTb0E?oc=5",
+        "source": "Yahoo Finance UK",
+        "published": "2026-11-25T10:14:50+00:00",
+        "companies": [
+          "IDEAYA Biosciences"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Boehringer Ingelheim Looks to South Korea for Its Next Wave of Drug Innovation",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWDl6Ujd2SzVBWkxXT3IyckVTZEJjeHVUZlZXTWYwMmpoLVJTSU95Yk1hSF9CZ2ktWlZqQmUxZEltNEdSVHdRbnN0bEllbTBLUVlETXhhYVhfRDJEQmotY01GSUl5Y3kyTDRyQXlzRXl3NDltQ25BU1NvdThTVExzdWRWbTc1b2hZUVpZUm5fZkNqV3JlNHQ1WjhLdl9aQ2FlWU0wM0N4Z1o2d1RTRHc?oc=5",
+        "source": "Koreabizwire",
+        "published": "2026-11-25T10:08:22+00:00",
+        "companies": [
+          "Boehringer Ingelheim"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Merck & Co., Inc. (NYSE:MRK) Stock Has Consensus Target Price of $155.74",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSHRTdDVwWkY0V0ctX25LUEk0T1BncXVoWkVaRzc3elcxU1RJSmh1Qk5XQ3MtV3cxOVRGWldIZmx0Unk1aV9DcG05aktWNGZ1c1BJVWxKaDYxdWdDWGNzWmk4OXdlNmRXMWtaWUsybF9aakVzSmFyOXlGTzlzZUJLTWVmLTJFa1B4dXBfNlpjZVNsZm1ubGJTOTB3VW9BTHh0ZlRiSjRYUlZZRFI2clpsemVVM08xT1ZzLVRHa0wya2pmZ1pHemc?oc=5",
+        "source": "MarketBeat",
+        "published": "2026-11-25T09:50:30+00:00",
+        "companies": [
+          "Merck & Co."
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Boehringer Ingelheim Korea seeks first-in-class drug candidates with KHIDI partnering day",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11NU5vaF96SVZ1VWY0WEtyaG9QdUtDVS1SM1ZoSnQ0T0JYNzBsQnBsbWlUQmZCSlpvcE10MTB0WWdxNjR2OWNIRzItVUFfZURhZE9pS1RyMlIxdVhzaWxUU1k0Z2h1RFBYaW1UVG9B0gFyQVVfeXFMTlY1Vk9PMUlvUWtWU3NjT0trUThzRVlpYkJmaVVsbVhNcXdLUDRBdFdSMk9xcE1WN2stLU9JM0tHRm41ckFKS29rYW5WbFJnYmJwdFRRYUtiVGQwSDd6LUd4cFgxaUpjMTllV0ExOG9HX1N3?oc=5",
+        "source": "Korea Biomedical Review",
+        "published": "2026-11-25T09:14:29+00:00",
+        "companies": [
+          "Boehringer Ingelheim"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Boehringer Ingelheim invests 160 million in 5 years to produce more active ingredients in Italy",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZGZDbVBHM2pRSTdaOHhTLTFsblQxU1lCYkVXNkpqR2lLMFVJWkJiWUNYRGpsMmU2c1MzM0tGaF9WNWdhUFRQUHZ3M3J6LTg1cVdOX1FVcHlwellsOVo5anhGdzJHcTZuYUVWQXBBSlFaa2NZUWJaUUx1MWs4eWtaZk5Eb0hIYXg1bkRaMFlXcGlNb3NVNE0yQnhOS3U4X2tiaVVvSkZDcHJfQ3ItY09LSENneUhfTDZS?oc=5",
+        "source": "jiji press",
+        "published": "2026-11-25T09:06:56+00:00",
+        "companies": [
+          "Boehringer Ingelheim"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Panadol maker Haleon launches innovation hub in Singapore, to invest S$100 million annually in Apac R&D",
+        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxORU1HeHdnWEtKTS00RWU3N2tEXzd2a2JiT2NLRnFDXzF3czl2V19aUlNHaDJLYW9Ic0JpNkE3ckFHNURWWHUwa3p2U2lCTTRhaEctTWZVTkt2SGEzZWczRVF1SkRDNFJsLUJuV2t5aU9TbkN0dEw4ZG9uaExyam4weExBOVJDa1dRUlVjUG50d2g0OFZTZ1RDaHJhSktpY0FpOTZBODJUOHFiMllRLW9mbmhSem51NnpWZE1lcWxZMEVEeVBwUFcwRmF5MF9ZSHBFaWR4UmJETjVTQXZua3VyaFNvdjNjUDhxTDI2UGRMZXo5WWZG?oc=5",
+        "source": "The Business Times",
+        "published": "2026-11-25T09:00:00+00:00",
+        "companies": [
+          "Pierre Fabre"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Roche Holding AG (ROP.SW) stock price, news, quote and history",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGMkZ6TWxvWFJVaDFrUmlvZjFKaGl0VGQxbEZhWU84LWtBMzRnMHhnalhRcWJnaDg1QUl3a3dtekMyWFhpdV9tanZQZ2YteURzcEZ6Vw?oc=5",
+        "source": "Yahoo Finance Singapore",
+        "published": "2026-11-25T08:06:36+00:00",
+        "companies": [
+          "Roche"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Mixed ruling for Boehringer in UK fight with Dr. Reddy’s over empagliflozin",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNlVOX0dlaWJZQzFsS2VGeU1KWmNXQWVya2dnRV9mNDZldnBoS2NPbWg4b2tObWdoOUN6Smhla2RlbnRfU1RqUmdHT3VGd1pfOUcxU2VoYWJ4Q3VVQlZlbmktWHBSVTlucmd1Vm53VlRBOXhuZlFlVC1zWWxHUld6MVFva2QxOTFaVV9ET0hjN1J6S0I4aDNKenpMbjBxYzFvOG1EZ21aNHg2dVA4?oc=5",
+        "source": "JUVE Patent",
+        "published": "2026-11-25T08:06:19+00:00",
+        "companies": [
+          "Boehringer Ingelheim"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Incyte (INCY) Stock Is Up 5.1% Today as Health Care Stocks Rally",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWnY4bEJIY29JckdSUDdYT3pkZU55ZnhjWmlMcEJBNV9URVMtMFpyT0lHUS0yTjFycnc0WjFUdjVDWml2aTBEM01NOXF1Y3BTUng1UW9Dd2puQ3pfN3BZVWNaMmRTbUdFU1pWZTQ4Qm5nSllnazVsbThTeUNpdjZNcXRnZzBXX2hCUk5ZcmtIbVZ5NVRQLVJEMlJKYTRkN1Ey?oc=5",
+        "source": "GuruFocus",
+        "published": "2026-11-25T08:03:45+00:00",
+        "companies": [
+          "Incyte"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Merck & Co. stock gains 2.01% to EUR 129.65 premarket",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN25RYUR2QVRqOGV3c1hrXzdiampMRHdvVTJFYjczUmJKUzFJbi1SeVFRMWlqR3V3UFQxZURKQ0xTN255TnlYNWx3Sl9oZENsS092aVp5UEFCRnphMm1qVDlRbW1wWnBxTU9yaENTaVhMQ2MtMW51U0RaY0FFSG16MHB6ZlZwWGdiUi1nNVNFbk5jZk9zLWFGTlhXdldNMDFVN3pIVFdWQjNVY0E?oc=5",
+        "source": "ad-hoc-news.de",
+        "published": "2026-11-25T07:20:17+00:00",
+        "companies": [
+          "Merck & Co."
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Novartis AG (NOVN) Gets a Hold from RBC Capital",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV2xfV01MNHgzZlhEdE9DLWVycENWOTJhTVAzbFNDbUtJVTRld3lLdW1vRURRS25jRHR3Q3puLWxCTlU5VUtHUVEzcFlWMjZrT0MzVk9oeVh0N2NfQkxjU25Jc3FaLXI4UFp4YjJfRDhRWkFiV3ZYTUlNVWFjdHBEbmF6UUd1dTNIR20yNUZ0VFFralhUVnlzcnZwNlBHT0dINk5MQjdlS3c2TVFNSWhXaW1SaWlObzB2NWp6TExNc1lGVzJlTE02aDZpUQ?oc=5",
+        "source": "The Globe and Mail",
+        "published": "2026-11-25T07:17:32+00:00",
+        "companies": [
+          "Novartis"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Merck & Co., Inc. (NYSE:MRK) Shares Sold by Rep. Harriet M. Hageman",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeU9OeF9TYWFIRnhyLVpOQVFzS1ZpWnJMWXdqbEM4SFhiMVFJbm5ZR3hsR1Bvb2dRVU9ld1lmdG4yLW9yM2dnMk1CeHlBdHhFYmZTR3VuVENHanU3U3Y5a3ppUHRXTGFMSWx4XzZiZjNCWmowbmlTVTVDNXpFY2dtcEg3WHZLNzhPUWxzWlJoWGpLODNjQm04UVJwZXgzLVJZc0QtY0w2ZVVjWGtWbnN3LXVvTVQ1WjZpX0pJbVV3?oc=5",
+        "source": "MarketBeat",
+        "published": "2026-11-25T07:07:03+00:00",
+        "companies": [
+          "Merck & Co."
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "German pharmaceutical company Boehringer Ingelheim is expanding cooperation in developing new drugs",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9sUjVYSkNhejIyYThKVXZPTjZJNlNsZXV1cnROdkctWE9vR0lkMFVhZktHT2ZoR0hMQ3FnVnUwZkMwa3lYRTl3Tl9saw?oc=5",
+        "source": "매일경제",
+        "published": "2026-11-25T06:19:26+00:00",
+        "companies": [
+          "Boehringer Ingelheim"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Dean Janssen Obituary - The Record",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE43NHZqUGZ5R3FMRUhBeGhyM19CWFhfU1UzS1hrZHI0Ny1PWnZzOXo5X3ZLcDdkWnRiQ1gxY2tGcmt2NENQaFYzUndjbWFWQjlPX1czc2luQjh0QVVF?oc=5",
+        "source": "The Stockton Record",
+        "published": "2026-11-25T04:28:31+00:00",
+        "companies": [
+          "Janssen"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "A Look at Merck & Co Inc (MRK) After 4.5% Gain -- GF Value $121.",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMndsWUJVbzgzS05FdnRlWUFnQlRqbTFndVVrai1fSzQwRXJ1UGRzaVRiRkZKWVFNaUp2X21BNVZZZ2NZeVF0cDNLVlFvOEV3WlpfRkFNOXEtcVpDQWhvTTBER3JpaE4tVTlZd0pwMXBETmJ0VVZmeW9oUDFZcTBiMXFmdWg5eTI4QUg4MU9mcVdtYTl3YVlJdzNTSG1HejF2eVBnUWlIOEJfVFVRUWc?oc=5",
+        "source": "GuruFocus",
+        "published": "2026-11-24T22:23:54+00:00",
+        "companies": [
+          "Merck & Co."
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Exelixis to Participate in the Citi 2026 Global Healthcare Conference",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONUVqS3ZTV2pGZnlkN1c1WnQxTnBVZG5icUFBckcyTFNwd0duS3FFSmtyc0o4ZFFsaldieTM3cFZaMXByQzRhZXpVa2I2a1R6SjNKYU00RWcyQnZ4bVhzZmZwWDhrRWpDak9NQWRLNFg4RDhWd1dYSV9XTGFTOHZpcTIzZ0YzNmR3QzhNLXNQMTBYOGd3bkpBRVAzM0ZXeXpmM3BQUVJ0S09tVTVlYU1nYWhwNUY1bllsOVgtOURTUV8tbllOMWc?oc=5",
+        "source": "StreetInsider",
+        "published": "2026-11-24T22:21:14+00:00",
+        "companies": [
+          "Exelixis"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Bristol Myers Squibb Co. stock outperforms competitors on strong trading day",
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSi1EcHU1YzdMMnlnWjdfNFhqV1JnSzRlaW05YmRTMXNqUjlNRnF5ejlpOG5TZEl0TTVhUjJkMWg5QjhHc0d6eGt2LWYwckszNjN5b2dKTzkwSUcxWjBiWHpLbmpTODRVSFRPaVpqbEVDRW1ocWJjcGZoeXZsWU9HNVJpdmJscHRRZTZvaUdaMnNtY1c1ZW5JVDFlZ0txNnJPRER0YXJFWm9JazVNZE8xejBicVJocW42aEwxZFljYUEwdXZ1WHBKcERYbFNxMjFlS0dUVG4yeXd6MXh5dXF3bV8tNm5fSHJm?oc=5",
+        "source": "MarketWatch",
+        "published": "2026-11-24T21:37:00+00:00",
+        "companies": [
+          "Bristol Myers Squibb"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Gilead Sciences Inc. stock outperforms competitors on strong trading day",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbmxLNC1TM3pUd2x1N3JtTTgtWnVBcEpzelpNSkU4MzQzbUsxM21EeEVTLXZPVHQxWk1MQUtRY0lId2lMXzVFNWZNOFhZSy1SeXJTRUlUS29saU15NjJ5TDY5bklUM0g4OUd6QktHWV91eWJTQ3o5NUF2dVA0eUdmMVRKSVhWazJ5d3RmSk1KY0JxYkZRXy1SNXJNYVZwVFE4QnpIYWdmRW9QMmdUZkxBczBxX0RPSFlXQlQ3OUx0NzdYWVp5QUd1T2lqQzNMdFFxX1dJSlUwT1RLRGRkR1VMUjcyZw?oc=5",
+        "source": "MarketWatch",
+        "published": "2026-11-24T21:34:00+00:00",
+        "companies": [
+          "Gilead Sciences"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "AbbVie Inc. stock outperforms competitors on strong trading day",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSzJmRTVGQkhEZ05QS1psNmZudnQ1bmVCRU9WTDNlUmpIUmFQQWF3R0sxc0ZkZ2t5MFZoMmtQVGJ5LVphYnFOQlp4eGRRTkFPNlNjUjM2aTU5WWgzRHZwb2xhSU9CdnVxQU81Zmk3bS1SbWpyMVJhT3dBQVZiNDZPU3E2ekRDUWJsM2E1OHJKdHl5ZkFkazR2SkVWakJTMUNsN2tNLTRPQ2FlQnBtakwwM0ZkVWhpQ3p4cmdGSWw0aC1obEMtU1EtVUxzby1kQW5wRHB1ak5Jbw?oc=5",
+        "source": "MarketWatch",
+        "published": "2026-11-24T21:31:00+00:00",
+        "companies": [
+          "AbbVie"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Incyte Corp. stock underperforms Tuesday when compared to competitors despite daily gains",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOXzdvS3duSjdXSjVHUHpnekplREtSaVZZYmxVY3VPdmt2VDJmaE5MRmtDUWxhWE1hX0lVc29rLVM0cDZ6UGQ5ME41bDM0Y3pxSDRHQ2hBVzYtbVlyTjl2eVlPejNtZmc4T3J5VXUtc0Zzd2dQOURzUDNSZzhRU2VKNzk3U0FDTmdSSmlRdGJqazUzMzJZdUU0NFRpbHVtSEF6LURlUlkzNEt5N1NQLXNFWGgtd0pMQTljNHE3a3NKbksydFVpN3l1RV9tMTRCbzZTeXpOSGtHNEhpR0NUT1BFWnFR?oc=5",
+        "source": "MarketWatch",
+        "published": "2026-11-24T21:30:00+00:00",
+        "companies": [
+          "Incyte"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Duke Signs On to LSALT Peptide Heart Surgery Kidney Trial; Genentech Study It Hosted Ended Early",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSk5TMmo0cHZycnpmZl9JRzMtaGFRWHNrd1p1WVMxNHpfMzJGemY2cFJ0SXdkTGkxV3k4X09TbUFhb3dQWW1CLUF6Q2dCWV9ZVElYRUwyN254ZjY3WVYtZTI0d0puRVRZdklaSEZ2eHptSk9PZ1Bub0ZjX1FkcnlzVTdwdUFpT0FqVkd5U0FPeTQ3S3hXbzJmSUFfbUFOVDFFaGhoY3hMNDhHQ2I0UEgtbWZwVlFFYXJRZV9fSkttSXNnMlNySHhNeW5jTW1ZNmMwaUVpX0tqZlpiR0RJ?oc=5",
+        "source": "Tech Times",
+        "published": "2026-11-24T21:18:58+00:00",
+        "companies": [
+          "Genentech"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "What's behind Incyte's latest 5.2% stock surge?",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb1NURnlKdjBGamxINGZVMjZQWEpOWU53Z3lhZngtYlZuVmtrYlI5N2hJQzZlWUtUTHJDWDdSSU1PQjg0Y2pFVEY3LUl1YnIxTFVBY0ptUURLTFZ5SEhXeG42WXFyb083MG5BSGs1a3pUNGZrVVBsdnZMVGdWSHcwQ20wbFh1MVBBaTVsT1hyYUZ4QTQ?oc=5",
+        "source": "Traders Union",
+        "published": "2026-11-24T21:07:31+00:00",
+        "companies": [
+          "Incyte"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Eli Lilly vs. Novo Nordisk: Not Every GLP-1 Maker Is Enjoying Booming Sales Trends",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUXkzNGhRYkE3SUlEYm5PZzNSWTh4UDdpcXRPZ01CNkFBcTE5NnVWandvSWVRNjgxSm04d3pBYjF1Z2p3UUUydmhScE5HRlNlUGZIQWFiQUpRYzdjZ1dKV3N2MVRzenZ5dUg0WUpIaXZ5ZUMybENfYWlSVWdHY1RkZ1pEQmpEOE9hNHUtWGRoQ1B2MDdsZVlkWmt1dTMzNzdlQkE3eGQtRXY1enRSTC1pOWt1MHdsMmdxU0JxTjZab3I2bnVKeFBfRg?oc=5",
+        "source": "The Motley Fool",
+        "published": "2026-11-24T20:30:02+00:00",
+        "companies": [
+          "Eli Lilly"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "CMS touts nearly $10B in savings potential as latest round of Medicare negotiated prices unveiled",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUG1RLU1fNWJzMWZMeDE0d00zeGJKbjBQWXR5THZPeWw3QUVjaGtpdUE5YnFvZ1lHc1dqajJQZXREV21SM2lUbVBGaUE1TVpzempOcm5vSnQ4ZGdGTE9KX0otcTg0TGNHWU9JSkJSLUNmdHRvNUlHb2pRWEtUaDlob2JvTG03R2tIaEFjMUZfZXY0SnVBSU5HV3pSd1FMZWEyeVZRcS1KLUVadHM?oc=5",
+        "source": "Fierce Pharma",
+        "published": "2026-11-24T19:57:00+00:00",
+        "companies": [
+          "Boehringer Ingelheim"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "TAKEDA SHARE DEVASTATINGLY VULNERABLE NEW SINGLE ‘CARCINOGEN’",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ1N3MWdsaVJodzQ4VFk1SW1HOUFKRE5aQjhYZHktX1hyU1RxUE8yQnAyT3A3UUZLRWpQV3NrRjJRSHZwTnZjeWFEVjUzVFFwZWl4czJsYUJGczZQMHBKTzBqNFB2ZjVnZVphLXZfYmFZa3NzVmhQVTB3VWhnRDBheVI0X1kwc0pDSWU1Z3hFVjduejBsVlB1bTBKR0dhck9ZWndjTUgyMA?oc=5",
+        "source": "Babystep Magazine",
+        "published": "2026-11-24T19:50:22+00:00",
+        "companies": [
+          "Takeda"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "William Blair initiates coverage of Gilead Sciences at Outperform",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNkpHM1M3X2w4RUQzUlRQNmt4NXlTVjdVQkZ2blhWb2szbndRQnZ3ZXY3MDFrMHJ2Mk94M28yWVU1cmE4RVpzUDZsaEtReUlfMGR6RDc2VV8yYWUwR1BRMnptNGFFQm9YbzN6dlhWSURMc3NpcjJnZFVhdlU5ZnFVVk5kZVpZT1BFUlhrU2NsU1NFdm5ib0VqcTFsdzR4dVNxY1J0S0ZpWkNsUGdSRTRTOTdoQWpwcGJqNzJYUFlfWUxqWFRaZ3c?oc=5",
+        "source": "TradingView",
+        "published": "2026-11-24T19:42:09+00:00",
+        "companies": [
+          "Gilead Sciences"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Gilead Stock Hits 52-Week High as William Blair Launches Coverage With Outperform",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BU1ZaZll4V0phWkgzYXFELUE1UHZWSmhOOTRFbnk0c0tidWV3WnZjMlE4VmNBMm11dDdSX1hKU3BGMy0zUUVtTUlybW1hcFNQdFlqRkc5VG0yVDdlMzNadW1uNk5rYVFfSmZuQ0JCOVFLRG1IS2c?oc=5",
+        "source": "BigGo Finance",
+        "published": "2026-11-24T19:05:00+00:00",
+        "companies": [
+          "Gilead Sciences"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Boehringer is investing 160 million in active pharmaceutical ingredients made in Italy",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaDUwcTVEWlR2NUg4TU5zMEJmbGJJYlE1ajBZSkJ0bjl3SG5RbENvcldvcjJtODdpcTFoMnlLUS10OW9MZGlqQ2JuS3dLR1JrWlpxRTNNalI0QVhwSXdKVEx6WjZSeEhwWG56WElvRHI1MjNveWlBaWU0T3ZnMXFXc2h0RUtFTlhYZXA4OXBjUkNISEZoOTYxdGFseU5FdkpJR2JzdEZIQQ?oc=5",
+        "source": "Il Sole 24 ORE",
+        "published": "2026-11-24T18:34:36+00:00",
+        "companies": [
+          "Boehringer Ingelheim"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Will Incyte (NASDAQ:INCY) Turn Its Pipeline Into Momentum?",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZmpyTTBRelIwWWUwUnc3MExoR0t6S0lVM1VxM1hnMUdRbFlwVTR6VXZWOUdNMDlENDJWSFlRQjBjU2tWbVJFLVNzeDhBcTZaR21URmJlcDcyNDBPMFU4UUpjb2FRWFc2SUs0TFZEWFlTdGFrcWdfVFFBYlY4YkdBUFZMTWFNSkhiRW9ua1h0MDNncDlFQjI2WWhEQXM5Z1hqSnc?oc=5",
+        "source": "Kalkine Media",
+        "published": "2026-11-24T18:24:00+00:00",
+        "companies": [
+          "Incyte"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Why is Bristol-Myers Squibb stock up 3.1% today?",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ3VFZ2dQSEVqS3FQeDNoc21hWHZLOURqQURwZVNqQ2pCNHp3dGtJRVpZby1scUlBRTU2WnhPZkZJZ2xfVkJnR1RwYjQwdjk3OGJ4d0N1ZloxaXBiSk5BOV9MOE0waE1fQmEyalVsdkVodm5POURndzg3UWRfb2p4clVPdjRaSFhmamlMV25KeVlKWTBtWERvQ0UxWEM?oc=5",
+        "source": "Traders Union",
+        "published": "2026-11-24T18:12:29+00:00",
+        "companies": [
+          "Bristol Myers Squibb"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Gilead Sciences Stock Hits 52 Week High - Here's Why - Gilead Sciences (NASDAQ:GILD)",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeGtiTnFPMVMzYm9MMmpVUUhpR1RRekVqM2ZVbk5CMHI1OTNLb2c4OXlMVFhqSVYwS0R4NUduSlRQQkFVV3k3Mk9DTHAxX1hRS2liSnViTms3clRCcnFLQlBPdmVrOVU5ZHFuWW9JN0phd0tLX3JNUE5Ldm5KbXliU1pTLW5MSlJMTVplTW9KbXdMN0VpeFprUmkyMDd1Q09zZVM5Z2ktOU9qNEhHbjQ4UlIycWdqU2txeVVNRDBpVldoemxlakllaHVvUnJHUDA4RHdRdnI5VQ?oc=5",
+        "source": "Benzinga",
+        "published": "2026-11-24T18:06:04+00:00",
+        "companies": [
+          "Gilead Sciences"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Gilead Sciences Inc Stock (GILD) Moved Up by 4.25% on Nov 24: What Investors Need To Know",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT1hQVG1hRUItMmtqME1fN2dfMXh4blFvZDgwUFdMaF9DcF9mWUdxcTRJMXEzVWFoLUpsZDI3R054cTV1djlpMnZaRGJGeXg5aFVLMl9KbTV6VXVWTEN2QnZyLWNnSDdFRTkyWGRtbEdmaE9XcFp4SUwwdlhoUi1SeUlGMFNKOGRpS0lR?oc=5",
+        "source": "TradingKey",
+        "published": "2026-11-24T17:15:42+00:00",
+        "companies": [
+          "Gilead Sciences"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Merck & Co Inc Stock (MRK) Moved Up by 3.22% on Nov 24: What Signal Does It Send?",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaG5qUGUtMnpZdWQzLXZXMmRNQjU4dHFubC1aU3VQaTN5QldRVEd3VHV4cnZoR09QYURmN08tWG9LVFJrUmtkZHlJQ0paN1RrY3dQdklJRlNWOHNITWJCY1J3R0Z1bEdZVGZhS1otQy1WSFVhN01fQnRSeW5OeDl0UUQzMUk1ZWF4bFE?oc=5",
+        "source": "TradingKey",
+        "published": "2026-11-24T17:15:38+00:00",
+        "companies": [
+          "Merck & Co."
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Novo vs. Amgen: Which Healthcare Stock Is the Better Buy Now?",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeVVxUFNoQmNMXzdObzNHYmJnMmdkTnNCRy1kcWNZNVowRkVhQ1h5V3NBRFhIM0pUalNXT1JzSS15RWVib2cxRUVFbHQ3dHpmTjBQdkxUaEZmOTNWaERxNXBoWUhJUFZGTmxvZDVIMXhlVW5kekFKU0ljbDhmNHRmcjB5N1EwZzVtSzBYX2NUYzlMUlNiTnc?oc=5",
+        "source": "Yahoo Finance",
+        "published": "2026-11-24T16:21:00+00:00",
+        "companies": [
+          "Amgen"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Plans for new Lehigh County plant help propel Eli Lilly to top spot on TIME list",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdTNJSnZhSlVvU2VrelZwbnoxcVp3WWNOZ1JCVEhNRDNibUFxekpvaVJlMWtDSWhmcHZMWU9xcHNndTVoYUs1WFUxY2JhOEJVNFpnckZaUGFPSEtlekYtZEw5NHRuYTZtcEJGX2dOdTQ3MWdicnR0QkNmLUFtdlFYYk5ZaVl1MXpPM2pqd0hmTDJ0cGxQenFuc2dUVk4zejBjdnVRbjdPUUtoUTlEZ1JwVWtMN2Q5VTRkdm41R3RQZXY1UVVCd3ltQU0xOTlEZkZkNkpOWkgtTDBVaHFUcE9CT28xbnZRc2E3WTU0bWJDSEowUQ?oc=5",
+        "source": "WFMZ.com",
+        "published": "2026-11-24T16:19:00+00:00",
+        "companies": [
+          "Eli Lilly"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Pfizer (PFE), Why Is It Getting Attention Today?",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQandaNHNqRm4zMkxDMTJaLWRLcWQ0WldvTlY0aUVkMk5QTzkyY1pTU1R6OGFTR21NdmRuSlZCaDFsbFZLTl9tT1NwYmtBY09LVkZXYzBlQi1VdzA2TDdsTnNLaWRiQXF5RkhUdGJibXd6d3g0cE00akxxRWpLTkotTFV5M3M2M3NWMHE2cmxwZXgtaUUxWTZ6SQ?oc=5",
+        "source": "Yahoo Finance",
+        "published": "2026-11-24T16:09:07+00:00",
+        "companies": [
+          "Pfizer"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Togo Develops CFAF 5.67B Plan to Improve Sickle Cell Disease Care by 2030",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUjJQX3JxaDlLUk1FcThrOE52Nk5oOUdNeEdBNWhfRGhKT2d2OEYzR045eXl2TmdtWG1COGtGc1ltU2FrUlhvbUpmMDJpR0NLd0hXcG5xWjFCM1ZCcFNRWFpxMXRid1FfQjRnMW1YNTMtQ3VXRkt3dkdkbU9HY3QyS0ttcjNHQUxkZFBqSDYxd3IwY0otUFdQY1dycHp6TUxMMnp4S1NUc1ZnMlVlVVY5WXpIQ0hmbG9TWEVOSg?oc=5",
+        "source": "Togo First",
+        "published": "2026-11-24T16:01:13+00:00",
+        "companies": [
+          "Pierre Fabre"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Valneva and Pfizer's Lyme Disease Vaccine LB6V Moves Toward 2027 Regulatory Decisions",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONmRQX0sxVGVMZC1ENU5ncHYwblgzZDZZb01aWWVVUm04ZUpfY3Q3R1U1TFlDNDNIWlJ6ZmVlSXVwaVhBNGFMQ1NYZDI0Ym9ibGU5dlc3S2daU2FwamQ0RVhvQm4zLXA5OEstai1NRVI4NlVKdmtCU0VpQVdYMW5yc0pMOTJ1SFBGQlN4bTFuUUVmbk1WbWZIX3ZvQ29nLXlOSG9Bc3lsNHVRbmFLZlZwd2NDRnAxY183MzdBeHctcFptS3NrWVU4?oc=5",
+        "source": "BioPharm International",
+        "published": "2026-11-24T16:00:18+00:00",
+        "companies": [
+          "Pfizer"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Twice Yearly Inclisiran Cuts MACE Risk in First siRNA Outcomes Trial",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLXBPZWpja0tqN2c5RmdtUW5hcjZ3bnpmS1BOcWNaUDljY2ZXUWxqTFVLaVp5Vmt1V01icF8wcUo2RnJZd2I1YmtsMHRVYUJDZUs0Vy1fYlRzWW9iMWswZkhIM21hZ1dSdFVDeEVDTFlhcWIwbWY0Ry1Mb1NmdTc2QWI1OF9wVjRUeWp6anRNOEo5YjJEcjVVZFBn?oc=5",
+        "source": "The American Journal of Managed Care",
+        "published": "2026-11-24T15:57:49+00:00",
+        "companies": [
+          "Novartis"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Bayer to withdraw kidney drug Kerendia from Germany",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeWpZZDVzYWlsQ3I4RW5RRDlEM2wzWHhodjNyNmNlR3N0SEpxbVFqbmx6WUpPZXRXc0RobTdxSkd4b0tXbUVYNnBVWXlUNVNqMU5rNGpSZ0FRMHk0SmxGSXBzeTJiWm1lTzhYV2R2SzVMeG1fU2ozMDlBQ1lFOFZvZk9kQndFOU9QNU1zMWVaNlB1TVJ6Qzllcy1pN2Y?oc=5",
+        "source": "Reuters",
+        "published": "2026-11-24T15:12:58+00:00",
+        "companies": [
+          "Bayer"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Rinvoq secures FDA nod in vitiligo, portending market showdown with Incyte",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbXh5LUVfSVBCNUFFZmtSNHoydlpvem9IaGxQbW81cjNoV1dFaVVpRmMzU0VLVV9tTkYwRzE1bGctZGZsR2FDanIwOTJ3bzZTYjlqZTY4UHFOSE5ZNjV1Rm53cTZEY0o2UHlhYjk4SU9fNS1iNWh5cm5oanlDOWstcWdwTXl6VjZWeDdEVGpQSnEtamdEQVRKZEdn?oc=5",
+        "source": "Fierce Pharma",
+        "published": "2026-11-24T15:00:00+00:00",
+        "companies": [
+          "Incyte",
+          "AbbVie"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "For Boehringer Ingelheim Animal Health, Substituting EPS in the Cold Chain Requires a Total System Overhaul",
+        "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQQTZXcUlMNU95NHBRV0tRNWRDVDFRbGdFb3p4cW1VN0RneC15WFItOUk3RDNfVDNWa2ozS3RUWF9NTW1RS1NsQmE0M3F5ck5tYUxCbUJlbDZDV3N4UHp2c2NsZG14RlJURFNjZk1vZEtMXzFkNTQ0Yl8tVGotNVR5WV8yR2s2b2liZG1vMmd2akJjWHI1eUxaM3Q3T0FWVHBmNGFIRS1GN1paZGtwd0pwZ3hiUzdDWVpLSGszUF85MnlVVGlfaUZGYnZoS1ViOFozdTU1S0twNlJheWdDSzZfMHptY2tsdEtZQzRsMGJrbkY0aUJxV2NyQmFTZlQwOE5fc0tSQ016MmtKQW9fTlJrcEJ5cnI?oc=5",
+        "source": "Healthcare Packaging",
+        "published": "2026-11-24T14:47:08+00:00",
+        "companies": [
+          "Boehringer Ingelheim"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Novartis' Leqvio meets endpoint in ORION-4, first cardiovascular outcomes trial of siRNA therapy",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNejJrVXlTcVdsN1dBQ1BCN2dhcVV2V2tnSVo5V2UySUZhQm9RcTdwdXNlMUd2TEJHUXlsNXB3aFNsYW1ySW50dWh1UjdCOUVlM0R6Nl8yWklGUVN2SGZZbFdCbDk0djZueGU3RGdjRWlBWUJ6Z21nWGFVV3Rvd2pUTjlyZDNrcFM0U1FKNkdhV2JqdjBjbmltdGhTMjkzakFDbTB5czBfeW9oUGtFcWdtZmtMZmVSZFNacWlZQXFyeDNfU3FaWGpXLXRTUmlJZ2JtamFEbDZ3?oc=5",
+        "source": "The Pharma Letter",
+        "published": "2026-11-24T14:25:28+00:00",
+        "companies": [
+          "Novartis"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Celldex Therapeutics, Inc. (CLDX) options chain",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMFpnc2Jib3liSXFibkpkTTBhalhLOWQ0V3hmRVdwSzVITi1MdWtuTjVKeE5DRWlKdUwtRE14YzF0MFEzRV9wRFNTN3QwNzctMXA5NTNzQU5zT055LVVYdVd0SmJQMkNnZ2ozcktZWWJLTG9lTTMwYi1rRDlFQXBRem9NbW4?oc=5",
+        "source": "Yahoo Finance Australia",
+        "published": "2026-11-24T14:00:53+00:00",
+        "companies": [
+          "IDEAYA Biosciences"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Factbox-Major deals involving US drugmakers and biotechs over the past decade",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQUJOUXRGQ1pJc1gxV3RQRlhTMndWd3VrZVBfNVhJT2trY20tZDJ0Z1VBM2NhZUluaXc0R2pnbTJ5VGdiR1hzYklBTFJiSzJoX2tBcGt2Yi1oT1NEQk5vWlkyNUFqMW0xMDZGbkNwcXhZd1NiSFRjbS14MGpkZFppbEVfZ1NucHFfb2dJY1EwVkN2dlR4NHhDcnRrMGJoRzRRbFY5QW1KdkZIQQ?oc=5",
+        "source": "WKZO",
+        "published": "2026-11-24T11:45:19+00:00",
+        "companies": [
+          "Merck & Co."
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Incyte: Jakafi's Cliff Comes With A Bridge, And The Toll Is Cheap (Initiating Buy) (INCY)",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQemh5Mkd6bFFwaUdSa2Q1WlJ0cFRxVGdZdVFDbVVHNVR6SDQ1T1ZkNTFfMGhkaHE0c2g0Tm1NYXZFVDdidzVoUW1pMHZna01SUHpTRGRYZnEzZmRFZXhZLWVjanR1RVBuRHF2NG9reWpGWVRWYmpvSndrWDVTRDZIelBuUm9yU0YtbV9nR0thRFh0RzRXTHZPZWNSUm9fdWVuMUltWlQ1d00waFNWUUZoMWlZU19ic2RRNFE?oc=5",
+        "source": "Seeking Alpha",
+        "published": "2026-11-24T10:56:16+00:00",
+        "companies": [
+          "Incyte"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Merck & Co., Inc. $MRK Stock Purchased by Healthcare of Ontario Pension Plan Trust Fund",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTl9UdE41NVlyRjJqQjNYZDlEVlc4cWlTZDhUV0R4N3hHam1qWnNWLURPaEpReGhPOGpKdWs0czBucHBYU1VFQVBGRG5qQmVERUc0ekNkUkV6T1B1UlhockxfajZhYVBCaktZdEJsekJrV2pVcTFDaDFvNGJYZThkdlY0WXBiTC1MYUM4aEJmNnptNno3c1FUSEFSd3ZZSlVqOVFyU1hVNzI2M0ZpQTViTGpxRzJNRG81QkpoRzdvNms3RXY2UXh0VGNaZDBMT01rQzdkVzNuWmg1QQ?oc=5",
+        "source": "MarketBeat",
+        "published": "2026-11-24T09:46:22+00:00",
+        "companies": [
+          "Merck & Co."
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Gilead Sciences, Inc. (GILD) Stock Price, News, Quote & History",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MZlRwenN6d0hTUjdBeFhqZjBFbE14T3cxSElrS2o0M3VZNllVbC1HN1NkT2tOZUFKc1dwN0doWWhmeDU4cWloc29lM3NNWDFZdVE?oc=5",
+        "source": "Yahoo! Finance Canada",
+        "published": "2026-11-24T09:42:15+00:00",
+        "companies": [
+          "Gilead Sciences"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Spot Ten: Pfizer Surges To No. 1.",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSk9ncmphbmRleFVVcHY5S3BWdW5yLU9LNHZJUVdhN2RvVWdvQTdIRkQ3QzRNVFlvMjVsbzlZUThHR3JCOVFEeWh4Q3Z5UmJDQ1BweWg3ankzWlVkNkx6ak9ySHFzempyNDBZbkVXQ0V2WW0temxkQ2tJMnhNUFRla0N1LTRHOGVZdmV3X3RYNW0yTkhfNVNoQmt5MGw3MEF1VHkyTGZtSi0tb1paWWFpVGdBWQ?oc=5",
+        "source": "Insideradio.com",
+        "published": "2026-11-24T09:00:00+00:00",
+        "companies": [
+          "Pfizer"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Revolution Medicines: The Bolus Fades, The Franchise Doesn't",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeXNZLTQwbWIyWWRmdVp6TE11WkdFeUJTT1VkRFFEeXVwUVNubnc1cXBiQWM4MzVLMjZOSmNIR0FzdnAxRV9xZmFkVmJVWWxEUkVOUmM5VGNJYzM1OHFkSC1QbmN1dVA4X0I2em9QMHRDTHAzV3NZQmZ4MnA0NS13WHM5XzB5V0prR0lTLWc3WDB5LWNCYkhmUFk1XzV6NWNlMVJfQnlDbnZKbWVRWHRQZF9OZw?oc=5",
+        "source": "Seeking Alpha",
+        "published": "2026-11-24T08:45:23+00:00",
+        "companies": [
+          "Revolution Medicines"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Social Spotlight 11.24.26",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9EQV9Mck1waGlHUFQ0Q1hvYmxPc3diTHJMQUliNHR6LWg3dzVHdWNjNno2WUdFZldSUTRQd2RseGpQWWpSbDlJR29ndXdydzJPOHlhSlQ2blMtWGRMbXFUT2FoVmM1S0Y1XzRTTTFiLUIxS2cxNWc?oc=5",
+        "source": "Medical Marketing and Media",
+        "published": "2026-11-24T07:15:06+00:00",
+        "companies": [
+          "Genentech"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Suffolk Completes $847M Gilead Sciences Research Center",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzlYV3NpdFRDdzh1bGJ4YjA2clFndUVGdkRyTGpxY3lkaHFqeHJvNmt3VGMxQWFtYmFvZWRzX2hjWXUzR1ZRaVY4OThObEZpUWVzYmpqaEk2Snh0bVdkMERjbmlKZGNteFQ5WVV5VE8yZDVLZkhpVk9NbnEtcG1qMnlSc09lRXB4UzMteEZXVXZQLTdFY0ZQN3Y5OEFDMHJaTEVGWGp3?oc=5",
+        "source": "Construction Equipment Guide",
+        "published": "2026-11-24T05:00:00+00:00",
+        "companies": [
+          "Gilead Sciences"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "CMS reveals Medicare's negotiated drug prices for 2028",
+        "link": "https://endpoints.news/cms-reveals-medicares-negotiated-drug-prices-for-2028/",
+        "source": "Endpoints News",
+        "published": "2026-11-24T00:48:57+00:00",
+        "companies": [
+          "Gilead Sciences",
+          "Eli Lilly"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "With new $5B sales target on deck, Novartis' Leqvio posts first CV outcomes study success",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tMFFoOXVDLUtwTENNMV81MFBqQ0lrODd5T3hSdTZud3hmdUNfUkFIX3dtNFZEY282S0w3VFVYMy1PcmEwcUwwVnNNcXRXV1hpNExJ?oc=5",
+        "source": "FirstWord Pharma",
+        "published": "2026-11-23T22:37:58+00:00",
+        "companies": [
+          "Novartis"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "EPS Foam Cooler Replacement a Big Win for Animal Health Product Packaging",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbHp2TlktNlNBU2hUYlgwaXVUbVhTaGZtQWZrTy05UW44YTJpVUtZM2FVaWRreFpETVdEdjdBT1BESzlGaHhTMFJDVHFVNHNIX1RSUTBPQTRsd3JGbXI2aUdhcm8xczh3ZG1vQ1ZLWlhDMFZkVlRmR1F6U1FBeDhTM3RIeV83X0lXLUJQQWxuNm9uTXUyOEQ4VmcwZ042X1BHd1VpLVhNdDhibzdiakFORmFSdG9NQmJQWndUTg?oc=5",
+        "source": "Packaging Digest",
+        "published": "2026-11-23T21:50:52+00:00",
+        "companies": [
+          "Boehringer Ingelheim"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Gilead Sciences Inc. stock rises Monday, still underperforms market",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa2s4UDFqaDE2RFVWUDBpRm5yYVgwV2NfWGFQX2lDYzFyTXVBLXdSR3NCVGFiQnBoR1hsUnJTVVRqTUdIZ3g1RWxBd2l5Z29yclZIdTVaODk3bUdVXzV1MGRfVmZ3TGt2aTVXU2JxZzVBNjNjejVEd1E1VVBUV0szZWotWlFDcmduZDdjNUJRX1FhbjQ3M2NMV3JpcVdFM1R0MjUxem5LYTBIVU9xUHExSWZYMUxYbU03elFSczlRQ2lMVmc?oc=5",
+        "source": "MarketWatch",
+        "published": "2026-11-23T21:34:00+00:00",
+        "companies": [
+          "Gilead Sciences"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "BridgeBio cleared for first drug to treat rare form of muscular dystrophy after family's 24-year push",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcmVVdVpZOThQY2pvUm42ZURNb1VWdF9PeWpiRW5NMkIxWDJ6c3Z1aVIzTjdDRUU0WVJBMWV6M2tYVXB3NGhQTk9RN21DdjJycVB5M3BYVkluVEFZQzY4bGVpLWtEN0xFVFZGa3Y0QWJGM29LUnBWcmd6dTlDUUJJOVdNLVlwclJNQXE1MzVnSy0tRFhkWHhlQVhNcDE0bVNMWERhYVlXYnlnV3lkaFpXeA?oc=5",
+        "source": "The Business Journals",
+        "published": "2026-11-23T21:20:00+00:00",
+        "companies": [
+          "Genentech"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Final Trades: Anthropic, Kimberly-Clark, Amgen and the CIBR",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMk1MaUtORVNIWlFCYzFRR2NMUlJseHJZaDBFRzA3NjNXWlNYTGdNZzFIekh0em5XSEVYOWVlQ3Iyay1ldU9ZQ3o3UnFVRWV6Rl9GTW5RY0EyZlc4Y3hkRXB0anVkcG14UDFjODNOb184cVhkQWJhM3A5ckJCbXhwdjJqR3BiS1g3eFYtcEVCU1VEWTFnaDNUbjRwMWdIaUV2?oc=5",
+        "source": "CNBC",
+        "published": "2026-11-23T19:28:00+00:00",
+        "companies": [
+          "Amgen"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Exelixis Inc (HAM:EX9) Stock Price, Trades & News",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdDVKbmhOZEtxczdBUFV4MUNOYWhiMWg4WDNrVHQtVkF6OTV6NnNyeW5RVFlxVFR4UmlVOWFJZ1AyV2ItVWtxbHZPNHZuRHNiclhwRGpOMlpXcGJfRVM3RGk5Nmw1TzhXUjFob3Bqc0sxbldkaXJFVjROSVNUTlRpLVhFcVhwbUxsdmxURDFiN0duTTFPU2hsY3ItMEs2TlBGUTZSUzZJaG4zV0RKLWtGb0V1RkRvNGJPMzRB?oc=5",
+        "source": "GuruFocus",
+        "published": "2026-11-23T18:46:00+00:00",
+        "companies": [
+          "Exelixis"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "RBC Says Revolution Medicines Still Leads The RAS Drug Race",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNjBJOGtYYzZEeU94WFc4XzhJa1pXSm9aLV9ickJxc0VYRk5vWDFMckpybW42MEktZ1hiSFowX1c4T3JfeXJ6OHQyenNUVU1neklIQy1ELVVBbVNVSFVOcENQbU54aTJZWUkzaVBqYTFCYVRINGpXejVrTnZGUklBSW5OV2x4WXZrY0NTLTRpMmVIUQ?oc=5",
+        "source": "Finimize",
+        "published": "2026-11-23T17:38:54+00:00",
+        "companies": [
+          "Revolution Medicines"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Genentech's Wilserdly Expected To Be Available In U.S. In Coming Days",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPS1A0NWRBNldlN1dUZGNINDFIUjNDdHpxNkt2RGlKVFRRODR2X1V4alBKaUVSb0QzUnJJRnJFTkpTa1RPQW1lN0R1TGxEamY5a0FvNFJxc3JMTTVTd1NyU2xyRlpMT2Z3eEk3M2M5N1JMYVJaRk1zdlVNNTc3Tm5kcDFXWmNwQjRTU0ludllqNU5ySlg5NjJpNHUzVWF6aUgzdFlGRjh3UjlvYUhQaHZta0gzU2RZejFLNkFHT2lOcDl0NmVSRk5WMWpBdWVRU1k0OXJsTA?oc=5",
+        "source": "TradingView",
+        "published": "2026-11-23T17:36:18+00:00",
+        "companies": [
+          "Genentech"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Tee Times - Amgen Irish Open 2024",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMGFZMFVJUHBRdm4ta2ZUa3ZsM0h2ZmprYXQ0cmZVRkh1YmRVbDBYel9mQzZ3OXo4WTA3RThBeU9QaHhmVDRiMWlWUFJKdHZla3JrOG1PNEMwaWsxWmY0SC1EWnJucnJJYXMtcEMxRmI2c2h1c0g3eUhYcmowSWlNbg?oc=5",
+        "source": "DP World Tour",
+        "published": "2026-11-23T17:00:00+00:00",
+        "companies": [
+          "Amgen"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "No improvement in motor function after 18 months of sevasemten treatment in Becker muscular dystrophy",
+        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcXFWWW5fRW1aNHhwVjlQOVRHdGpXeVEwZ2lVV0tkZWM2NEdwd2hfUEswUU9zUm80UDIyWWtRbU9GT1lGc1BoSXpSNm9FckozczhtODhkbnR1NUFIVEZfS1ZwWllCZVhPRVlFMkNOaW8zUUdlYll2b3VlUF9ScmN4bVF0b2xQbXFzNUQxaVMxc3JOUzVaMDJwbFlWc19xM1VOa01pU2RhZTRfTDc2Tm1vRlNNNUtkSXROaWgyVTFnOUc4Tmp3NUszMVIzUG5qNjdQNFNhVWVwYmRvVFlHcjR1WWVfODRGZHFIdFZWMTVR?oc=5",
+        "source": "Institut Myologie",
+        "published": "2026-11-23T16:58:25+00:00",
+        "companies": [
+          "Servier"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "LEGN Stock Price and Chart — NASDAQ:LEGN",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xM1ZjQVRkV01ZZHZJMU11bndWaTFzM1RzdkJ5UUpRaVczNm5DelF0Smo4STRBZkZLVUJEWXVLRjdZVks1dzJDWmxibE9lVTBMWGxLT0pKVERBTW4y?oc=5",
+        "source": "TradingView",
+        "published": "2026-11-23T16:33:33+00:00",
+        "companies": [
+          "IDEAYA Biosciences"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Novartis' Inclisiran Cuts Cardiovascular Events in ORION-4 Trial",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcjB6MWF4RTBBNExGb3FTTURpRDIwVWN0NmJPdFJueFBYa2NCem91MmlKVV83bTJNUzkzLU5wTWRraUZuaXVZTGNsN1k3dTJ0SFN5dWZGTzJtbS04b21uajkycXhLeHJZVUVtZHFhY3FnRkNKNHYtUW5qQkJTdHZuU1BIckowS3ZqSE41cU5RcHFpN3htRWFfa1d2eThhSU51RVE?oc=5",
+        "source": "BioPharm International",
+        "published": "2026-11-23T16:20:15+00:00",
+        "companies": [
+          "Novartis"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Bristol Myers Squibb vs. Johnson & Johnson: Which Healthcare Giant's Stock Is a Better Buy for 2027?",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOM2pDQ2s4VDhWNmJ3dlU1NnpKczJZeFBOR29xdXozSjlNX3doTFp6VmZmcWFZWUNFSU5ZUVJEalpyeTNaUldNT2xwRnlacWk4VzRpQTZpMXB5bHA5NEN3Y0dRZkttZUFJdnZ0Z25oMHFNQ3dFSVBwRzRQOGc5clFyVTA3dGJSbFExU205a2xtSkNmOHF6Z2ZoSVRuLXpqNEdOaFEzampiY19xc05kSHpKaDRYMm5PT1BkVWl2TDJLSmtnQ295MmxKRFJuN1pQWjQ3MW5GN280WWgtQV81cy1Ld0kwcHZ6YUk?oc=5",
+        "source": "The Motley Fool",
+        "published": "2026-11-23T16:11:02+00:00",
+        "companies": [
+          "Bristol Myers Squibb"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "RBC Capital maintains Revolution Medicines at Outperform, keeps price target at $321",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUDlWc05pdUM4UkkxTUtYRks1RXd1LTBOdVJ4R3V3QWNwLXhqNVVhVkNOX1lVUDQtVnFRajA3RmFDU2tnVDNJcmZyMXhXVFR1QjVoOTZPdDM4bDlCZ2VQWnJWS2VDLUpIaW1kbURkc21UVUJ5Q29ERzhEczAyakN3MGNpT1RCYmtWUjJYdUFDZzU4MTNiTVFzeHkyVl93UnlnODE3ZlFlWGRkVURRVXBuOU80dkVXME1RdDhROVAyMEMxZWdfMlZabGM2c3JJVTlaM2FOdnZOMUxSQjFy?oc=5",
+        "source": "TradingView",
+        "published": "2026-11-23T16:07:08+00:00",
+        "companies": [
+          "Revolution Medicines"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Mizuho maintains Incyte at Outperform, raises price target to $148 from $137",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObTZETGhsQ0hKdUZ1a0JtZWRHdXlUcGZDQW1MZ3owSjBDMUdVWHNnalY4WVozYWFlbEJyOG4xQXlHTG1aOE85RlQ4S1hSYjVJSnNqbllOV2VKRHhkcUdyMnRta3FTVElVNnhpZHRNRmctby1saERBMmdGcFEtZXJZMERmbTY0elY2WjVCN1FIcC1UQzdQSlBnV3QtOXA0d2hQRHdINGhpTU9zVzh6RjNJVkpDMnE5STRGOUREOEZCUDlieVNZT2hfWjFOTEI5NHZn?oc=5",
+        "source": "TradingView",
+        "published": "2026-11-23T14:45:38+00:00",
+        "companies": [
+          "Incyte"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "AbbVie is looking beyond immunology’s treatment ceiling",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWlc2RnBpTjZKazM0d1MyUGp2WmY5YW5pd1g1OXlsWEFPd182TUJoSlpKR3FqVmxxdm5SMXNNcDI1ZFJnNWQzZTQyR0tIcWVVdlFfTEdWSGlHUDRLZEVwSlFpZmJmYktpSmUyNnRYZHVMSEhXbFk0UWtHYmU0OEx4em1yTzRrUVp4VEltT3dMUUs4Z1k?oc=5",
+        "source": "Pharma Voice",
+        "published": "2026-11-23T14:44:39+00:00",
+        "companies": [
+          "AbbVie"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Why Lonza is betting big on Vacaville as pharmaceutical outsourcing demand grows",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONllEVDlfS09QWnNseEhRQ0ViTkpmaVA5WUdxdmJFX2JtbnhoR2FDZXk5LWFRNFJmdURJUTdnSmtaWERSd2JJdjVmb3EySW5oVEVmUjFXYkRyeFRWaFdXVk8tSFBvTnQ3X2ZEZjl1WFlLalljb0Q1dk04ekNqaFJLeFotTzlzTTA0MWg4YnlkaUVjTG95d1gxOVB6WjFZVm9ybDJ0b1JB?oc=5",
+        "source": "The Press Democrat",
+        "published": "2026-11-23T14:13:10+00:00",
+        "companies": [
+          "Genentech"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "AbbVie vs. Merck: Which Pharma Stock Is the Better Investment Pick?",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTjZJdWVjOEgwYnlUZWpoZ1pnSzRXSm9FZ3VlTzh4elBWamdSdndoc3pWdWlIRE56SDFBcEs3cjVGRFRQRVd3bDNjMVlJeUlEYTRSZlIxb2ZDU25ud081Sy1tZ1NzNHZkZVlZTk90YTRBUzVMSTN4N2xKTFJ2SjRoV2Ryb2QxT3FONWJSZlcwUndfVGM?oc=5",
+        "source": "Yahoo Finance",
+        "published": "2026-11-23T13:41:00+00:00",
+        "companies": [
+          "AbbVie",
+          "Merck & Co."
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Novartis Says Twice-Yearly Leqvio Cuts Cardiovascular Events",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWUJBWnNPSmkyUDBnMXp0UnYwQ1B4clhDM0lLNi1fNUhQRWlWSFRYaGdUV1FXLTh1LUlLOVRTT0NaUFNxbVJWTmZJc2Rrc2NPQ1ZOaVM4SEpGUFN0dTU2R2FScGoyOU5BdG1FRG9Ga2hKRERMVjd3VlNFclpESmxtVXU5MFRaNU40UXQwaGdzV0pMQy1hY3gyN2g4ak9PYlNEWjRnZ0JiWkd1V2ExUVRGZThGSVg1TjNY?oc=5",
+        "source": "Benzinga",
+        "published": "2026-11-23T13:36:07+00:00",
+        "companies": [
+          "Novartis"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "TD Cowen Maintains Takeda Pharmaceutical(TAK.US) With Buy Rating, Raises Target Price to $24",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOGlpRi1ENUNSVDhqaldXRmJlaUQydVp0X0NtSWhmNTlvY3BxTWFOREZ4a2k2SzVVaVZIODk5T0xWamZ0Y0JKSXk0ei1hSTVGa1ZuTndJeFNIMHlaN2lDb05IMDNwekVFelQyaVI1bWNJQXp0T05wajh0aUVibnFWQm9XckVCMU55d1Nja1dRaFNGbGcxcVFVb0dIT29ubDZkSjEyQU5jZ0Y1NmlBUWlscXdYUQ?oc=5",
+        "source": "Moomoo",
+        "published": "2026-11-23T13:33:01+00:00",
+        "companies": [
+          "Takeda"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "James Roche Obituary - Wilmette, IL (1934-2026)",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMDZXaE80NkJBa2dyUFZ0R3BQX29YcnhOdkhFZm9lQTdhSEV6NzJGSHp6dFltWXFnLTY2aXJXcmd5N0ZpOWpIYzA0SFYyV2t2dUVveDdDUVpOa09nQVdZMXBuaGRNT2RQOEh1QkN1VDhCejFMZUF4b1l3cEpvMHVqcQ?oc=5",
+        "source": "Chicago Tribune",
+        "published": "2026-11-23T12:42:23+00:00",
+        "companies": [
+          "Roche"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Harold Janssen, 97, Palmer",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50VEV3VzEza3BLNkkxdDdhUU9NNDk0OEtqbVBJd0NkTEZHcUE1dW5GMFg4eDRiMjB2YTJRa3JxRkVaTlJvZkZ1d2M3RFJ5a0VwV3NuOUI0S2ppbG1VcDN0ZnVPUk54R3NIRHo4eXhsb24?oc=5",
+        "source": "Storm Lake Radio",
+        "published": "2026-11-23T12:30:08+00:00",
+        "companies": [
+          "Janssen"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Big pharmas ride GTA VI’s promotional coattails in tribute to global phenomenon",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb09VVkFBcDBvQmtTOEdVRDAtMTZpekE4Q0NOYmtIelF1TzJ0RzFGRlZEcjU2Zzk0VUdvbFJsVTJLbmFXOFlYdDdqVUpFbWdET2hnZm1jTlJCRVg4ZGVvSWY0NDhPYTRHLV84dWU0eGYxR04wa05ESFdIQ2FJY0RRVXZZRDZHMEVCZDliM1UxRnF5Q2VFaVRuSXBHZUVnRkg3a0QwLUZWZFR3Snl3QUZuNw?oc=5",
+        "source": "Fierce Pharma",
+        "published": "2026-11-23T12:27:29+00:00",
+        "companies": [
+          "Genentech"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Weekly Recap: FDA alignment on IDE849 trial and J.P. Morgan cuts target",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcl9hc3I3bS1HRk13QVFfWTlyOGxVSGpyTnFERWxWNjNOWGxvYjhYLWpucXhMdUVrMHk4bU5xbEUyZ3FuVjdBNUNOaTFKTW9QMktHSmk4UjZ6YWZFYWRhY0xIM0RVa2JJMUl3QmwyQWdVNFczUVJuWHQ5aC1YVDdlT0xnQ01XZm16X3lyT25WTlhjVHdzQlNiaDJwVzNrelZ1ZHN5Q082N1Rod0t5RmE1TEVtdWNsZTg4b25HZGMtM1hmLWprTjVWRzV2Yw?oc=5",
+        "source": "TradingView",
+        "published": "2026-11-23T11:00:00+00:00",
+        "companies": [
+          "IDEAYA Biosciences"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Lilly buys preclinical LoQus23 in $725M deal to zero in on Huntington’s target",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTWZrUVJSNTNpVzNiMUdqQ3hXS0pEVENrSFBLcGE2Z0FoYXloc0wtX3FUR1BHSWhXNVM1a0VNVHhRUkh0N0V3YW1vc2psb1UzT2V1dkdUM1ExQlFDZXQyUGxpRWlxdTFRTEthZThiaVpNZUVieGQ2V3ZOQ1BWdG5CYnRDWmg1QkVMQTE0cXp1dzM0TjZrRkNsbG5B?oc=5",
+        "source": "Fierce Biotech",
+        "published": "2026-11-23T10:20:00+00:00",
+        "companies": [
+          "Eli Lilly"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Revolution Medicines (NASDAQ:RVMD) Edges Higher as Biotech Sidesteps the AI Rout",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR1UxTnJ6MFZ2S2RHODRfMk55eXh3bUVnTEtraERSc3Z3V1p5WkJFNmZxVS1ONDVLN0pxTnpJMVRVMzRULWVJeDRQUnc1Y0VyQ3FONEplaVE1ME5NMHNFMVBBZ1hIUmpwaTBYY3RoQlNKWU03bV9rTXE3UEE4NGxWM1RQbHJqbE9UazJpNEhZMldHV1I5YWhCLVgydkR4MTU1ZE5HWXNBZXEzUjFlLXRaS1Q2dw?oc=5",
+        "source": "kalkine.com",
+        "published": "2026-11-23T10:18:00+00:00",
+        "companies": [
+          "Revolution Medicines"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Togo opposition weakened by repression, division",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcHdRMVdOU3g2bmxIVlFPZzREbWUtRkppTEJFYVFMWVV6NDNmeHJKNDBWTGtINFI1djJxdk1FUS05Y0VETFZiWW9XWFhVLWVEbVVkczc5b0c4MWdEdWV3YndJUDAyYVVWREI3LXlka1FxX1gtVEVhN3hteVg2ZjdXek9NanA4Ty03UDVhRnBKOUVmUURvQmxtZ9IBlwFBVV95cUxNLTNqelNOeEpJSmRmaHJqVGpLZlA5NWVocmZJTTBJalVDUGIwSFJOdUZ2Z0RVdkE3MnBqREQ4cTVzMnZGbW90S0ZOdzA1UnZORXg3eTQ4QTZSUU0yV0dGMUpsMnQ2aXJfQU8wcWhkVUY4LTBmTGQ3cGIzalNVbkJqU2FsQzJNQjJYajVaWTE5YXdyT280NWhj?oc=5",
+        "source": "Modern Ghana",
+        "published": "2026-11-23T09:39:00+00:00",
+        "companies": [
+          "Pierre Fabre"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "FY2026 EPS Estimate for Merck & Co., Inc. Boosted by Analyst",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVzRTN1hGcFZnYnVYamxFSXJGZGMwSzNRREJkMDJLczRrS05kTFJQdGNDTjJ3WjRKZmtFRjBFaV9DRFhxNUJyVk80ZGxVZ24yY0xyT01KbkZGQTBpWUtnNGNNd245QWFnZU1BRFkzMEsxMXAwNVZldE5hMExVcUw1M04tN2RfNHdpWkkxSHZYZXEzdlVrcmtmS09rdFRBZU4teC1wbWM2RW5QbXlSbEFEOXZPckFjWlhOWkNr?oc=5",
+        "source": "MarketBeat",
+        "published": "2026-11-23T06:32:58+00:00",
+        "companies": [
+          "Merck & Co."
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "LG Household & Health Care Taps Amorepacific Corporation and Avène Veterans to Lead Brands, Accelerating External Hiring",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5rVV9QNjJ1aXMydGViMVRWSFNVa25XMy04WV9jQzhqbk96ZUtsT2o4OFdWMHp1N3A5Tkw2SGxKdDdqNnZZTGUxNEk2NVBjRXJVWjJFcGs0TlA?oc=5",
+        "source": "파이낸셜뉴스",
+        "published": "2026-11-23T04:20:32+00:00",
+        "companies": [
+          "Pierre Fabre"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Jefferies Adjusts Takeda Pharmaceutical's Price Target to 8,100 Yen",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa2VCc1lKQVgzR2hPUm9ybEtJT0VVNURsdk5lcFF6NzJudzB6QmhNaGVqVEVtSU5tbGY4UEI3M3lBNTV0Sm15T2x3VE51eFlKMkJQMGNpdkNGUGhucWFTYi11Vy1SWkNNQ3cxdUN6YlVVT3hZUGNnLTNwTFpSSlZORFFHUG9WVWN3MG00S2c2bVlBR0ptZVF2Ql9YYkpIMEtFWHNsMFowdkFndWVLZ2tGeGxHbnNvRVdtb0RZTw?oc=5",
+        "source": "marketscreener.com",
+        "published": "2026-11-23T00:55:15+00:00",
+        "companies": [
+          "Takeda"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Merck & Co., Inc. (MRKD.BA) Seasonal returns chart",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmSVJBazEteGRNNHRreEJPS0FoWFBLNmtfLURfQUJvSzlYeUw5cWRvb2JqS1dLM0Q2RXR0NW00Um44ZVQ3Skh4YzE4WmpXd2hiSXFmTkgtZWZuWGxoUnJHR3BDal95UQ?oc=5",
+        "source": "Yahoo Finance UK",
+        "published": "2026-11-22T17:05:56+00:00",
+        "companies": [
+          "Merck & Co."
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      },
+      {
+        "title": "Lotte tests Japanese outfielder Takeda as it weighs free-agent plans",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCVWVacHhrQml1SWM2QnVIZ2o2TjNxUzg1MnJMQVVIN0NCaTlHWGw2M2lxWDNjenF2SFhUY1pjS2lZel9DUmQ0T3RIX20xVzhHcXY4REtEQS1ZcHNDcDJjZ3NGcElfVlZFQ3phVjBkV2EwUDRoOEtoaWN3XzdUblnSAZMBQVVfeXFMUDJja0haMHBPZ0ZpQTUwUjl5MDg2blBHQVgzbUtORG5vZURSVWpMUjdNcHlQRmNzM3ZBVVRFTWdZZ3RzRVZYVjRSb0RSbDZRWERUamdhQTBYZzVZcUNTb1IyNWVRSjZiLVNNVzVqNmRMalJuZGd5UlBOVlUtYWIxRTJyU0VHQXlsekRrblFhX0pSTmxR?oc=5",
+        "source": "Chosunbiz",
+        "published": "2026-11-22T15:20:00+00:00",
+        "companies": [
+          "Takeda"
+        ],
+        "is_oncology": false,
+        "is_press_release": false,
+        "summary": null
+      }
+    ]
+  },
+  "stocks": [
+    {
+      "key": "abbvie",
+      "name": "AbbVie",
+      "ticker": "ABBV",
+      "ticker_note": null,
+      "status": "public",
+      "note": null,
+      "link": "https://finance.yahoo.com/quote/ABBV",
+      "price": 294.48,
+      "change_pct": -1.93,
+      "prev_close": 300.28,
+      "currency": "USD",
+      "source": "CNBC"
+    },
+    {
+      "key": "amgen",
+      "name": "Amgen",
+      "ticker": "AMGN",
+      "ticker_note": null,
+      "status": "public",
+      "note": null,
+      "link": "https://finance.yahoo.com/quote/AMGN",
+      "price": 469.24,
+      "change_pct": -0.99,
+      "prev_close": 473.94,
+      "currency": "USD",
+      "source": "CNBC"
+    },
+    {
+      "key": "bayer",
+      "name": "Bayer",
+      "ticker": "BAYRY",
+      "ticker_note": "ADR",
+      "status": "public",
+      "note": null,
+      "link": "https://finance.yahoo.com/quote/BAYRY",
+      "price": 14.08,
+      "change_pct": -2.15,
+      "prev_close": 14.39,
+      "currency": "USD",
+      "source": "CNBC"
+    },
+    {
+      "key": "bms",
+      "name": "Bristol Myers Squibb",
+      "ticker": "BMY",
+      "ticker_note": null,
+      "status": "public",
+      "note": null,
+      "link": "https://finance.yahoo.com/quote/BMY",
+      "price": 61.56,
+      "change_pct": -0.74,
+      "prev_close": 62.02,
+      "currency": "USD",
+      "source": "CNBC"
+    },
+    {
+      "key": "boehringer",
+      "name": "Boehringer Ingelheim",
+      "ticker": null,
+      "ticker_note": null,
+      "status": "private",
+      "note": "Privately held — not publicly traded",
+      "link": "https://news.google.com/search?q=Boehringer+Ingelheim&hl=en-US&gl=US&ceid=US:en",
+      "price": null,
+      "change_pct": null,
+      "prev_close": null,
+      "currency": "USD",
+      "source": null
+    },
+    {
+      "key": "deciphera",
+      "name": "Deciphera",
+      "ticker": null,
+      "ticker_note": null,
+      "status": "acquired",
+      "note": "Acquired by Ono Pharmaceutical (2024) — no longer publicly traded",
+      "link": "https://news.google.com/search?q=Deciphera&hl=en-US&gl=US&ceid=US:en",
+      "price": null,
+      "change_pct": null,
+      "prev_close": null,
+      "currency": "USD",
+      "source": null
+    },
+    {
+      "key": "exelixis",
+      "name": "Exelixis",
+      "ticker": "EXEL",
+      "ticker_note": null,
+      "status": "public",
+      "note": null,
+      "link": "https://finance.yahoo.com/quote/EXEL",
+      "price": 67.25,
+      "change_pct": -0.3,
+      "prev_close": 67.45,
+      "currency": "USD",
+      "source": "CNBC"
+    },
+    {
+      "key": "genentech",
+      "name": "Genentech",
+      "ticker": "RHHBY",
+      "ticker_note": "via Roche",
+      "status": "subsidiary",
+      "note": "Member of the Roche Group — shows Roche (RHHBY)",
+      "link": "https://finance.yahoo.com/quote/RHHBY",
+      "price": 60.8,
+      "change_pct": -0.57,
+      "prev_close": 61.15,
+      "currency": "USD",
+      "source": "CNBC"
+    },
+    {
+      "key": "gilead",
+      "name": "Gilead Sciences",
+      "ticker": "GILD",
+      "ticker_note": null,
+      "status": "public",
+      "note": null,
+      "link": "https://finance.yahoo.com/quote/GILD",
+      "price": 176.74,
+      "change_pct": -0.87,
+      "prev_close": 178.29,
+      "currency": "USD",
+      "source": "CNBC"
+    },
+    {
+      "key": "gsk",
+      "name": "GSK",
+      "ticker": "GSK",
+      "ticker_note": null,
+      "status": "public",
+      "note": null,
+      "link": "https://finance.yahoo.com/quote/GSK",
+      "price": 50.76,
+      "change_pct": 1.38,
+      "prev_close": 50.07,
+      "currency": "USD",
+      "source": "CNBC"
+    },
+    {
+      "key": "ideaya",
+      "name": "IDEAYA Biosciences",
+      "ticker": "IDYA",
+      "ticker_note": null,
+      "status": "public",
+      "note": null,
+      "link": "https://finance.yahoo.com/quote/IDYA",
+      "price": 29.45,
+      "change_pct": -0.1,
+      "prev_close": 29.48,
+      "currency": "USD",
+      "source": "CNBC"
+    },
+    {
+      "key": "incyte",
+      "name": "Incyte",
+      "ticker": "INCY",
+      "ticker_note": null,
+      "status": "public",
+      "note": null,
+      "link": "https://finance.yahoo.com/quote/INCY",
+      "price": 122.35,
+      "change_pct": -1.02,
+      "prev_close": 123.61,
+      "currency": "USD",
+      "source": "CNBC"
+    },
+    {
+      "key": "janssen",
+      "name": "Janssen",
+      "ticker": "JNJ",
+      "ticker_note": "via J&J",
+      "status": "subsidiary",
+      "note": "J&J's pharmaceutical unit — shows Johnson & Johnson (JNJ)",
+      "link": "https://finance.yahoo.com/quote/JNJ",
+      "price": 273.94,
+      "change_pct": -0.91,
+      "prev_close": 276.46,
+      "currency": "USD",
+      "source": "CNBC"
+    },
+    {
+      "key": "lilly",
+      "name": "Eli Lilly",
+      "ticker": "LLY",
+      "ticker_note": null,
+      "status": "public",
+      "note": null,
+      "link": "https://finance.yahoo.com/quote/LLY",
+      "price": 1392.22,
+      "change_pct": -1.09,
+      "prev_close": 1407.59,
+      "currency": "USD",
+      "source": "CNBC"
+    },
+    {
+      "key": "merck",
+      "name": "Merck & Co.",
+      "ticker": "MRK",
+      "ticker_note": null,
+      "status": "public",
+      "note": "Merck & Co. (US) — maker of Keytruda",
+      "link": "https://finance.yahoo.com/quote/MRK",
+      "price": 140.29,
+      "change_pct": -0.9,
+      "prev_close": 141.57,
+      "currency": "USD",
+      "source": "CNBC"
+    },
+    {
+      "key": "novartis",
+      "name": "Novartis",
+      "ticker": "NVS",
+      "ticker_note": "ADR",
+      "status": "public",
+      "note": null,
+      "link": "https://finance.yahoo.com/quote/NVS",
+      "price": 155.29,
+      "change_pct": 0.57,
+      "prev_close": 154.41,
+      "currency": "USD",
+      "source": "CNBC"
+    },
+    {
+      "key": "pfizer",
+      "name": "Pfizer",
+      "ticker": "PFE",
+      "ticker_note": null,
+      "status": "public",
+      "note": null,
+      "link": "https://finance.yahoo.com/quote/PFE",
+      "price": 28.46,
+      "change_pct": 0.0,
+      "prev_close": 28.46,
+      "currency": "USD",
+      "source": "CNBC"
+    },
+    {
+      "key": "pierre_fabre",
+      "name": "Pierre Fabre",
+      "ticker": null,
+      "ticker_note": null,
+      "status": "private",
+      "note": "Foundation-owned — not publicly traded",
+      "link": "https://news.google.com/search?q=Pierre+Fabre&hl=en-US&gl=US&ceid=US:en",
+      "price": null,
+      "change_pct": null,
+      "prev_close": null,
+      "currency": "USD",
+      "source": null
+    },
+    {
+      "key": "revmed",
+      "name": "Revolution Medicines",
+      "ticker": "RVMD",
+      "ticker_note": null,
+      "status": "public",
+      "note": null,
+      "link": "https://finance.yahoo.com/quote/RVMD",
+      "price": 175.67,
+      "change_pct": -3.04,
+      "prev_close": 181.17,
+      "currency": "USD",
+      "source": "CNBC"
+    },
+    {
+      "key": "roche",
+      "name": "Roche",
+      "ticker": "RHHBY",
+      "ticker_note": "ADR",
+      "status": "public",
+      "note": null,
+      "link": "https://finance.yahoo.com/quote/RHHBY",
+      "price": 60.8,
+      "change_pct": -0.57,
+      "prev_close": 61.15,
+      "currency": "USD",
+      "source": "CNBC"
+    },
+    {
+      "key": "servier",
+      "name": "Servier",
+      "ticker": null,
+      "ticker_note": null,
+      "status": "private",
+      "note": "Foundation-owned — not publicly traded",
+      "link": "https://news.google.com/search?q=Servier&hl=en-US&gl=US&ceid=US:en",
+      "price": null,
+      "change_pct": null,
+      "prev_close": null,
+      "currency": "USD",
+      "source": null
+    },
+    {
+      "key": "takeda",
+      "name": "Takeda",
+      "ticker": "TAK",
+      "ticker_note": "ADR",
+      "status": "public",
+      "note": null,
+      "link": "https://finance.yahoo.com/quote/TAK",
+      "price": 23.01,
+      "change_pct": 1.81,
+      "prev_close": 22.6,
+      "currency": "USD",
+      "source": "CNBC"
+    }
+  ],
+  "benchmarks": [
+    {
+      "key": "sp500",
+      "name": "S&P 500",
+      "kind": "index",
+      "note": "Broad U.S. market",
+      "link": "https://finance.yahoo.com/quote/%5EGSPC",
+      "price": 7182.78,
+      "change_pct": -0.25,
+      "prev_close": 7201.09,
+      "currency": "USD",
+      "source": "CNBC"
+    },
+    {
+      "key": "xbi",
+      "name": "XBI",
+      "kind": "etf",
+      "note": "SPDR S&P Biotech ETF",
+      "link": "https://finance.yahoo.com/quote/XBI",
+      "price": 156.6,
+      "change_pct": -0.14,
+      "prev_close": 156.82,
+      "currency": "USD",
+      "source": "CNBC"
+    }
+  ],
+  "depmap": {
+    "papers": []
+  }
+}
