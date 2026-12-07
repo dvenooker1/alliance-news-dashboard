@@ -1,6 +1,15 @@
 {
   "dates": [
     {
+      "date": "2026-12-07",
+      "counts": {
+        "high": 10,
+        "medium": 15,
+        "low": 223,
+        "total": 248
+      }
+    },
+    {
       "date": "2026-12-04",
       "counts": {
         "high": 10,
